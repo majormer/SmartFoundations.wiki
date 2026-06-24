@@ -18,7 +18,7 @@ Some modded or unusual buildables may not scale correctly until Smart! has expli
 
 ## Multiplayer
 
-Smart! works in multiplayer on dedicated servers. Every Smart! feature — Grid Scaling, Auto-Connect (belts, pipes, and power), Extend, Smart Upgrade, Smart Restore, and Smart Dismantle — works when you play as a client, with normal build costs. Everything Smart! places is a standard, fully replicated game building: other players see it, can use it, and can dismantle it, just as if you had built it by hand.
+Smart! works in multiplayer on dedicated servers. Every Smart! feature — Grid Scaling, Auto-Connect (belts, pipes, and power), Extend, [Smart Walking](Smart-Walking), Smart Upgrade, Smart Restore, and Smart Dismantle — works when you play as a client, with normal build costs. Everything Smart! places is a standard, fully replicated game building: other players see it, can use it, and can dismantle it, just as if you had built it by hand.
 
 - **Dedicated servers:** both Windows and Linux are supported.
 - **For server admins:** install the same Smart! version on the server and on every client. The Mod Manager keeps these matched when you update.

@@ -40,7 +40,7 @@ Do save before changing any mod setup. If you used Smart Camera, remove that com
 
 ## Does Smart! Work In Multiplayer?
 
-Yes. Smart! works in multiplayer on dedicated servers (Windows and Linux). Every feature — scaling, Auto-Connect, Extend, Smart Upgrade, Smart Restore, and Smart Dismantle — works when you play as a client, with normal build costs, and everything Smart! places is a standard replicated building that other players can see, use, and dismantle.
+Yes. Smart! works in multiplayer on dedicated servers (Windows and Linux). Every feature — scaling, Auto-Connect, Extend, Smart Walking, Smart Upgrade, Smart Restore, and Smart Dismantle — works when you play as a client, with normal build costs, and everything Smart! places is a standard replicated building that other players can see, use, and dismantle.
 
 Install the same Smart! version on the server and on every client; the Mod Manager keeps them matched. Multiplayer is newer than single-player, so if something behaves differently in a session than it does solo, please report it. See [Compatibility and Multiplayer](Compatibility-and-Multiplayer).
 
@@ -132,6 +132,14 @@ Some parts became supported later than Extend itself. For example, power poles, 
 Yes. Scaled Extend returned on February 23, 2026.
 
 Activate Extend on a valid source, then use X/Y scaling to add copies and rows. Z scaling, Z spacing, and stagger are hidden while Scaled Extend is active because they do not apply to that topology.
+
+## Can Smart! Build Belt Or Pipe Runs That Turn Corners Or Climb Slopes?
+
+Yes. Smart Walking lays one connected belt or pipe run that turns corners, climbs slopes, and routes to a destination, instead of a straight, uniform grid.
+
+Hold a stackable conveyor pole (for belts) or stackable pipeline support (for pipes), press `K` to open the Smart Panel, then click the **Smart Walking** button. Steer the leading segment forward one piece at a time with the existing scaling controls, then fire the build gun to build the whole run at once, at normal cost.
+
+It works in single-player and as a client on a dedicated server. See [Smart Walking](Smart-Walking).
 
 ## Why Are Miners Or Some Special Buildables Unsupported?
 

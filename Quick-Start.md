@@ -37,6 +37,7 @@ If you prefer mouse wheel control, hold a Smart modifier:
 - Use Steps to make a ramp-like foundation pattern.
 - Use Auto-Connect with a small row of splitters and machines.
 - Use Extend after you have one working production module.
+- Try [Smart Walking](Smart-Walking) to lay a belt or pipe run that turns corners and climbs slopes to a destination.
 
 ## What Smart! Does Not Do
 

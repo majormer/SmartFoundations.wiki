@@ -54,3 +54,22 @@ While holding one of these modes, use `Num 8`, `Num 5`, or mouse wheel to adjust
 ## Double-Tap Num 0
 
 Double-tapping `Num 0` with no mode key held toggles Smart Auto-Connect and Extend for the current session. This is useful when Smart! is trying to help but you want one normal placement.
+
+## Smart Walking
+
+[Smart Walking](Smart-Walking) lays one connected run that turns corners and climbs slopes. There are no new keybinds — it reuses the scaling controls, applied to the active leading segment.
+
+Hold a stackable conveyor pole or pipeline support, press `K` to open the Smart Panel, then click the "Smart Walking" button (it only shows for buildables that can be walked).
+
+| Control | What it does |
+|---------|--------------|
+| `Num 8` / `Num 5` (or hold `X` + wheel) | Advance the run (`Num 8` / wheel up), or back up (`Num 5` / wheel down) |
+| Hold `,` | Turn the corner |
+| Hold `;` | Set the gap to the next pole |
+| Hold `I` | Raise the run for a slope |
+| Hold `Y` | Shift the segment sideways |
+| `K` | Open the segment panel |
+| `Left Mouse` | Commit the whole run |
+| `Escape` | Cancel the run |
+
+These are the same Scale-X, Rotation, Spacing, Steps, and Stagger controls used elsewhere on this page; only the active segment moves while the rest of the run stays locked. You stay free to move the whole time.
