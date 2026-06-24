@@ -63,7 +63,7 @@ Hold a stackable conveyor pole or pipeline support, press `K` to open the Smart 
 
 | Control | What it does |
 |---------|--------------|
-| `Num 8` / `Num 5` (or hold `X` + wheel) | Advance the run (`Num 8` / wheel up), or back up (`Num 5` / wheel down) |
+| Mouse wheel, `Num 8` / `Num 5`, or Scale-X | Advance the run (wheel up or `Num 8`), or back up (wheel down or `Num 5`) |
 | Hold `,` | Turn the corner |
 | Hold `;` | Set the gap to the next pole |
 | Hold `I` | Raise the run for a slope |
@@ -72,4 +72,4 @@ Hold a stackable conveyor pole or pipeline support, press `K` to open the Smart 
 | `Left Mouse` | Commit the whole run |
 | `Escape` | Cancel the run |
 
-These are the same Scale-X, Rotation, Spacing, Steps, and Stagger controls used elsewhere on this page; only the active segment moves while the rest of the run stays locked. You stay free to move the whole time.
+Advancing reuses Scale-X but also responds to a bare mouse wheel in walk mode (no need to hold `X` as you would for grid scaling); turn, gap, rise, and shift reuse the Rotation, Spacing, Steps, and Stagger modes. Only the active segment moves while the rest of the run stays locked, and you stay free to move the whole time.

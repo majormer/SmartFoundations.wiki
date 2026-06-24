@@ -27,7 +27,7 @@ Smart Walking reuses the controls you already know from grid scaling — they ju
 
 | To do this | Use the control |
 |---|---|
-| Advance a segment / back up | Scale **X** (advance forward; scroll down to undo the last segment) |
+| Advance a segment / back up | Mouse wheel (up advances, down undoes the last segment), `Num 8` / `Num 5`, or your Scale-X keybind |
 | Turn a corner | **Rotation** |
 | Set the gap to the next pole | **Spacing** |
 | Climb or descend a slope | **Steps** (rise) |
