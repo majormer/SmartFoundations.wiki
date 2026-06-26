@@ -1,6 +1,6 @@
 # Auto-Connect
 
-Auto-Connect tries to create belts, pipes, and power lines for a Smart! preview when the connection is obvious.
+Auto-Connect tries to create belts, pipes, hyper tubes, and power lines for a Smart! preview when the connection is obvious.
 
 It is intentionally cautious. If Smart! is not sure the connection is valid, it skips it instead of building a messy or broken layout.
 
@@ -33,6 +33,18 @@ Smart! can preview pipe connections where the pipe endpoints are compatible.
 **Scaled pipeline supports build a pipe run.** When you scale a line of Pipeline Supports or Pipeline Wall Supports, Smart! plumbs a connected pipe run between the copies — the same way a scaled line of Conveyor Poles builds a belt run. Fluid flows through the whole run, and each support's own snap point stays free, so you can still connect a pipe to it by hand. The ground support's height and its top-piece angle carry across the whole line, so a sloped run stays consistent.
 
 > Screenshot placeholder: pipe junction grid with preview pipes.
+
+## Hyper Tube Auto-Connect
+
+Use Hyper Tube Auto-Connect when scaling:
+
+- Stackable hyper tube supports.
+
+**Scaled hyper tube supports build a hyper tube run.** When you scale a line of Stackable Hyper Tube Supports, Smart! lays a connected hyper tube run between the copies — the same way a scaled line of Conveyor Poles builds a belt run or Pipeline Supports build a pipe run. The run follows the line's spacing and height and can climb steeply, and each support's own snap point stays free, so you can still connect a hyper tube to it by hand.
+
+Hyper Tube Auto-Connect has its **own enable toggle and routing mode**, independent from pipes — set them from the Smart Panel, the in-build Auto-Connect settings (hold `U`), or the mod config. See [Settings Reference](Settings-Reference).
+
+> Screenshot placeholder: a scaled line of hyper tube supports with the connecting hyper tube run.
 
 ## Power Auto-Connect
 

@@ -25,6 +25,15 @@ Use these settings to control pipe previews.
 - Choose routing style: auto, 2D auto, straight, curve, noodle, or horizontal-to-vertical.
 - Choose pipe indicator style where available.
 
+## Hyper Tube Auto-Connect
+
+Use these settings to control hyper tube previews, separately from pipes.
+
+- Enable or disable hyper tube Auto-Connect.
+- Choose routing style: auto, 2D auto, straight, curve, noodle, or horizontal-to-vertical.
+
+There is a single hyper tube buildable, so there is no tier or indicator setting.
+
 ## Power Auto-Connect
 
 Use these settings to control power cable previews.

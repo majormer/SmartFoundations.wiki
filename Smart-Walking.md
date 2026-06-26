@@ -1,6 +1,6 @@
 # Smart Walking
 
-Smart Walking lays one connected run — belts or pipes on stackable poles — that turns corners, climbs slopes, and routes exactly where you want it. Instead of a straight, uniform grid, you steer the run forward one segment at a time and build it all in a single click.
+Smart Walking lays one connected run — belts, pipes, or hyper tubes on stackable poles and supports — that turns corners, climbs slopes, and routes exactly where you want it. Instead of a straight, uniform grid, you steer the run forward one segment at a time and build it all in a single click.
 
 > Screenshot placeholder: a belt run walking around a corner and up a slope, with the Smart Walking panel open.
 
@@ -12,10 +12,11 @@ Use it when a straight run will not do:
 - Climb a slope with a continuous pipe run.
 - Lay a long conveyor line that bends to follow your factory's layout.
 - Reach a far-off destination while you stay put and watch through the Smart! Camera.
+- Run a hyper tube up a steep climb to a distant platform or outpost.
 
 ## How To Start
 
-1. Hold a **stackable conveyor pole** (for belts) or a **stackable pipeline support** (for pipes) in the build gun.
+1. Hold a **stackable conveyor pole** (for belts), a **stackable pipeline support** (for pipes), or a **stackable hyper tube support** (for hyper tubes) in the build gun.
 2. Press `K` to open the Smart! Panel.
 3. Click **Smart Walking**. (The button only appears for buildables that can be walked.)
 
@@ -43,10 +44,11 @@ Press `K` while walking to open the Smart Walking panel — an editable list of 
 - Edit any segment and the run rebuilds from there forward.
 - Choose the run's **tier**, **routing**, belt **flow direction**, or pipe **style** for the whole path.
 
-## Belts And Pipes
+## Belts, Pipes, And Hyper Tubes
 
 - **Belts** carry a tier, a routing mode, and a flow direction (forward or backward).
 - **Pipes** carry a tier and a routing mode, and flow either way once connected, so they have no direction.
+- **Hyper tubes** carry a routing mode and, like pipes, have no direction. Because a hyper tube doesn't sag, its run can climb far more steeply than a belt, and there is a single hyper tube buildable, so there is no tier to choose.
 
 The whole run uses one tier and one routing — mixing belt tiers on a single line would just bottleneck it at the slowest belt. Add splitters, mergers, or valves to the finished run the normal way.
 
