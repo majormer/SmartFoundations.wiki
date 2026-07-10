@@ -4,6 +4,7 @@
 - [Quick Start](Quick-Start)
 - [Videos and Tutorials](Videos-and-Tutorials)
 - [Controls](Controls)
+- [Controller & Steam Deck](Controller-and-Steam-Deck)
 - [Smart Panel and HUD](Smart-Panel-and-HUD)
 - [FAQ](FAQ)
 
