@@ -25,15 +25,6 @@ Use these settings to control pipe previews.
 - Choose routing style: auto, 2D auto, straight, curve, noodle, or horizontal-to-vertical.
 - Choose pipe indicator style where available.
 
-## Hyper Tube Auto-Connect
-
-Use these settings to control hyper tube previews, separately from pipes.
-
-- Enable or disable hyper tube Auto-Connect.
-- Choose routing style: auto, 2D auto, straight, curve, noodle, or horizontal-to-vertical.
-
-There is a single hyper tube buildable, so there is no tier or indicator setting.
-
 ## Power Auto-Connect
 
 Use these settings to control power cable previews.
@@ -52,7 +43,19 @@ Use these settings to control power cable previews.
 
 ## Scaling
 
-- Auto-Hold on grid change locks the hologram after you modify the grid. This helps keep a large preview from moving accidentally.
+- Auto-Hold on grid change locks the hologram after you modify the grid, so a large preview doesn't move accidentally. **On by default** (as of 32.1.2) — turn it off here if you'd rather the hologram stay free to reposition, and the vanilla Hold key releases any individual lock.
+- **Player Relative Controls** — makes building follow the direction you're looking instead of fixed compass axes: the mouse wheel grows the build toward wherever you're facing, and the numpad becomes a compass (away/toward, right/left, up/down). Applies to scaling, spacing, steps, stagger, and rotation. **Off by default** — your classic controls are unchanged until you turn it on, and the Smart Panel always stays on fixed X/Y/Z. See [Controls](Controls) for the full breakdown. (Added in 34.1.0.)
+
+## Scroll Increments
+
+Found under **Building Behavior** in the mod settings. How much each mouse-wheel notch changes a grid transform. These four increments are shared by Grid scaling, Extend, Restore, and Smart Walking, so tuning them here changes the feel everywhere you scroll to build. (Added in 33.5.3.)
+
+- **Spacing Increment** (m) — meters of spacing added per scroll notch (also Extend spacing and a Walk segment's advance).
+- **Steps Increment** (m) — meters of stepping per notch (also a Walk segment's rise).
+- **Stagger Increment** (m) — meters of stagger per notch (also a Walk segment's shift).
+- **Rotation Increment** (deg) — degrees of rotation per notch (also a Walk segment's turn).
+
+Defaults are 0.5 m and 5°. The distance increments accept 0.1–8 m; rotation accepts 0.5–90°.
 
 ## Smart Panel
 

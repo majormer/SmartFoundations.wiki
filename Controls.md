@@ -49,27 +49,31 @@ Some keys are held to temporarily change what the increase/decrease controls do.
 | `,` | Rotation | Making a horizontal arc |
 | `U` | Recipe | Choosing or clearing a recipe |
 
-While holding one of these modes, use `Num 8`, `Num 5`, or mouse wheel to adjust the value. Press `Num 0` to cycle which axis or option the mode is editing.
+While holding one of these modes, use `Num 8`, `Num 5`, or mouse wheel to adjust the value. Press `Num 0` — or quickly **re-tap the mode key you're holding** — to switch which axis the mode is editing, without reaching for the numpad.
+
+## Stagger: Stack and Flat
+
+Stagger has four patterns, grouped into two families:
+
+- **Stack** — a vertical pile that leans as it rises.
+- **Flat** — a row that drifts sideways as it runs.
+
+`Num 0` toggles between Stack and Flat, re-tapping the Stagger key (`Y`) switches the direction within the family, and `Num 9` / `Num 3` jump straight to Stack or Flat.
+
+## Player Relative Controls (optional)
+
+Turn on **Player Relative Controls** in the mod settings (Building Behavior) and building follows the direction you're looking instead of fixed compass axes:
+
+- The **mouse wheel** grows the build toward wherever you're facing.
+- The numpad becomes a **compass**: `Num 8` / `Num 5` away from and toward you, `Num 6` / `Num 4` to your right and left, `Num 9` / `Num 3` up and down.
+- While you hold a transform mode, the HUD names what the wheel is driving — **Forward**, **Lateral**, or **Vertical** — and a quick re-tap of the mode key switches between them.
+
+It's off by default, so your classic controls are unchanged until you switch it on. The Smart Panel always stays on fixed X/Y/Z.
+
+## Repeat a recent restore
+
+Hold `U` and press `Num 9` to step through the Smart Restore presets you've applied this session (newest first), or `Num 3` to step back. Each one arms just like pressing **Apply** in the Smart Panel — so placing the same restore over and over is just aim, click, `U` + `Num 9`, aim, click.
 
 ## Double-Tap Num 0
 
 Double-tapping `Num 0` with no mode key held toggles Smart Auto-Connect and Extend for the current session. This is useful when Smart! is trying to help but you want one normal placement.
-
-## Smart Walking
-
-[Smart Walking](Smart-Walking) lays one connected run that turns corners and climbs slopes. There are no new keybinds — it reuses the scaling controls, applied to the active leading segment.
-
-Hold a stackable conveyor pole or pipeline support, press `K` to open the Smart Panel, then click the "Smart Walking" button (it only shows for buildables that can be walked).
-
-| Control | What it does |
-|---------|--------------|
-| Mouse wheel, `Num 8` / `Num 5`, or Scale-X | Advance the run (wheel up or `Num 8`), or back up (wheel down or `Num 5`) |
-| Hold `,` | Turn the corner |
-| Hold `;` | Set the gap to the next pole |
-| Hold `I` | Raise the run for a slope |
-| Hold `Y` | Shift the segment sideways |
-| `K` | Open the segment panel |
-| `Left Mouse` | Commit the whole run |
-| `Escape` | Cancel the run |
-
-Advancing reuses Scale-X but also responds to a bare mouse wheel in walk mode (no need to hold `X` as you would for grid scaling); turn, gap, rise, and shift reuse the Rotation, Spacing, Steps, and Stagger modes. Only the active segment moves while the rest of the run stays locked, and you stay free to move the whole time.
