@@ -68,3 +68,7 @@ Controls:
 - Use `Num 8`, `Num 5`, or mouse wheel.
 
 Current Smart! builds support Z-axis rotation for horizontal arcs. Vertical arch rotation is not currently an active feature.
+
+---
+
+_Last updated: 2026-05-22 · Smart! v30.0.0_

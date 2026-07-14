@@ -50,3 +50,7 @@ Depending on the source module and current support, Extend may copy:
 - Power connections.
 
 Always check the preview before building. Complex factory modules can still need manual cleanup.
+
+---
+
+_Last updated: 2026-05-22 · Smart! v30.0.0_

@@ -68,3 +68,7 @@ Smart Walking works in single-player and as a client on a dedicated server (Wind
 - Lay the straight sections first, then turn — each turn pivots the heading, and the next advance follows the new direction.
 - Back up removes segments from the end. There is no partial undo of a turn mid-run, so back up to the point you want and re-steer.
 - Use the [Smart Camera](Smart-Camera) to route long runs without walking the whole way.
+
+---
+
+_Last updated: 2026-06-26 · Smart! v33.1.0_

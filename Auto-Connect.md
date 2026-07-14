@@ -68,3 +68,7 @@ Check:
 - Power poles still have free connection slots.
 
 Some layouts still need a manual connection afterward. That is normal.
+
+---
+
+_Last updated: 2026-06-26 · Smart! v33.1.0_

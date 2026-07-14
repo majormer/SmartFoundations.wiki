@@ -39,3 +39,7 @@ That keeps shared presets honest: importing one never skips progression.
 
 - [Extend](Extend) — the feature whose layouts Restore can capture.
 - [Smart Panel and HUD](Smart-Panel-and-HUD) — where the `Presets >>` button lives.
+
+---
+
+_Last updated: 2026-06-12 · Smart! v32.1.0_

@@ -46,3 +46,7 @@ Smart! Blueprints works in single-player and in multiplayer on dedicated servers
 - [Grid Scaling](Grid-Scaling) - how Smart! scales anything into a grid.
 - [Auto-Connect](Auto-Connect) - connecting belts, pipes, and power for non-blueprint builds.
 - [Settings Reference](Settings-Reference) - the Blueprint Auto-Connect switch.
+
+---
+
+_Last updated: 2026-07-14 · Smart! v34.2.1_

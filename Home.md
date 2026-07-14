@@ -43,3 +43,7 @@ Start here:
 ## Current Note
 
 This wiki is being rebuilt to match the current version of Smart!. Some screenshots are still placeholders until fresh images are captured.
+
+---
+
+_Last updated: 2026-06-26 · Smart! v33.1.0_

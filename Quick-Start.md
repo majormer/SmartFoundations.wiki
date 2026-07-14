@@ -42,3 +42,7 @@ If you prefer mouse wheel control, hold a Smart modifier:
 ## What Smart! Does Not Do
 
 Smart! does not create free buildings or resources. If you do not have enough materials, the build will fail just like a normal Satisfactory build.
+
+---
+
+_Last updated: 2026-06-26 · Smart! v33.1.0_

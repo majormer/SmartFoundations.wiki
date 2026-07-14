@@ -75,3 +75,7 @@ When reporting an issue, include:
 - Whether Auto-Connect or Extend was involved.
 - Single-player or multiplayer.
 - Host or client, if multiplayer.
+
+---
+
+_Last updated: 2026-05-22 · Smart! v30.0.0_

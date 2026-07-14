@@ -50,3 +50,7 @@ If there is overflow from refunds, Smart! can spawn a dismantle crate near you.
 ## Conveyor Warning
 
 Large conveyor upgrades are complicated because Satisfactory groups belts and lifts into conveyor chain actors internally. Smart! includes stabilization and diagnostics, but very large upgrades may still need a save/reload if the game reports unsettled chain state afterward.
+
+---
+
+_Last updated: 2026-05-22 · Smart! v30.0.0_

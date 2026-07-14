@@ -29,3 +29,7 @@ Multiplayer is newer than single-player, so if something behaves differently in 
 ## Blueprint Designer
 
 Smart! works inside the Blueprint Designer just like it does in the open world: scale grids, Auto-Connect belts and pipes, and use Extend and Scaled Extend on buildings in the designer. Everything Smart! builds is captured into the saved blueprint, so your blueprints come out complete.
+
+---
+
+_Last updated: 2026-06-24 · Smart! v33.0.0_

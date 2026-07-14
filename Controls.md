@@ -77,3 +77,7 @@ Hold `U` and press `Num 9` to step through the Smart Restore presets you've appl
 ## Double-Tap Num 0
 
 Double-tapping `Num 0` with no mode key held toggles Smart Auto-Connect and Extend for the current session. This is useful when Smart! is trying to help but you want one normal placement.
+
+---
+
+_Last updated: 2026-07-10 · Smart! v34.1.0_

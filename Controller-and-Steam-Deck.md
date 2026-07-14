@@ -2,7 +2,7 @@
 
 > ⚠️ **Experimental / community-contributed.** Smart! was built for keyboard + mouse and has no
 > official controller *bindings* — you map its keys with **Steam Input** (Steam's per-game
-> controller layout editor). As of **34.1.1** the mod does ship one setting made for controllers:
+> controller layout editor). As of **34.2.0** the mod does ship one setting made for controllers:
 > **Tap to Toggle Transform Modes** (see below), which makes a Steam Input radial menu drive
 > Smart!'s modes natively. Feedback and better layouts are very welcome in the
 > [Discord](https://discord.gg/SgXY4CwXYw) #help channel.
@@ -63,7 +63,7 @@ Smart!'s transform **modes** — Spacing (`;`), Steps (`I`), Stagger (`Y`), Rota
 Recipe (`U` on a factory) — are normally **hold-to-activate**: you hold the key while scrolling.
 A Steam Input radial selection is a momentary *tap*, so a radial can't hold a key for you. That's
 what the **Tap to Toggle Transform Modes** setting is for *(Mod Savegame Settings → Smart! →
-Building Behavior, off by default; added in 34.1.1 —
+Building Behavior, off by default; added in 34.2.0 —
 [issue #482](https://github.com/majormer/SmartFoundations/issues/482))*.
 
 With the setting **on**:
@@ -120,3 +120,7 @@ one clickable), so it leans harder on the Panel:
 The community pioneered this — big thanks to **BartekS**, whose `Smart! combos` Steam layout and
 experimentation shaped the mapping above, and to **The teacher** for pushing on big-factory Deck
 play. If you build a better layout, please share it in #help.
+
+---
+
+_Last updated: 2026-07-14 · Smart! v34.2.1_

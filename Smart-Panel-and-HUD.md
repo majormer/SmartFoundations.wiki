@@ -69,3 +69,7 @@ Use it for:
 - Running the upgrade.
 
 See [Smart Upgrade](Smart-Upgrade).
+
+---
+
+_Last updated: 2026-06-24 · Smart! v33.0.0_
