@@ -33,6 +33,17 @@ Use these settings to control power cable previews.
 - Choose connection mode.
 - Set connection range.
 - Reserve pole connections so Smart! does not fill every slot.
+- **Daisy-Chain Power When Scaling** — when Upgraded Power Connectors are unlocked, scaling a factory or generator along Smart's X axis wires each copy directly to the next one instead of running a pole to each, matching the common manifold layout without a separate Extend pass. The Smart Panel can override it for the current build, and the HUD reports the effective choice. It respects each connector's available capacity. **On by default.** (Added in 34.2.0.)
+
+## Blueprint Auto-Connect
+
+A separate switch for the seams between scaled copies of your **own** blueprints — independent of Belt and Pipe Auto-Connect above, so blueprint copies can keep wiring together even when regular auto-connect is off.
+
+- **Blueprint Seam Auto-Connect** — enable or disable auto-connecting the belts and pipes between scaled blueprint copies. **On by default.** (Added in 34.2.0.)
+
+## Auto-Connect Behavior
+
+- **Nearby Logistics Range** — how far splitters, mergers, pipe junctions, and pipe floor holes reach toward factory ports when auto-connecting. Lower it to keep Auto-Connect from reaching into neighboring factory groups. **Defaults to 25 m** (the previous fixed behavior). (Added in 34.2.0.)
 
 ## Extend
 
