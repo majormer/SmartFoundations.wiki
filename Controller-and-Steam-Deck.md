@@ -1,10 +1,11 @@
 # Controller & Steam Deck (Experimental)
 
 > ⚠️ **Experimental / community-contributed.** Smart! was built for keyboard + mouse and has no
-> official controller support. There's no in-game controller binding for Smart! actions — instead
-> you map them with **Steam Input** (Steam's per-game controller layout editor). Nothing here
-> touches the mod's code; it's all Steam configuration. Feedback and better layouts are very
-> welcome in the [Discord](https://discord.gg/SgXY4CwXYw) #help channel.
+> official controller *bindings* — you map its keys with **Steam Input** (Steam's per-game
+> controller layout editor). As of **34.1.1** the mod does ship one setting made for controllers:
+> **Tap to Toggle Transform Modes** (see below), which makes a Steam Input radial menu drive
+> Smart!'s modes natively. Feedback and better layouts are very welcome in the
+> [Discord](https://discord.gg/SgXY4CwXYw) #help channel.
 
 ## Why this works with no conflicts
 
@@ -35,7 +36,7 @@ feature — all scaling axes, spacing, steps, stagger, rotation, recipe, restore
 | **R4** (hold) | Bulk dismantle — hold `Left Ctrl` |
 | **Right trackpad — swipe** | Mouse-wheel emulation → adjusts the held axis / active mode (and vanilla rotate when no mode is active) |
 | **Left trackpad — radial** | The numpad: `Num 8`/`Num 5` (X ±), `Num 6`/`Num 4` (Y ±), `Num 9`/`Num 3` (Z ±), `Num 0` (cycle axis), `Num 1` (toggle arrows) |
-| **Right trackpad — click** | *(optional)* "Smart Modes" radial: `;` `I` `Y` `,` `U` — see the note below |
+| **Right trackpad — click** | "Smart Modes" radial: `;` `I` `Y` `,` `U` — turn on **Tap to Toggle Transform Modes** and each pick latches its mode (see below) |
 | **Gyro** *(optional)* | Mouse aim for fine build-gun pointing |
 
 With just the paddles + two trackpads, you get: all discrete scaling (left-pad radial), continuous
@@ -56,21 +57,43 @@ on R5 — literally everything else. Native movement/build controls stay on the 
 7. *(Optional)* set **Gyro** to "As Mouse", gated behind a button or trackpad touch, for fine aim.
 8. **Save**, and if you like, **Export/Publish** it as a community layout so others can grab it.
 
-## Working with transform modes today
+## Transform modes on a controller: Tap to Toggle
 
 Smart!'s transform **modes** — Spacing (`;`), Steps (`I`), Stagger (`Y`), Rotation (`,`),
-Recipe (`U`) — are **hold-to-activate**. A Steam Input radial selection is a momentary *tap*, so a
-radial can't cleanly "hold" a mode. Two good options on the current version:
+Recipe (`U` on a factory) — are normally **hold-to-activate**: you hold the key while scrolling.
+A Steam Input radial selection is a momentary *tap*, so a radial can't hold a key for you. That's
+what the **Tap to Toggle Transform Modes** setting is for *(Mod Savegame Settings → Smart! →
+Building Behavior, off by default; added in 34.1.1 —
+[issue #482](https://github.com/majormer/SmartFoundations/issues/482))*.
 
-- **Recommended:** change modes from the **Smart Panel** (R5 → `K`). No holding required, and every
-  mode + value is right there. Use the left-pad numpad radial and right-pad wheel for the live
-  scaling once you've set the mode.
-- **Advanced:** map the mode keys to paddles/holds you physically keep pressed while you scroll —
-  workable, but fiddly.
+With the setting **on**:
 
-A planned enhancement, **[optional tap-to-toggle modes (issue #482)](https://github.com/majormer/SmartFoundations/issues/482)**,
-would let a single tap latch a mode on/off — which makes a live "Smart Modes" radial feel fully
-native. It has **no committed timeline**; the layout above is fully usable without it.
+- **Tap a mode key once** → the mode switches **on** and stays on. Scroll the right trackpad
+  (mouse wheel) to adjust; the numpad radial's `Num 0` still cycles the mode's axis/target.
+- **Tap the same key again** → the mode switches **off** and the hologram is released.
+- **Tap a different mode key** → it **switches** modes directly — exactly what a "Smart Modes"
+  radial wants. One radial with `;` `I` `Y` `,` `U` gives you the whole modal surface, tap by tap.
+- The HUD shows the active mode the same way it does for a held key, so you always see what a
+  scroll will change.
+
+Things that always release a latched mode (so you can't get stuck in one): putting the build gun
+away, leaving build mode, switching to a **different building**, or opening any Smart! panel.
+Placing a building and continuing with the *same* building keeps the mode on — just like holding
+the key through the placement would.
+
+A few boundaries to know:
+
+- `U` latches only on **factories** (Recipe mode). On splitters/mergers, junctions, supports, and
+  power poles, `U` opens the Auto-Connect settings walker and remains hold-to-use — bind it to a
+  paddle you can hold if you use that surface a lot (or use the Smart Panel, which covers it all).
+- With the setting **off**, everything behaves exactly as it always has — holds, plus the
+  quick re-tap-of-a-held-key gesture that cycles the target. (In tap-to-toggle, re-tapping exits
+  the mode instead; use `Num 0` on the left-pad radial to cycle targets.)
+- **If anything ever feels wrong, just switch the setting off** — it's fully self-contained, and
+  the classic hold behavior returns instantly. Then please tell us in #help what happened.
+
+The **Smart Panel** (R5 → `K`) remains the zero-setup alternative: every mode and value in one
+form, no holding, no latching, works regardless of this setting.
 
 ## Steam Controller (original) variant
 
@@ -82,6 +105,15 @@ one clickable), so it leans harder on the Panel:
 - **Right trackpad** → mouse wheel (live adjust) — it's already the "mouse" pad
 - Use a **Mode Shift** (hold left grip) to expose a second radial for the mode keys + `Left Ctrl`
   dismantle
+
+## Known quirks
+
+- **Input prompts may flicker** between controller and keyboard/mouse icons: Smart! binds are
+  keyboard keys sent by Steam Input, so Satisfactory sees "mixed" input. Cosmetic only.
+- **Trackpad scroll can feel jumpy** (up/down flips) depending on your Mouse Wheel settings —
+  try lowering the wheel sensitivity or switching the pad to a scroll-wheel *region* rather than
+  swipe. A directional-swipe alternative is being considered.
+- Found something else? Tell us in #help — this page evolves with your reports.
 
 ## Credits
 

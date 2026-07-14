@@ -45,6 +45,7 @@ Use these settings to control power cable previews.
 
 - Auto-Hold on grid change locks the hologram after you modify the grid, so a large preview doesn't move accidentally. **On by default** (as of 32.1.2) — turn it off here if you'd rather the hologram stay free to reposition, and the vanilla Hold key releases any individual lock.
 - **Player Relative Controls** — makes building follow the direction you're looking instead of fixed compass axes: the mouse wheel grows the build toward wherever you're facing, and the numpad becomes a compass (away/toward, right/left, up/down). Applies to scaling, spacing, steps, stagger, and rotation. **Off by default** — your classic controls are unchanged until you turn it on, and the Smart Panel always stays on fixed X/Y/Z. See [Controls](Controls) for the full breakdown. (Added in 34.1.0.)
+- **Tap to Toggle Transform Modes** — tap a transform key (Spacing, Steps, Stagger, Rotation, or Recipe on a factory) to switch that mode on; tap it again to switch it off; tap a different one to change modes. Made for controllers, the Steam Deck, and accessibility setups — Steam Input radial/touch menus send quick taps and cannot hold a key. Holstering, changing buildings, or opening a panel always releases the mode. **Off by default** — the classic hold-to-use behavior is untouched until you turn it on, and turning it back off restores it instantly. See [Controller & Steam Deck](Controller-and-Steam-Deck) for radial-menu setups. (Added in 34.1.1.)
 
 ## Scroll Increments
 
