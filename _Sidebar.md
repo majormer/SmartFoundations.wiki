@@ -13,6 +13,7 @@
 - [Grid Scaling](Grid-Scaling)
 - [Transforms](Transforms)
 - [Auto-Connect](Auto-Connect)
+- [Blueprints](Blueprints)
 - [Extend](Extend)
 - [Smart Walking](Smart-Walking)
 - [Smart Restore](Smart-Restore)
