@@ -1,8 +1,10 @@
 # Supported Buildings
 
-Smart! supports many buildables, especially those with normal single-click placement. If a building places with one click in vanilla, Smart! can usually scale it into a grid.
+Smart! supports many buildables. Most are placed by **scaling them into a grid**; some multi-step builds — belt, pipe, and hypertube runs, and power — are **built for you through dedicated features** instead. Coverage keeps growing, so if something isn't handled yet, it may be added in a later release.
 
-## Commonly supported categories
+## Scaled directly into a grid
+
+If a building places with **one click** in vanilla, Smart! can usually scale it into a grid:
 
 - Foundations, ramps, walls, barriers, railings, walkways, and catwalks.
 - Production buildings such as constructors, assemblers, manufacturers, smelters, foundries, refineries, packagers, blenders, converters, quantum encoders, and particle accelerators.
@@ -10,21 +12,20 @@ Smart! supports many buildables, especially those with normal single-click place
 - Power poles, power towers, switches, generators, and power storage.
 - Splitters, mergers, smart splitters, programmable splitters, priority mergers, stackable supports, pipeline junctions, pumps, valves, wall holes, and floor holes.
 - Many signs, billboards, lights, and factory organization pieces.
+- Your own **blueprints**, scaled into a grid with the belt and pipe seams between copies auto-connected. See [Smart! Blueprints](Blueprints).
 
-## Not supported by design
+## Built through other features
 
-Some vanilla placements are multi-step or drag-based and do not fit Smart!'s grid-placement model:
+These are multi-step or drag-based builds. You do not scale them as a direct grid item, but Smart! still builds them for you:
 
-- Manual belts and pipes as direct grid items.
-- Conveyor lifts as direct grid items.
-- Power lines and hypertubes as direct grid items.
+- **Belts, pipes, lifts, and power lines** — created by [Auto-Connect](Auto-Connect) between what you place, or copied along with a module by [Extend](Extend).
+- **Belt, pipe, and hypertube runs** that turn corners, climb slopes, and route to a destination — laid as one connected run by [Smart Walking](Smart-Walking).
+
+## Not currently supported
+
 - Railways and train signals.
 
-Smart! can still create belts, pipes, hypertubes, lifts, and wires as part of [Auto-Connect](Auto-Connect), [Extend](Extend), or [Smart Walking](Smart-Walking). They are just not usually the primary item you scale directly.
-
-## Blueprints
-
-Your own **blueprints** can be scaled into a grid, with the belt and pipe seams between neighboring copies auto-connected. See [Smart! Blueprints](Blueprints).
+Smart!'s coverage grows over time, so this list can change between releases.
 
 ## Restricted buildings
 
