@@ -24,6 +24,7 @@
 ## Reference
 
 - [Glossary](Glossary)
+- [Supported Buildings](Supported-Buildings)
 - [Settings Reference](Settings-Reference)
 - [Compatibility and Multiplayer](Compatibility-and-Multiplayer)
 - [FAQ](FAQ)
