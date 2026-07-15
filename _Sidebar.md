@@ -23,6 +23,7 @@
 
 ## Reference
 
+- [Glossary](Glossary)
 - [Settings Reference](Settings-Reference)
 - [Compatibility and Multiplayer](Compatibility-and-Multiplayer)
 - [FAQ](FAQ)
