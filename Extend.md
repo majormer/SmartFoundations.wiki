@@ -36,7 +36,7 @@ When Extend is active, mouse wheel cycles the extension direction as long as no 
 
 Scaled Extend combines Extend with grid controls. Use it when you want several copies or several rows of the same module.
 
-Transforms such as spacing, steps, stagger, and horizontal rotation can affect Scaled Extend layouts in supported cases.
+Use X and Y scaling to add copies and rows; spacing, steps, and horizontal rotation can shape the result. Scale Z, Z spacing, and stagger are hidden while Scaled Extend is active because they do not apply to that topology.
 
 ## What Extend Copies
 
@@ -53,4 +53,4 @@ Always check the preview before building. Complex factory modules can still need
 
 ---
 
-_Last updated: 2026-05-22 · Smart! v30.0.0_
+_Last updated: 2026-07-14 · Smart! v34.2.1_

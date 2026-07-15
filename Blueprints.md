@@ -35,7 +35,7 @@ Every placed copy remains a normal, independent blueprint. You can dismantle one
 
 ## Settings
 
-The **Blueprint Auto-Connect** setting (Building Behavior) controls whether Smart! wires the seams between scaled blueprint copies. It is independent of the regular Belt and Pipe Auto-Connect, so you can keep blueprint seams connecting even when nearby auto-connect is off. See [Settings Reference](Settings-Reference).
+The **Blueprint Auto-Connect** setting (its own settings section) controls whether Smart! wires the seams between scaled blueprint copies. It is independent of the regular Belt and Pipe Auto-Connect, so you can keep blueprint seams connecting even when nearby auto-connect is off. See [Settings Reference](Settings-Reference).
 
 ## Multiplayer
 

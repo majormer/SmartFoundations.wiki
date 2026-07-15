@@ -62,7 +62,7 @@ on R5 — literally everything else. Native movement/build controls stay on the 
 Smart!'s transform **modes** — Spacing (`;`), Steps (`I`), Stagger (`Y`), Rotation (`,`),
 Recipe (`U` on a factory) — are normally **hold-to-activate**: you hold the key while scrolling.
 A Steam Input radial selection is a momentary *tap*, so a radial can't hold a key for you. That's
-what the **Tap to Toggle Transform Modes** setting is for *(Mod Savegame Settings → Smart! →
+what the **Tap to Toggle Transform Modes** setting is for *(Mods → Smart! →
 Building Behavior, off by default; added in 34.2.0 —
 [issue #482](https://github.com/majormer/SmartFoundations/issues/482))*.
 

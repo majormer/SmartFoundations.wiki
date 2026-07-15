@@ -129,7 +129,7 @@ Some parts became supported later than Extend itself. For example, power poles, 
 
 ## Can I Scale Extend?
 
-Yes. Scaled Extend returned on February 23, 2026.
+Yes. Scaled Extend was added on February 23, 2026.
 
 Activate Extend on a valid source, then use X/Y scaling to add copies and rows. Z scaling, Z spacing, and stagger are hidden while Scaled Extend is active because they do not apply to that topology.
 

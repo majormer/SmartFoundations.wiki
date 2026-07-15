@@ -19,10 +19,10 @@ Smart! will charge the normal material cost for all 9 foundations.
 
 With a buildable hologram active:
 
-- Press `Num 8` to increase X.
-- Press `Num 5` to decrease X.
+- Press `Num 8` or `Num 5` to increase or decrease the active axis (X by default).
 - Press `Num 6` or `Num 4` to adjust Y.
 - Press `Num 9` or `Num 3` to adjust Z.
+- Press `Num 0` to change which axis `Num 8` / `Num 5` adjust.
 
 If you prefer mouse wheel control, hold a Smart modifier:
 
@@ -45,4 +45,4 @@ Smart! does not create free buildings or resources. If you do not have enough ma
 
 ---
 
-_Last updated: 2026-06-26 · Smart! v33.1.0_
+_Last updated: 2026-07-14 · Smart! v34.2.1_

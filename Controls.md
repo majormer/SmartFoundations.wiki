@@ -23,7 +23,7 @@ Smart! controls are available in **Options > Keybindings > "Smart! Mod Controls"
 | `Y` | Hold Stagger mode |
 | `,` | Hold Rotation mode |
 | `Num 0` | Cycle the active mode's axis |
-| `U` | Recipe mode / clear selected recipe |
+| `U` | Recipe mode on a factory (clears the selected recipe); Auto-Connect settings on other buildables |
 | `Num 1` | Toggle direction arrows |
 | `Mouse Wheel` | Adjust the active Smart mode, or vanilla rotate when no Smart mode is active |
 

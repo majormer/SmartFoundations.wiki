@@ -50,7 +50,7 @@ Controls:
 
 - Hold `Y`.
 - Use `Num 8`, `Num 5`, or mouse wheel.
-- Press `Num 0` to cycle X, Y, ZX, and ZY.
+- Press `Num 0` to toggle between the **Stack** and **Flat** stagger families; re-tap `Y` to switch direction within a family (`Num 9` / `Num 3` jump straight to Stack or Flat).
 
 ## Rotation
 
@@ -71,4 +71,4 @@ Current Smart! builds support Z-axis rotation for horizontal arcs. Vertical arch
 
 ---
 
-_Last updated: 2026-05-22 · Smart! v30.0.0_
+_Last updated: 2026-07-14 · Smart! v34.2.1_
