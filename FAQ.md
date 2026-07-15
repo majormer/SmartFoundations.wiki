@@ -54,7 +54,7 @@ Check the simple things first:
 
 - You are holding the build gun.
 - You have an active buildable hologram.
-- The control is still bound under Options > Controls > Mods.
+- The control is still bound under Options > Keybindings > "Smart! Mod Controls".
 - You are not typing into a search box or another UI.
 - The selected buildable is supported by the Smart feature you are trying to use.
 
@@ -192,4 +192,4 @@ For Extend or Auto-Connect issues, include a screenshot of the source layout bef
 
 ---
 
-_Last updated: 2026-06-24 · Smart! v33.0.0_
+_Last updated: 2026-07-14 · Smart! v34.2.1_

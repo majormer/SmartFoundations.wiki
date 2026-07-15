@@ -8,13 +8,13 @@ Check:
 
 - You are holding the build gun.
 - You have an active buildable hologram.
-- Smart! controls are still bound under Options > Controls > Mods.
+- Smart! controls are still bound under Options > Keybindings > "Smart! Mod Controls".
 - You are not typing in a search box or another UI.
 - The Smart! mod is enabled.
 
 Default panel key: `K`.
 
-> Screenshot placeholder: Smart! controls in the Satisfactory controls menu.
+> Screenshot placeholder: Smart! controls in Satisfactory Options > Keybindings > "Smart! Mod Controls".
 
 ## Mouse Wheel Rotates Instead Of Scaling
 
@@ -78,4 +78,4 @@ When reporting an issue, include:
 
 ---
 
-_Last updated: 2026-05-22 · Smart! v30.0.0_
+_Last updated: 2026-07-14 · Smart! v34.2.1_

@@ -2,6 +2,8 @@
 
 This page explains what the Smart! settings are for. Names may vary slightly between versions.
 
+Find them from the **Main Menu → Mods → Smart!**. Changes made here **persist between saves and between sessions**. (Keybinds are separate — see [Controls](Controls).)
+
 > Screenshot placeholder: Smart Settings Form showing the major settings sections.
 
 ## Belt Auto-Connect

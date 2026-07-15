@@ -1,8 +1,8 @@
 # Controls
 
-Smart! controls are available in Satisfactory's controls menu under Mods, so you can rebind them.
+Smart! controls are available in **Options > Keybindings > "Smart! Mod Controls"**, so you can rebind them. (Smart! Camera's keys are in the adjacent **"Smart! Camera Controls"** section.)
 
-> Screenshot placeholder: Satisfactory Options > Controls > Mods showing Smart! keybinds.
+> Screenshot placeholder: Satisfactory Options > Keybindings > "Smart! Mod Controls" showing Smart! keybinds.
 
 ## Default Keys
 
@@ -80,4 +80,4 @@ Double-tapping `Num 0` with no mode key held toggles Smart Auto-Connect and Exte
 
 ---
 
-_Last updated: 2026-07-10 · Smart! v34.1.0_
+_Last updated: 2026-07-14 · Smart! v34.2.1_
