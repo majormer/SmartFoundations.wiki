@@ -46,4 +46,4 @@ This wiki is being rebuilt to match the current version of Smart!. Some screensh
 
 ---
 
-_Last updated: 2026-06-26 · Smart! v33.1.0_
+_Last updated: 2026-07-14 · Smart! v34.2.1_

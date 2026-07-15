@@ -72,4 +72,4 @@ See [Smart Upgrade](Smart-Upgrade).
 
 ---
 
-_Last updated: 2026-06-24 · Smart! v33.0.0_
+_Last updated: 2026-07-14 · Smart! v34.2.1_

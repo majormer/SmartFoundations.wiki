@@ -14,6 +14,7 @@ A preset can capture:
 - Spacing, Steps, Stagger, and Rotation.
 - The selected production recipe.
 - Auto-Connect settings.
+- Paint and customization for each part — swatch, pattern, material, skin, and custom colors, captured at save time and replayed anywhere. (Presets saved before this was added keep working; re-capture a module to give it paint memory.)
 - A restored Extend topology — a whole factory-module layout, not just the numbers.
 
 ## Using Presets
@@ -42,4 +43,4 @@ That keeps shared presets honest: importing one never skips progression.
 
 ---
 
-_Last updated: 2026-06-12 · Smart! v32.1.0_
+_Last updated: 2026-07-14 · Smart! v34.2.1_

@@ -53,4 +53,4 @@ Large conveyor upgrades are complicated because Satisfactory groups belts and li
 
 ---
 
-_Last updated: 2026-05-22 · Smart! v30.0.0_
+_Last updated: 2026-07-14 · Smart! v34.2.1_

@@ -30,4 +30,4 @@ Some supporting objects may not be grouped if they spawn outside the active Smar
 
 ---
 
-_Last updated: 2026-05-22 · Smart! v30.0.0_
+_Last updated: 2026-07-14 · Smart! v34.2.1_

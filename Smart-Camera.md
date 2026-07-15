@@ -79,4 +79,4 @@ The PiP widget is hit-test invisible, so it should not block normal mouse clicks
 
 ---
 
-_Last updated: 2026-06-12 · Smart! v32.1.0_
+_Last updated: 2026-07-14 · Smart! v34.2.1_
