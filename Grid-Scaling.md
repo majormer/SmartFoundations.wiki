@@ -34,6 +34,10 @@ The exact direction follows the buildable's rotation. If you rotate the hologram
 
 Smart! can grow a grid in the opposite direction by using negative values. This is useful when the starting point is on the far side of a layout and you want the grid to grow back toward you.
 
+## Large Grids
+
+Smart! is built to scale far. Grids of many thousands of buildings stay responsive, and growing a grid only adds the new part — everything you already placed stays put instead of the whole preview redrawing. Jumping straight to a very large grid fills in progressively over a moment or two rather than freezing while everything appears at once. (Extremely large grids are still bounded by how much the game engine can hold at one time; Smart! will warn you as you approach that limit. If a placement is too large for the game to accept in one click, Smart! now refuses it with a "Placement too large" message instead of failing silently — your preview stays up, so just scale it down a step or two, place, and continue the grid from there.)
+
 ## Supported Buildables
 
 Smart! works best with standard buildables that have a known size and normal placement behavior. Some special Satisfactory holograms are more complicated and may need dedicated Smart! support.
@@ -42,6 +46,4 @@ Pole-style buildables scale too — Conveyor Poles, Pipeline Supports, and Pipel
 
 If a buildable does not scale correctly, try a smaller test first and report the buildable name in an issue.
 
----
-
-_Last updated: 2026-06-12 · Smart! v32.1.0_
+_Last updated: 2026-08-16 · Smart! v34.3.1_
