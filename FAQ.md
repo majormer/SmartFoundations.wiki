@@ -46,7 +46,13 @@ Install the same Smart! version on the server and on every client; the Mod Manag
 
 ## Will Smart! Work With Satisfactory 1.2?
 
-Yes. Smart! runs on Satisfactory 1.2 — it was rebuilt for the 1.2 engine and is the current supported version. If you are coming from a 1.1 build, just update Smart! through the Mod Manager.
+Smart! 34.4.0 requires Satisfactory 1.2.4 / CL 502094 or newer with SML 3.12.x. Older game builds are unsupported; update the game and mods together.
+
+## Why Doesn't Smart! Load On My Dedicated Server After Updating To 1.2?
+
+As of Satisfactory 1.2, every mod except SML must live in `FactoryGame/Mods/GameFeatures/` instead of the flat `FactoryGame/Mods/` layout 1.1 used. The Satisfactory Mod Manager moves your existing mods into the new folder automatically when it updates them for 1.2, but if you deploy to your dedicated server by hand (copying files yourself instead of letting the Mod Manager manage the server), that move does not happen on its own. The server keeps looking in the old location, the mod fails to load, and any companion mod that depends on it (Smart Camera, for example) fails too.
+
+Fix: move `Mods/SmartFoundations` into `Mods/GameFeatures/SmartFoundations` on the server yourself (create the `GameFeatures` folder if it is missing), or let the Mod Manager handle server deployment so this happens automatically on every update.
 
 ## Why Do My Controls Do Nothing?
 
@@ -92,9 +98,9 @@ Smart! also has an **Auto-Hold** setting that locks the hologram automatically a
 
 ## What Is The Infinite Nudge Issue?
 
-Infinite Nudge is a common compatibility topic.
+**Fixed in v33.2.0.** Older versions of Smart! had a conflict with Infinite Nudge: holding a Smart! modifier (X/Z) to scale a grid could also rotate the hologram at the same time, because Smart!'s own temporary lock on the building was read by Infinite Nudge as "ready to scroll-rotate." As of v33.2.0, Smart! only claims the scroll wheel for the moments it's actually managing the building (a modifier held, or Auto-Hold keeping a scaled grid pinned) — a building you lock yourself still works with Infinite Nudge exactly as it always has.
 
-If Smart! controls, placement, or nudging behave strangely, test with Infinite Nudge and Infinite Zoop disabled. Smart! watches the build gun's nudge/placement state while managing its own previews, so overlapping build-gun mods can interfere with each other.
+If you are on v33.2.0 or later and still see odd wheel/rotation behavior with Infinite Nudge or another build-gun mod installed, please report it — that would be a new conflict, not the one described above.
 
 ## Why Did Auto-Connect Skip Belts, Pipes, Or Power?
 
@@ -129,9 +135,9 @@ Some parts became supported later than Extend itself. For example, power poles, 
 
 ## Can I Scale Extend?
 
-Yes. Scaled Extend was added on February 23, 2026.
+Yes. Scaled Extend returned on February 23, 2026.
 
-Activate Extend on a valid source, then use X/Y scaling to add copies and rows. Z scaling, Z spacing, and stagger are hidden while Scaled Extend is active because they do not apply to that topology.
+Activate Extend on a valid source, then use X/Y scaling to add copies and rows. Z scaling adds vertical layers, and Z spacing sets the floor interval. Each layer repeats the horizontal module; Smart! does not automatically connect belts or pipes between floors.
 
 ## Can Smart! Build Belt Or Pipe Runs That Turn Corners Or Climb Slopes?
 
@@ -192,4 +198,4 @@ For Extend or Auto-Connect issues, include a screenshot of the source layout bef
 
 ---
 
-_Last updated: 2026-07-14 · Smart! v34.2.1_
+_Last updated: 2026-10-06 · Smart! v34.4.0_

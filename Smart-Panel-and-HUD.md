@@ -11,7 +11,7 @@ Open it with `K`.
 Use the Smart Settings Form for:
 
 - Grid size.
-- Spacing, Steps, Stagger, and Rotation.
+- Spacing, Steps, Stagger, and Rotation. The Rotation row also has an **X/Y selector** that chooses which grid axis the rotation builds up along — X curves the run, Y fans the rows out (see [Transforms](Transforms)).
 - Recipe selection.
 - Belt Auto-Connect settings.
 - Pipe Auto-Connect settings.
@@ -21,6 +21,8 @@ Use the Smart Settings Form for:
 The panel has **Apply**, **Reset**, and **Close** buttons in a row under the header. Depending on your settings, changes may apply immediately or wait until you click Apply; Reset returns the settings to their defaults.
 
 > Screenshot placeholder: Smart Settings Form with Auto-Connect settings visible.
+
+With **Apply Immediately** off, **Apply** also rebuilds Auto-Connect previews using your pending choices. For blueprint placements, X/Y/Z spacing changes override the configured defaults for the current blueprint session.
 
 ## Smart Walking
 
@@ -72,4 +74,4 @@ See [Smart Upgrade](Smart-Upgrade).
 
 ---
 
-_Last updated: 2026-07-14 · Smart! v34.2.1_
+_Last updated: 2026-10-06 · Smart! v34.4.0_

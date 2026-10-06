@@ -36,8 +36,13 @@ If you prefer mouse wheel control, hold a Smart modifier:
 - Build a row of constructors with extra spacing.
 - Use Steps to make a ramp-like foundation pattern.
 - Use Auto-Connect with a small row of splitters and machines.
+- Scale one of your own blueprints into a small grid and watch the belts/pipes wire between the copies ([Smart Blueprints](Smart-Blueprints)).
 - Use Extend after you have one working production module.
-- Try [Smart Walking](Smart-Walking) to lay a belt, pipe, or hyper tube run that turns corners and climbs slopes to a destination.
+- Try [Smart Walking](Smart-Walking) for a connected belt, pipe, or hypertube run that turns and climbs.
+
+## Build Normally For a While
+
+Press **Num Decimal** to disable Smart building assistance for this session, then select a recipe again. You can place normally without changing saved settings. Press the key again to re-enable assistance. See [Smart Assistance](Smart-Assistance), including how to rebind the toggle.
 
 ## What Smart! Does Not Do
 
@@ -45,4 +50,4 @@ Smart! does not create free buildings or resources. If you do not have enough ma
 
 ---
 
-_Last updated: 2026-07-14 · Smart! v34.2.1_
+_Last updated: 2026-10-06 · Smart! v34.4.0_

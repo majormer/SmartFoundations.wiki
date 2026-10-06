@@ -27,6 +27,8 @@ Use these settings to control pipe previews.
 - Choose routing style: auto, 2D auto, straight, curve, noodle, or horizontal-to-vertical.
 - Choose pipe indicator style where available.
 
+With **Apply Immediately** off, press **Apply** to rebuild the preview using the selected pipe tier, style, and routing. Toggling Pipe Auto-Connect off and back on restores its previews at the current placement.
+
 ## Hypertube Auto-Connect
 
 A separate switch for hypertube previews, independent of Pipe Auto-Connect.
@@ -48,7 +50,15 @@ Use these settings to control power cable previews.
 
 A separate switch for the seams between scaled copies of your **own** blueprints — independent of Belt and Pipe Auto-Connect above, so blueprint copies can keep wiring together even when regular auto-connect is off.
 
-- **Blueprint Seam Auto-Connect** — enable or disable auto-connecting the belts and pipes between scaled blueprint copies. **On by default.** (Added in 34.2.0.)
+- **Blueprint Seam Auto-Connect** — enable or disable auto-connecting the belts, pipes, and eligible power connections between scaled blueprint copies. **On by default.** (Added in 34.2.0.)
+
+Power seam connections additionally require **Power Auto-Connect**. Each cable uses a matching power-pole socket with available capacity; internal wires and the two faces of a wall outlet count separately.
+
+## Blueprint Spacing Defaults
+
+Under **Building Behavior**, **Blueprint Default X/Y/Z Spacing (m)** choose the starting gap for each axis of a new blueprint build session. Each defaults to **1 m** and accepts **0-100 m**. Zero allows flush tiling; very short gaps may leave no room for belt or pipe seams.
+
+Panel spacing overrides last for the current blueprint session, including repeated placements. Selecting a different blueprint or holstering starts a fresh session with your defaults. Settings are read live; no world reload is needed.
 
 ## Auto-Connect Behavior
 
@@ -97,4 +107,4 @@ Defaults are 0.5 m and 5°. The distance increments accept 0.1–8 m; rotation a
 
 ---
 
-_Last updated: 2026-07-14 · Smart! v34.2.1_
+_Last updated: 2026-10-06 · Smart! v34.4.0_

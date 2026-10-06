@@ -9,6 +9,7 @@ Smart! controls are available in **Options > Keybindings > "Smart! Mod Controls"
 | Key | What it does |
 |-----|--------------|
 | `K` | Open or close the Smart Panel |
+| `Num Decimal` | Toggle Smart building assistance for this session |
 | `Num 8` | Increase the active value |
 | `Num 5` | Decrease the active value |
 | `Num 6` | Increase Y grid count |
@@ -26,6 +27,14 @@ Smart! controls are available in **Options > Keybindings > "Smart! Mod Controls"
 | `U` | Recipe mode on a factory (clears the selected recipe); Auto-Connect settings on other buildables |
 | `Num 1` | Toggle direction arrows |
 | `Mouse Wheel` | Adjust the active Smart mode, or vanilla rotate when no Smart mode is active |
+
+## Temporarily Disable Smart
+
+Press **Num Decimal** to toggle Smart building assistance for your current session. Disabling cancels the active Smart preview. Select a recipe again to place normally, including vanilla blueprints too large for a Smart placement. Press the same key to re-enable assistance.
+
+Your saved mod settings stay intact. The choice survives recipe changes and holstering, and each multiplayer player controls their own assistance. Rebind **Toggle Smart (Session)** in Options if your keyboard has no numpad. This is separate from the double-tap Num 0 shortcut below.
+
+See [Smart Assistance](Smart-Assistance) for the full workflow.
 
 ## Basic Scaling
 
@@ -80,4 +89,4 @@ Double-tapping `Num 0` with no mode key held toggles Smart Auto-Connect and Exte
 
 ---
 
-_Last updated: 2026-07-14 · Smart! v34.2.1_
+_Last updated: 2026-10-06 · Smart! v34.4.0_

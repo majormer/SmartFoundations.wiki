@@ -10,6 +10,7 @@
 
 ## Features
 
+- [Smart Assistance](Smart-Assistance)
 - [Grid Scaling](Grid-Scaling)
 - [Transforms](Transforms)
 - [Auto-Connect](Auto-Connect)
