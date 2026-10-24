@@ -1,3 +1,5 @@
+[English](Support-Development) · [Deutsch](de-Support-Development) · [Español](es-Support-Development) · [Français](fr-Support-Development) · [Italiano](it-Support-Development) · [日本語](ja-Support-Development) · [한국어](ko-Support-Development) · [Polski](pl-Support-Development) · [Português (Brasil)](pt-BR-Support-Development) · [Русский](ru-Support-Development) · [Türkçe](tr-Support-Development) · [简体中文](zh-Hans-Support-Development) · [繁體中文](zh-Hant-Support-Development) · [Български](bg-Support-Development) · [Magyar](hu-Support-Development) · [Norsk](no-Support-Development) · [Українська](uk-Support-Development) · [Tiếng Việt](vi-Support-Development) · [العربية](ar-Support-Development) · [فارسی](fa-Support-Development) · [ไทย](th-Support-Development)
+
 # Support Development
 
 Smart! is a passion project built for the Satisfactory community. Development, testing, documentation, support, and release work all take time.

@@ -1,0 +1,42 @@
+[English](Smart-Assistance) · [Deutsch](de-Smart-Assistance) · [Español](es-Smart-Assistance) · [Français](fr-Smart-Assistance) · [Italiano](it-Smart-Assistance) · [日本語](ja-Smart-Assistance) · [한국어](ko-Smart-Assistance) · [Polski](pl-Smart-Assistance) · [Português (Brasil)](pt-BR-Smart-Assistance) · [Русский](ru-Smart-Assistance) · [Türkçe](tr-Smart-Assistance) · [简体中文](zh-Hans-Smart-Assistance) · [繁體中文](zh-Hant-Smart-Assistance) · [Български](bg-Smart-Assistance) · [Magyar](hu-Smart-Assistance) · [Norsk](no-Smart-Assistance) · [Українська](uk-Smart-Assistance) · [Tiếng Việt](vi-Smart-Assistance) · [العربية](ar-Smart-Assistance) · [فارسی](fa-Smart-Assistance) · [ไทย](th-Smart-Assistance)
+
+> 공통 스크린샷에는 영어 인터페이스가 표시됩니다.
+
+# Smart 어시스턴스
+
+저장된 모드 설정을 편집하지 않고 잠시 동안 정상적으로 배치하려면 **Smart 전환 (세션)**을 사용하세요.
+
+## 어시스턴스 끄기 또는 켜기
+
+1. **숫자 키패드의 소수점** 또는 재할당한 Smart 전환 (세션) 키를 누릅니다.
+2. 비활성화하면 현재 Smart 미리보기가 취소됩니다. 건물 또는 청사진 레시피를 다시 선택하세요.
+3. 일반적인 새티스팩토리 배치 방식으로 건설하세요.
+4. 토글을 다시 눌러 Smart 어시스턴스를 다시 활성화합니다.
+
+이 선택 사항은 현재 세션 동안 레시피를 변경하거나 장비를 거둔 후에도 유지됩니다. 저장된 그리드, 자동 연결 또는 확장 구성을 덮어쓰지 않습니다. 각 멀티플레이어 플레이어는 자신의 어시스턴스를 제어합니다.
+
+![Smart! 건설 지원을 끈 상태에서도 Smart Camera의 내장 뷰가 대형 팬 홀로그램 하나를 따라갑니다.](https://raw.githubusercontent.com/wiki/majormer/SmartFoundations/images/v35/camera-built-in.png)
+
+Smart! 건설 지원을 끈 상태에서도 Smart Camera의 내장 뷰가 대형 팬 홀로그램 하나를 따라갑니다.
+
+지원을 꺼도 일반 건설 조작은 사용할 수 있습니다. Smart Camera는 자체 작은 뷰를 계속 제공할 수 있습니다.
+
+## 대형 바닐라 청사진
+
+Smart 건설에는 안전한 페이로드 한도가 있습니다. 어시스턴스를 비활성화하면 대형 바닐라 청사진을 다시 선택하고 Smart의 추가 그리드 또는 이음새 연결 없이 정상적으로 배치할 수 있습니다. 이는 Smart 배치의 한도를 늘리거나 재료를 무료로 제공하지는 않습니다.
+
+## 키 재할당
+
+**옵션 > 키 바인딩 > Smart! 모드 제어**에서 **Smart 전환 (세션)**을 찾으세요. 키보드에 숫자 키패드가 없는 경우 편리한 키를 선택하세요. 어시스턴스가 꺼져 있어도 이 동작은 계속 사용할 수 있습니다.
+
+숫자 0을 두 번 누르는 것은 별도의 자동 연결/확장 단축키이며, 이 토글을 대체하지 않습니다.
+
+## 관련 항목
+
+- [조작](ko-Controls)
+- [Smart! 청사진](ko-Blueprints)
+- [호환성 및 멀티플레이어](ko-Compatibility-and-Multiplayer)
+
+---
+
+_마지막 업데이트: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (릴리스 초안)_

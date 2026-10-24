@@ -1,0 +1,59 @@
+[English](Home) · [Deutsch](de-Home) · [Español](es-Home) · [Français](fr-Home) · [Italiano](it-Home) · [日本語](ja-Home) · [한국어](ko-Home) · [Polski](pl-Home) · [Português (Brasil)](pt-BR-Home) · [Русский](ru-Home) · [Türkçe](tr-Home) · [简体中文](zh-Hans-Home) · [繁體中文](zh-Hant-Home) · [Български](bg-Home) · [Magyar](hu-Home) · [Norsk](no-Home) · [Українська](uk-Home) · [Tiếng Việt](vi-Home) · [العربية](ar-Home) · [فارسی](fa-Home) · [ไทย](th-Home)
+
+> Die gemeinsam verwendeten Screenshots zeigen die englische Benutzeroberfläche.
+
+# Smart! Wiki
+
+Smart! hilft dir, in Satisfactory größere, sauberere Fabriken mit weniger wiederholten Klicks zu bauen.
+
+Nutze es, wenn du ein Raster aus Fundamenten platzieren, Maschinen ausrichten, einen funktionierenden Produktionsblock kopieren, die Logistik automatisch verbinden oder viele Förderbänder und Rohre nach dem Freischalten einer besseren Stufe upgraden möchtest.
+
+Smart! verwendet weiterhin normale Satisfactory-Bauobjekte und normale Materialkosten. Es ist ein Bau-Helfer, kein Creative-Mode- oder Free-Build-Mod.
+
+![Smart Skalierungs-Panel neben einer Vorschau aus drei mal drei Fundamenten](https://raw.githubusercontent.com/wiki/majormer/SmartFoundations/images/v35/scaling.png)
+
+## Neu bei Smart!?
+
+Starte hier:
+
+- [Schnellstart](de-Quick-Start)
+- [Videos und Tutorials](de-Videos-and-Tutorials)
+- [Steuerung](de-Controls)
+- [Smart-Panel und HUD](de-Smart-Panel-and-HUD)
+- [Häufig gestellte Fragen](de-FAQ)
+- [Fehlerbehebung](de-Troubleshooting)
+
+Durchstöbere die [Funktionsgalerie](de-Feature-Gallery) und die [Bauobjektgalerie](de-Buildable-Gallery) für Beispiele im Spiel.
+
+## Hauptfunktionen
+
+- [Smart Hilfe](de-Smart-Assistance): Schaltet die Smart Bauwerkzeuge vorübergehend für deine Sitzung aus.
+- [Raster-Skalierung](de-Grid-Scaling): Platziere viele Kopien desselben Bauteils gleichzeitig.
+- [Transformationen](de-Transforms): Füge Abstand, Stufen, Versatz oder gebogene Layouts hinzu.
+- [Auto-Verbindung](de-Auto-Connect): Zeige automatisch Vorschauen von Förderbändern, Rohren, Hypertubes und Stromleitungen.
+- [Smart Baupläne](de-Smart-Blueprints): Skaliere deine eigenen Baupläne in ein Raster, verdrahtet miteinander.
+- [Erweitern](de-Extend): Kopiere ein bestehendes funktionierendes Fabrikmodul.
+- [Smart Gehen](de-Smart-Walking): Lege eine verbundene Förderband-, Rohr-, Hypertube-, Schienen- oder Fahrzeugpfad-Route neu an oder setze sie fort.
+- [Smart Wiederherstellen](de-Smart-Restore): Speichere, teile und verwende Smart!-Setups und ganze Modul-Layouts erneut.
+- [Smart Upgrade](de-Smart-Upgrade): Führe Upgrades oder Downgrades für Förderbänder, Förderlifte und Rohre durch oder verbessere Strommasten in Stapeln.
+- [Smart Demontieren](de-Smart-Dismantle): Demontiere Smart-erstellte Gruppen über das standardmäßige Bauplan-Demontieren.
+- [Smart Camera](de-Smart-Camera): Zusätzliche Bild-im-Bild-Ansichten mit Live-Layout-Bearbeitung und Speicherumfängen.
+
+## Nützliche Referenzen
+
+- [Einstellungen-Referenz](de-Settings-Reference)
+- [Kompatibilität und Mehrspieler](de-Compatibility-and-Multiplayer)
+- [Häufig gestellte Fragen](de-FAQ)
+- [Geschichte und Danksagungen](de-History-and-Credits)
+- [Entwicklung unterstützen](de-Support-Development)
+- [Screenshot-Checkliste](de-Screenshot-Checklist)
+
+## Abgedeckte Version
+
+Dies ist der lokale Dokumentationsentwurf für **Smart! 35.0.0 und Smart Camera 2.0.0**. Aktualisiere beide Mods zusammen, wenn ihre koordinierten kompatiblen Veröffentlichungen verfügbar sind; kombiniere Camera 2.0 nicht mit einem älteren Smart-Paket. Diese Entwurfsseiten kündigen keine Veröffentlichung an.
+
+Beginne mit dem gemeinsamen [Panel und HUD](de-Smart-Panel-and-HUD), [Gehen fortsetzen](de-Smart-Walking), [Förderlift-gestützte Auto-Verbindung](de-Auto-Connect) und [Bauplan-Nahtverbindungen](de-Blueprints).
+
+---
+
+_Zuletzt aktualisiert: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (Entwurfsfassung)_

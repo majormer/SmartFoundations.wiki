@@ -1,0 +1,59 @@
+[English](Home) · [Deutsch](de-Home) · [Español](es-Home) · [Français](fr-Home) · [Italiano](it-Home) · [日本語](ja-Home) · [한국어](ko-Home) · [Polski](pl-Home) · [Português (Brasil)](pt-BR-Home) · [Русский](ru-Home) · [Türkçe](tr-Home) · [简体中文](zh-Hans-Home) · [繁體中文](zh-Hant-Home) · [Български](bg-Home) · [Magyar](hu-Home) · [Norsk](no-Home) · [Українська](uk-Home) · [Tiếng Việt](vi-Home) · [العربية](ar-Home) · [فارسی](fa-Home) · [ไทย](th-Home)
+
+> Las capturas compartidas muestran la interfaz en inglés.
+
+# Wiki de Smart!
+
+Smart! te ayuda a construir fábricas más grandes y limpias en Satisfactory con menos clics repetidos.
+
+Úsalo cuando quieras colocar una cuadrícula de cimientos, alinear máquinas, copiar un bloque de producción funcional, conectar automáticamente la logística o mejorar muchas cintas y tuberías después de desbloquear un nivel superior.
+
+Smart! sigue utilizando edificios normales de Satisfactory y costes de materiales normales. Es un asistente de construcción, no un mod de modo creativo o de construcción libre.
+
+![Panel de Escalado de Smart junto a una vista previa de cimientos de tres por tres](https://raw.githubusercontent.com/wiki/majormer/SmartFoundations/images/v35/scaling.png)
+
+## ¿Nuevo en Smart!?
+
+Empieza aquí:
+
+- [Inicio Rápido](es-Quick-Start)
+- [Videos y Tutoriales](es-Videos-and-Tutorials)
+- [Controles](es-Controls)
+- [Panel de Smart y HUD](es-Smart-Panel-and-HUD)
+- [Preguntas Frecuentes](es-FAQ)
+- [Solución de Problemas](es-Troubleshooting)
+
+Explora la [Galería de Funciones](es-Feature-Gallery) y la [Galería de Construcciones](es-Buildable-Gallery) para ver ejemplos dentro del juego.
+
+## Funciones Principales
+
+- [Smart Asistencia](es-Smart-Assistance): desactiva temporalmente las herramientas de construcción de Smart para tu sesión.
+- [Escalado de cuadrícula](es-Grid-Scaling): coloca muchas copias del mismo objeto construible a la vez.
+- [Transformaciones](es-Transforms): añade espaciado, incrementos, escalonado o diseños curvos.
+- [Auto-conexión](es-Auto-Connect): previsualiza cintas, tuberías, Hipertubos y líneas eléctricas automáticamente.
+- [Smart Planos](es-Smart-Blueprints): escala tus propios planos en una cuadrícula, conectados entre sí.
+- [Extensión](es-Extend): copia un módulo de fábrica funcional existente.
+- [Smart Recorrido](es-Smart-Walking): coloca o reanuda una ruta conectada de cinta, tubería, Hipertubo, vía de tren o Ruta de vehículo.
+- [Smart Restaurar](es-Smart-Restore): guarda, comparte y reproduce configuraciones de Smart! y diseños completos de módulos.
+- [Smart Mejorar](es-Smart-Upgrade): mejora o degrada cintas, cintas elevadoras y tuberías, o mejora postes de electricidad, en lotes.
+- [Smart Desmontar](es-Smart-Dismantle): desmonta grupos construidos con Smart mediante el Desmontaje de planos nativo.
+- [Smart Camera](es-Smart-Camera): vistas de imagen en imagen de objetos asociados con edición de diseño en vivo y ámbitos de guardado.
+
+## Referencias útiles
+
+- [Referencia de ajustes](es-Settings-Reference)
+- [Compatibilidad y multijugador](es-Compatibility-and-Multiplayer)
+- [Preguntas frecuentes](es-FAQ)
+- [Historial y créditos](es-History-and-Credits)
+- [Apoyar el desarrollo](es-Support-Development)
+- [Lista de comprobación de capturas de pantalla](es-Screenshot-Checklist)
+
+## Versión cubierta
+
+Este es el borrador de documentación local para **Smart! 35.0.0 y Smart Camera 2.0.0**. Actualiza los dos mods juntos cuando estén disponibles sus lanzamientos coordinados compatibles; no emparejes Camera 2.0 con un paquete Smart más antiguo. Estas páginas de borrador no anuncian la publicación.
+
+Comienza con el [Panel y HUD](es-Smart-Panel-and-HUD) compartido, la [reanudación de Recorrido](es-Smart-Walking), la [Auto-conexión asistida por cinta elevadora](es-Auto-Connect) y las [conexiones de unión de planos](es-Blueprints).
+
+---
+
+_Última actualización: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (borrador de lanzamiento)_

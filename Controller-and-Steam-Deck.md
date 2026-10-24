@@ -1,3 +1,5 @@
+[English](Controller-and-Steam-Deck) · [Deutsch](de-Controller-and-Steam-Deck) · [Español](es-Controller-and-Steam-Deck) · [Français](fr-Controller-and-Steam-Deck) · [Italiano](it-Controller-and-Steam-Deck) · [日本語](ja-Controller-and-Steam-Deck) · [한국어](ko-Controller-and-Steam-Deck) · [Polski](pl-Controller-and-Steam-Deck) · [Português (Brasil)](pt-BR-Controller-and-Steam-Deck) · [Русский](ru-Controller-and-Steam-Deck) · [Türkçe](tr-Controller-and-Steam-Deck) · [简体中文](zh-Hans-Controller-and-Steam-Deck) · [繁體中文](zh-Hant-Controller-and-Steam-Deck) · [Български](bg-Controller-and-Steam-Deck) · [Magyar](hu-Controller-and-Steam-Deck) · [Norsk](no-Controller-and-Steam-Deck) · [Українська](uk-Controller-and-Steam-Deck) · [Tiếng Việt](vi-Controller-and-Steam-Deck) · [العربية](ar-Controller-and-Steam-Deck) · [فارسی](fa-Controller-and-Steam-Deck) · [ไทย](th-Controller-and-Steam-Deck)
+
 # Controller & Steam Deck (Experimental)
 
 > ⚠️ **Experimental / community-contributed.** Smart! was built for keyboard + mouse and has no
@@ -24,6 +26,10 @@ The highest-leverage thing you can do is bind **one button to the Smart Panel** 
 The Panel is a full on-screen form you navigate with the stick + `A`, and it exposes **every** Smart!
 feature — all scaling axes, spacing, steps, stagger, rotation, recipe, restore, and toggles — with
 **no key-holding at all**. If you do nothing else, this alone makes Smart! usable on a controller.
+
+## Smart! 35 task navigation
+
+The same `K` binding now opens the shared Scaling / Walking / Upgrade / Restore window. Available tasks depend on the held building. Keep a pointer mapping available for task tabs, numeric controls and the small help buttons. Bind `F8` if you want the HUD/Camera layout editor. These additions do not replace your existing Steam Input layout; controller use remains experimental.
 
 ## Recommended Steam Deck layout
 
@@ -123,4 +129,4 @@ play. If you build a better layout, please share it in #help.
 
 ---
 
-_Last updated: 2026-07-14 · Smart! v34.2.1_
+_Last updated: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (release draft)_

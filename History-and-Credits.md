@@ -1,3 +1,5 @@
+[English](History-and-Credits) · [Deutsch](de-History-and-Credits) · [Español](es-History-and-Credits) · [Français](fr-History-and-Credits) · [Italiano](it-History-and-Credits) · [日本語](ja-History-and-Credits) · [한국어](ko-History-and-Credits) · [Polski](pl-History-and-Credits) · [Português (Brasil)](pt-BR-History-and-Credits) · [Русский](ru-History-and-Credits) · [Türkçe](tr-History-and-Credits) · [简体中文](zh-Hans-History-and-Credits) · [繁體中文](zh-Hant-History-and-Credits) · [Български](bg-History-and-Credits) · [Magyar](hu-History-and-Credits) · [Norsk](no-History-and-Credits) · [Українська](uk-History-and-Credits) · [Tiếng Việt](vi-History-and-Credits) · [العربية](ar-History-and-Credits) · [فارسی](fa-History-and-Credits) · [ไทย](th-History-and-Credits)
+
 # History and Credits
 
 Smart! has a long history in the Satisfactory modding community.

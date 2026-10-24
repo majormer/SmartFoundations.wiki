@@ -1,0 +1,78 @@
+[English](Blueprints) · [Deutsch](de-Blueprints) · [Español](es-Blueprints) · [Français](fr-Blueprints) · [Italiano](it-Blueprints) · [日本語](ja-Blueprints) · [한국어](ko-Blueprints) · [Polski](pl-Blueprints) · [Português (Brasil)](pt-BR-Blueprints) · [Русский](ru-Blueprints) · [Türkçe](tr-Blueprints) · [简体中文](zh-Hans-Blueprints) · [繁體中文](zh-Hant-Blueprints) · [Български](bg-Blueprints) · [Magyar](hu-Blueprints) · [Norsk](no-Blueprints) · [Українська](uk-Blueprints) · [Tiếng Việt](vi-Blueprints) · [العربية](ar-Blueprints) · [فارسی](fa-Blueprints) · [ไทย](th-Blueprints)
+
+> Ortak ekran görüntüleri İngilizce arayüzü gösterir.
+
+# Smart! Şablonları
+
+Kaydedilmiş bir Şablonu bir Smart ızgarasında tekrarlayın ve komşu kopyalar arasındaki uyumlu uç noktaları bağlayın. Her kopya ayrı bir yerleşik Şablon olarak kalır; Smart, aralarındaki bağlantıları normal inşaat maliyetiyle ekler.
+
+## Bağlamayı planladığınız bağlantıları tasarlayın
+
+Bağlamak istediğiniz kenarlarda **açık uçlar** bırakın: bant, boru, Hipertüp veya Demiryolu uçları veya yönlendirilmiş Araç Yolu uç noktaları. Bir makine veya dağıtıcı portu tek başına, yakındaki her eşleşen portu bağlama talebi değildir. Net, uyumlu uç noktaları koruyun ve önizlemeyi kontrol edin.
+
+1. Tekrarlanabilir modülü yerleşik Plan Izgara Tasarımcısında kaydedin.
+2. İnşaat Silahında o Şablonu seçin.
+3. Izgarayı artırın ve aralığı ayarlayın.
+4. Dikiş önizlemelerini ve toplam malzeme maliyetini inceleyin, ardından inşa edin.
+
+## Desteklenen dikişler
+
+| Kategori | Kontrol edilecekler |
+|---|---|
+| Bantlar | Uyumlu açık uçlar ve madde akışı; yerleşik açıklık, eğri ve eğim sınırları |
+| Borular | Açık eşleşen uçlar; yerleşik yönlendirme ve uzunluk sınırları |
+| Hipertüpler | Uyumlu açık uçlar; seyahat için sürekli bir rota ve güçlendirilmiş giriş |
+| Demiryolu rayları | Boş eşleşen uç noktalar; tam spline için 100 m sınırı olan yerleşik geçerli eğriler |
+| Araç Yolları | Uyumlu yönlendirilmiş boş uçlar; seyahat yönünü ve yerleşik yol geçerliliğini koruyun |
+| Güç | Kapasiteye sahip eşleşen uygun soketler; Güç Otomatik Bağlantı'yı da etkinleştirin |
+
+Bağlantılar komşu satır ve sütunları birleştirebilir. Dikey boru/Hipertüp uç noktaları uyumlu yığılmış kopyalara katılabilir. Mevcut dahili bağlantılar korunur; dolu, belirsiz veya geçersiz uç noktalar yeni bir rota icat etme izni vermez.
+
+## Taşıma Asansörü kuyruklarını kullanarak Şablonları yığma
+
+Uygun açık taşıma asansörü kuyrukları olmadan, yığılmış kopyalar yapılandırılmış varsayılan **Z aralığını** kullanır.
+
+Taşıma Asansörü kuyrukları ile Smart, uyumlu taşıma akışına sahip zıt yönlere bakan uyumlu, çözümlenmemiş taşıma asansörü uç noktalarını arar. **Tüm ızgara için tek bir paylaşılan Z aralığı** kullanarak yığılmış kopyaları hizalamaya çalışır. Yerleşik bant kuralları izin verdiğinde bağlantı bandı hafifçe eğimli olabilir; uç noktalar mükemmel düz bir çizgi oluşturmak zorunda değildir.
+
+Bu, her şerit için ayrı bir Z ofseti değildir ve her makine portunu bağlamaz. Çelişkili veya belirsiz kuyruklar birkaç farklı kat yüksekliği tanımlayamaz. Her kuyruğun birleştirilebileceğini varsaymak yerine seçilen aralığı ve dikiş önizlemesini kontrol edin. Taşıma Asansörü yerleşimi, bant eğimi, uzunluk, kilidi açmalar ve malzemeler yerleşik kısıtlamaları korur.
+
+## Aralık ve ayarlar
+
+**Bina Davranışı** altında, ayrı **Şablon Varsayılan X/Y/Z Aralığı (m)** değerlerini ayarlayın. Varsayılanlar 1 m'dir; 0, bitişik döşemeye izin verir. Mevcut Panel aralığı, Şablon oturumu için son değerleri geçersiz kılar; Şablonu değiştirmek veya silahı kılıfa koymak yapılandırılmış varsayılanları geri yükler. Yukarıda açıklandığı gibi, Taşıma Asansörü kuyruğu hizalaması, uygun yığılmış düzenler için paylaşılan bir Z aralığını belirleyebilir.
+
+**Şablon Dikişi Otomatik Bağlantı**, olağan yakındaki Bant/Boru Otomatik Bağlantısından bağımsızdır. Güç dikişleri ayrıca **Güç Otomatik Bağlantı** gerektirir. Dahili kablolar soket kapasitesine dahil edilir ve her duvar çıkışı yüzünün kendi yuvaları vardır. Ayrı dahili devreler ayrı kalır.
+
+## Mülkiyet, sınırlar ve çok oyunculu
+
+Her kopya bağımsız olarak sökülebilir kalır. Yerleşik Tasarımcı içinde, izin verilen Smart inşaatı o Tasarımcıya aittir; Smart, Tasarımcının reddettiği bir binayı yerleştirme izni vermez.
+
+Güvenli inşaat yükü sınırı Şablon ızgaraları için de geçerlidir. Reddedilen aşırı büyük yerleşim önizlemesini korur: ızgarayı küçültün ve bölümler halinde inşa edin. Büyük bir yerleşik Şablon yerleşimi için [Smart Assistance](tr-Smart-Assistance) özelliğini devre dışı bırakın ve tekrar seçin.
+
+Çok oyunculu modu yetkili doğrulama ve normal maliyetleri kullanır. Değişen bir uç nokta veya yetersiz kaynaklar, önceden geçerli bir önizlemeyi geçersiz kılabilir. [Otomatik Bağlantı](tr-Auto-Connect) ve [Uyumluluk ve Çok Oyunculu](tr-Compatibility-and-Multiplayer) bölümüne bakın.
+
+## Yığılmış taşıma asansörü kuyruğu örneği
+
+
+![Her birinde bir Üretici ve dışarıda taşıma asansörleri bulunan iki fabrika Şablon katı. Smart!, alt katın çıkış asansörünü üst katın giriş asansörüne bağlar.](https://raw.githubusercontent.com/wiki/majormer/SmartFoundations/images/v35/blueprint-factory-floors.png)
+
+Her birinde bir Üretici ve dışarıda taşıma asansörleri bulunan iki fabrika Şablon katı. Smart!, alt katın çıkış asansörünü üst katın giriş asansörüne bağlar.
+
+Taşıma asansörlerini fabrika katının dışına yerleştirin; böylece dikey bölümleri ve gövdeleri tekrarlanan binalarla çakışmaz. Kat sınırlarında uyumlu giriş ve çıkış uçlarını açık bırakın. Smart!, bu uçları kullanarak ortak bir kat aralığı belirleyebilir ve kopyaları bağlayabilir. Bu görüntü bağlantı düzenini gösterir; üretim tarifleri ve güç bağlantıları ayrıca ayarlanmalıdır.
+
+## Demiryolu ve Araç Yolu birleşimleri
+
+![Ön planda Smart!, iki Demiryolu Şablon modülünü ortadaki ray parçasıyla birleştirir. Her iki dış uç ve iki birleşim de görünür.](https://raw.githubusercontent.com/wiki/majormer/SmartFoundations/images/v35/blueprint-rail-seam.png)
+
+Ön planda Smart!, iki Demiryolu Şablon modülünü ortadaki ray parçasıyla birleştirir. Her iki dış uç ve iki birleşim de görünür.
+
+Bağlantı kurulacak her sınırda boş bir Demiryolu ucu bırakın. Bağlantı rayı, oyunun eğrilik ve uzunluk sınırlarına uymalıdır. Rayın gözle hizalı görünmesi yetmez: önizlemenin gerçekten iki uca da bağlandığını kontrol edin.
+
+![Yönlü Araç Yolu parçaları komşu Şablon kopyalarını birleştirir. Oklar, paralel iki şeridin zıt hareket yönlerini gösterir.](https://raw.githubusercontent.com/wiki/majormer/SmartFoundations/images/v35/blueprint-vehicle-seam.png)
+
+Yönlü Araç Yolu parçaları komşu Şablon kopyalarını birleştirir. Oklar, paralel iki şeridin zıt hareket yönlerini gösterir.
+
+Yön oklarını görmek için Araç Yolu seçin. Bir çıkış ucunu uyumlu bir giriş ucuna bağlayın; yalnızca yakın olmaları yönlü bir güzergâh oluşturmaz. Buradaki renkler yeni bir Yürüme güzergâhını değil, yapı aracıyla görüntülenen yol parçalarını gösterir. Bu yakın plan, kopyalar arasındaki birleşimlere odaklanır.
+
+---
+
+_Son güncelleme: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (sürüm taslağı)_

@@ -1,50 +1,41 @@
-# Screenshot Checklist
+[English](Screenshot-Checklist) · [Deutsch](de-Screenshot-Checklist) · [Español](es-Screenshot-Checklist) · [Français](fr-Screenshot-Checklist) · [Italiano](it-Screenshot-Checklist) · [日本語](ja-Screenshot-Checklist) · [한국어](ko-Screenshot-Checklist) · [Polski](pl-Screenshot-Checklist) · [Português (Brasil)](pt-BR-Screenshot-Checklist) · [Русский](ru-Screenshot-Checklist) · [Türkçe](tr-Screenshot-Checklist) · [简体中文](zh-Hans-Screenshot-Checklist) · [繁體中文](zh-Hant-Screenshot-Checklist) · [Български](bg-Screenshot-Checklist) · [Magyar](hu-Screenshot-Checklist) · [Norsk](no-Screenshot-Checklist) · [Українська](uk-Screenshot-Checklist) · [Tiếng Việt](vi-Screenshot-Checklist) · [العربية](ar-Screenshot-Checklist) · [فارسی](fa-Screenshot-Checklist) · [ไทย](th-Screenshot-Checklist)
 
-This page tracks the screenshots needed to replace wiki placeholders. Keep screenshots clean, current, and taken from the shipping UI where possible.
+# Screenshot Guide
 
-## General
+Good Smart! screenshots explain one action or result at a time. Use a clear foundation area, small native layouts and the current interface.
 
-| Page | Needed screenshot |
-|------|-------------------|
-| Home | Smart! logo or clean in-game shot showing a Smart grid preview with HUD visible |
-| Quick Start | Smart Panel open on a simple foundation hologram with grid values set to `3 x 3 x 1` |
-| Videos and Tutorials | Two thumbnail-style cards for the current Smart! overview videos |
-| Controls | Satisfactory Options > Keybindings > "Smart! Mod Controls" showing Smart! keybinds |
+## Compose the view
 
-## UI
+- Use an oblique view to reveal spacing, steps, stagger, curves and height changes. Avoid looking along a bus when its lanes overlap in the image.
+- Keep the relevant Panel values readable beside the world preview. Do not cover the connection being explained with the Panel or a camera window.
+- Include the first and last endpoints when explaining a run; include the shared boundary for Blueprint seam connections.
+- Show flow arrows for conveyors and directed Vehicle Paths. For machine lifts, show both lift ends and the flat belt.
+- Use the default theme for general examples. Use Edit Mode screenshots specifically to explain layout/theme editing.
+- Prefer raw native captures; do not redraw the UI or imply successful construction with a mockup.
 
-| Page | Needed screenshot |
-|------|-------------------|
-| Smart Panel and HUD | Smart Settings Form open while aiming at a buildable hologram |
-| Smart Panel and HUD | Smart Settings Form with Auto-Connect sections visible |
-| Smart Panel and HUD | Smart Upgrade Panel after a radius scan |
-| Smart Panel and HUD | HUD overlay while spacing mode is active |
-| Settings Reference | Smart Settings Form sections for Belt, Pipe, Power, HUD, and Arrows |
+## Current examples
 
-## Features
+- [Scaling and the shared Panel](Grid-Scaling)
+- [Transforms](Transforms)
+- [Extend entry, regular Extend and Scaled Extend](Extend)
+- [Horizontal Water Extractor controls](Water-Extractors)
+- [Walking bus and segment controls](Smart-Walking)
+- [Restore](Smart-Restore)
+- [Shared HUD and Camera editing](Smart-Panel-and-HUD)
 
-| Page | Needed screenshot |
-|------|-------------------|
-| Grid Scaling | `5 x 3 x 1` foundation grid preview with HUD counters |
-| Transforms | Comparison image: spacing gap, stepped row, staggered row, and rotation arc |
-| Auto-Connect | Scaled splitter row preview with belts connecting into machines |
-| Auto-Connect | Pipe junction grid with preview pipes |
-| Auto-Connect | Power poles with cable previews and nearby machines connected |
-| Extend | Completed module beside a preview clone created by Extend |
-| Smart Upgrade | Upgrade Panel showing scan results for belts, lifts, pipes, and power poles |
-| Smart Upgrade | Traversal scan from a belt showing connected network results |
-| Smart Dismantle | Vanilla Blueprint Dismantle mode highlighting a Smart-placed multi-building group |
-| Smart Camera | PiP viewport showing the far end of a long Smart! foundation grid |
-| Smart Camera | Comparison strip showing Top Down, Front 45, and Periscope modes |
+- [Connected Water Extractor manifold](Water-Extractors)
+- [Stacked factory Blueprint floors](Blueprints)
+- [Populated Saved Modules example](Smart-Restore)
+- [Selected-height Elevator grid](Buildable-Gallery)
 
-## Capture Notes
+- [Railway and directed Vehicle Path seams](Blueprints)
+- [Wall-mounted Fans and Vents](Buildable-Gallery)
+- [Floor holes](Buildable-Gallery)
+- [Built-in Camera view](Smart-Camera)
+- [Independent Camera views](Smart-Camera)
 
-- Prefer default HUD/theme unless the screenshot is specifically about themes.
-- Avoid experimental branches or debug overlays unless the page is documenting diagnostics.
-- Use current keybinds and current UI labels.
-- Crop enough context to show the feature, not just the panel.
-- When showing material costs or upgrades, use a small test factory so the counts are readable.
+Screenshots illustrate the pictured state; they do not certify transport, save/load behavior or every supported building.
 
 ---
 
-_Last updated: 2026-07-14 · Smart! v34.2.1_
+_Last updated: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (release draft)_

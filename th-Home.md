@@ -1,0 +1,59 @@
+[English](Home) · [Deutsch](de-Home) · [Español](es-Home) · [Français](fr-Home) · [Italiano](it-Home) · [日本語](ja-Home) · [한국어](ko-Home) · [Polski](pl-Home) · [Português (Brasil)](pt-BR-Home) · [Русский](ru-Home) · [Türkçe](tr-Home) · [简体中文](zh-Hans-Home) · [繁體中文](zh-Hant-Home) · [Български](bg-Home) · [Magyar](hu-Home) · [Norsk](no-Home) · [Українська](uk-Home) · [Tiếng Việt](vi-Home) · [العربية](ar-Home) · [فارسی](fa-Home) · [ไทย](th-Home)
+
+> ภาพหน้าจอที่ใช้ร่วมกันแสดงอินเทอร์เฟซภาษาอังกฤษ
+
+# วิกิ Smart!
+
+Smart! ช่วยสร้างโรงงานใหญ่และเรียบร้อยขึ้นใน Satisfactory ด้วยคลิกซ้ำน้อยลง
+
+ใช้เมื่อต้องการกริดพื้น เรียงเครื่อง คัดลอกกลุ่มผลิตที่ทำงาน เชื่อมโลจิสติกส์ หรืออัปเกรดสายพานและท่อมากหลังปลดระดับใหม่
+
+Smart! ใช้อาคารและวัสดุปกติ เป็นผู้ช่วยสร้าง ไม่ใช่ม็อดสร้างฟรีหรือโหมดสร้างสรรค์
+
+![แผงขยาย Smart ข้างตัวอย่างพื้นสามคูณสาม](https://raw.githubusercontent.com/wiki/majormer/SmartFoundations/images/v35/scaling.png)
+
+## เพิ่งใช้ Smart!?
+
+เริ่มที่นี่:
+
+- [เริ่มต้นอย่างรวดเร็ว](th-Quick-Start)
+- [วิดีโอและบทสอน](th-Videos-and-Tutorials)
+- [การควบคุม](th-Controls)
+- [แผง Smart และ HUD](th-Smart-Panel-and-HUD)
+- [คำถามที่พบบ่อย](th-FAQ)
+- [แก้ไขปัญหา](th-Troubleshooting)
+
+ดูตัวอย่างในเกมที่[แกลเลอรีคุณสมบัติ](th-Feature-Gallery)และ[แกลเลอรีสิ่งปลูกสร้าง](th-Buildable-Gallery)
+
+## คุณสมบัติหลัก
+
+- [ตัวช่วย Smart](th-Smart-Assistance): ปิดเครื่องมือช่วยสร้าง Smart ชั่วคราวในเซสชัน
+- [ขยายกริด](th-Grid-Scaling): วางอาคารเดียวหลายสำเนาพร้อมกัน
+- [การแปลงรูปแบบ](th-Transforms): เพิ่มระยะ ระยะสูง สลับ หรือผังโค้ง
+- [เชื่อมต่ออัตโนมัติ](th-Auto-Connect): ตัวอย่างสายพาน ท่อ อุโมงค์ และไฟฟ้าอัตโนมัติ
+- [พิมพ์เขียว Smart](th-Smart-Blueprints): ขยายพิมพ์เขียวของตนเป็นกริดเชื่อมกัน
+- [ต่อขยาย](th-Extend): คัดลอกโมดูลโรงงานที่ทำงาน
+- [เดินแนว Smart](th-Smart-Walking): วางหรือต่อสายพาน ท่อ อุโมงค์ ราง หรือเส้นทางยานพาหนะ
+- [กู้คืน Smart](th-Smart-Restore): บันทึก แชร์ และทำซ้ำการตั้งค่า Smart! กับผังโมดูลเต็ม
+- [อัปเกรด Smart](th-Smart-Upgrade): เพิ่ม/ลดระดับสายพาน ลิฟต์ ท่อ หรือเพิ่มระดับเสาไฟเป็นชุด
+- [รื้อถอน Smart](th-Smart-Dismantle): รื้อกลุ่ม Smart ผ่านรื้อพิมพ์เขียวเดิม
+- [Smart Camera](th-Smart-Camera): มุมภาพซ้อนที่แก้ผังสดและเลือกขอบเขตบันทึกได้
+
+## อ้างอิงที่มีประโยชน์
+
+- [อ้างอิงการตั้งค่า](th-Settings-Reference)
+- [ความเข้ากันได้และผู้เล่นหลายคน](th-Compatibility-and-Multiplayer)
+- [คำถามที่พบบ่อย](th-FAQ)
+- [ประวัติและเครดิต](th-History-and-Credits)
+- [สนับสนุนการพัฒนา](th-Support-Development)
+- [รายการภาพหน้าจอ](th-Screenshot-Checklist)
+
+## รุ่นที่ครอบคลุม
+
+นี่คือร่างเอกสารในเครื่องสำหรับ **Smart! 35.0.0 และ Smart Camera 2.0.0** อัปเดตทั้งคู่เมื่อรุ่นที่เข้ากันออก อย่าจับ Camera 2.0 กับ Smart เก่า หน้าร่างนี้ไม่ใช่ประกาศเผยแพร่
+
+เริ่มจาก[แผงและ HUD](th-Smart-Panel-and-HUD)ร่วม [ต่อแนวเดิน](th-Smart-Walking) [เชื่อมด้วยลิฟต์](th-Auto-Connect) และ[รอยต่อพิมพ์เขียว](th-Blueprints)
+
+---
+
+_อัปเดตล่าสุด: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (ร่างเผยแพร่)_

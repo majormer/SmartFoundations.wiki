@@ -1,0 +1,59 @@
+[English](Home) · [Deutsch](de-Home) · [Español](es-Home) · [Français](fr-Home) · [Italiano](it-Home) · [日本語](ja-Home) · [한국어](ko-Home) · [Polski](pl-Home) · [Português (Brasil)](pt-BR-Home) · [Русский](ru-Home) · [Türkçe](tr-Home) · [简体中文](zh-Hans-Home) · [繁體中文](zh-Hant-Home) · [Български](bg-Home) · [Magyar](hu-Home) · [Norsk](no-Home) · [Українська](uk-Home) · [Tiếng Việt](vi-Home) · [العربية](ar-Home) · [فارسی](fa-Home) · [ไทย](th-Home)
+
+> Спільні знімки екрана показують англійський інтерфейс.
+
+# Вікі Smart!
+
+Smart! допомагає будувати більші й охайніші фабрики Satisfactory з меншою кількістю повторних клацань.
+
+Сітки фундаментів, ряди машин, копіювання виробничих модулів, автоматична логістика чи масове оновлення конвеєрів і труб після розблокування кращого рівня.
+
+Smart! використовує звичайні споруди й матеріальну вартість Satisfactory. Це помічник, не творчий режим чи безкоштовне будівництво.
+
+![Панель масштабування Smart біля перегляду фундаментів три на три](https://raw.githubusercontent.com/wiki/majormer/SmartFoundations/images/v35/scaling.png)
+
+## Новачок у Smart!?
+
+Почніть тут:
+
+- [Швидкий старт](uk-Quick-Start)
+- [Відео й навчання](uk-Videos-and-Tutorials)
+- [Керування](uk-Controls)
+- [Панель Smart і HUD](uk-Smart-Panel-and-HUD)
+- [Часті запитання](uk-FAQ)
+- [Вирішення проблем](uk-Troubleshooting)
+
+Приклади гри — у [Галереї можливостей](uk-Feature-Gallery) та [Галереї споруд](uk-Buildable-Gallery).
+
+## Головні можливості
+
+- [Допомога Smart](uk-Smart-Assistance): тимчасово вимкнути інструменти Smart у сеансі.
+- [Масштабування сітки](uk-Grid-Scaling): багато копій однієї споруди разом.
+- [Перетворення](uk-Transforms): відстані, висотні кроки, зміщення й дуги.
+- [Автоз’єднання](uk-Auto-Connect): перегляд конвеєрів, труб, гіпертруб і електрики.
+- [Креслення Smart](uk-Smart-Blueprints): сітка ваших креслень зі з’єднаннями.
+- [Розширення](uk-Extend): копія робочого модуля.
+- [Ходьба Smart](uk-Smart-Walking): нові або продовжені маршрути конвеєра, труби, гіпертруби, рейок чи транспорту.
+- [Відновлення Smart](uk-Smart-Restore): зберігайте, передавайте й повторюйте налаштування Smart! та цілі модулі.
+- [Покращення Smart](uk-Smart-Upgrade): масове підвищення/зниження конвеєрів, підіймачів і труб або покращення стовпів.
+- [Демонтаж Smart](uk-Smart-Dismantle): групи Smart через базовий демонтаж креслень.
+- [Smart Camera](uk-Smart-Camera): додаткові види з живим макетом і областями збереження.
+
+## Корисні довідники
+
+- [Довідник налаштувань](uk-Settings-Reference)
+- [Сумісність і мережева гра](uk-Compatibility-and-Multiplayer)
+- [Часті запитання](uk-FAQ)
+- [Історія та подяки](uk-History-and-Credits)
+- [Підтримати розробку](uk-Support-Development)
+- [Перелік знімків](uk-Screenshot-Checklist)
+
+## Описана версія
+
+Це локальна чернетка для **Smart! 35.0.0 і Smart Camera 2.0.0**. Оновлюйте обидва моди разом після сумісного випуску; не поєднуйте Camera 2.0 зі старим Smart. Ці сторінки не оголошують публікацію.
+
+Почніть зі спільної [Панелі й HUD](uk-Smart-Panel-and-HUD), [Продовження маршруту](uk-Smart-Walking), [Підіймачів](uk-Auto-Connect) та [Стиків креслень](uk-Blueprints).
+
+---
+
+_Оновлено: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (чернетка випуску)_

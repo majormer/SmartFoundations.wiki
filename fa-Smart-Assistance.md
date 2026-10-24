@@ -1,0 +1,42 @@
+[English](Smart-Assistance) · [Deutsch](de-Smart-Assistance) · [Español](es-Smart-Assistance) · [Français](fr-Smart-Assistance) · [Italiano](it-Smart-Assistance) · [日本語](ja-Smart-Assistance) · [한국어](ko-Smart-Assistance) · [Polski](pl-Smart-Assistance) · [Português (Brasil)](pt-BR-Smart-Assistance) · [Русский](ru-Smart-Assistance) · [Türkçe](tr-Smart-Assistance) · [简体中文](zh-Hans-Smart-Assistance) · [繁體中文](zh-Hant-Smart-Assistance) · [Български](bg-Smart-Assistance) · [Magyar](hu-Smart-Assistance) · [Norsk](no-Smart-Assistance) · [Українська](uk-Smart-Assistance) · [Tiếng Việt](vi-Smart-Assistance) · [العربية](ar-Smart-Assistance) · [فارسی](fa-Smart-Assistance) · [ไทย](th-Smart-Assistance)
+
+> تصاویر مشترک، رابط کاربری انگلیسی را نشان می‌دهند.
+
+# دستیار Smart
+
+برای ساخت عادی موقت بدون تغییر تنظیم ذخیره، **تغییر Smart (نشست)** را استفاده کنید.
+
+## خاموش/روشن کردن دستیار
+
+1. **Num Decimal** یا کلید بازنگاشت تغییر Smart (نشست) را بزنید.
+2. خاموشی پیش‌نمایش Smart را لغو می‌کند؛ دستور سازه یا نقشه را دوباره انتخاب کنید.
+3. با جانمایی عادی Satisfactory بسازید.
+4. دوباره کلید را برای روشن کردن دستیار Smart بزنید.
+
+انتخاب در نشست با تعویض دستور و کنارگذاشتن حفظ می‌شود. تنظیم ذخیره شبکه، اتصال خودکار یا گسترش را بازنویسی نمی‌کند. هر بازیکن دستیار خودش را کنترل می‌کند.
+
+![نمای داخلی Smart Camera یک هولوگرام فن بزرگ را دنبال می‌کند، در حالی که کمک ساخت Smart! خاموش است.](https://raw.githubusercontent.com/wiki/majormer/SmartFoundations/images/v35/camera-built-in.png)
+
+نمای داخلی Smart Camera یک هولوگرام فن بزرگ را دنبال می‌کند، در حالی که کمک ساخت Smart! خاموش است.
+
+کنترل‌های معمول ساخت با کمک خاموش نیز در دسترس هستند. Smart Camera همچنان می‌تواند نمای کوچک خودش را فراهم کند.
+
+## نقشه بزرگ پایه
+
+ساخت Smart حد امن پیام دارد. خاموشی دستیار اجازه انتخاب دوباره نقشه بزرگ پایه و ساخت عادی بدون شبکه اضافه یا درزهای Smart را می‌دهد. حد ساخت Smart را بالا نمی‌برد یا مواد رایگان نمی‌دهد.
+
+## بازنگاشت کلید
+
+**تغییر Smart (نشست)** را در **گزینه‌ها > نگاشت کلید > کنترل مود Smart!** پیدا کنید. بدون صفحه اعداد کلید راحتی بگذارید. عمل هنگام خاموشی دستیار هم موجود است.
+
+دوبار زدن Num 0 میان‌بر جداگانه اتصال خودکار/گسترش است و جای این کلید را نمی‌گیرد.
+
+## نیز ببینید
+
+- [کنترل‌ها](fa-Controls)
+- [نقشه‌های Smart!](fa-Blueprints)
+- [سازگاری و چندنفره](fa-Compatibility-and-Multiplayer)
+
+---
+
+_آخرین به‌روزرسانی: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (پیش‌نویس انتشار)_

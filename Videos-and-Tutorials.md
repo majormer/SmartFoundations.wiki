@@ -1,6 +1,10 @@
+[English](Videos-and-Tutorials) · [Deutsch](de-Videos-and-Tutorials) · [Español](es-Videos-and-Tutorials) · [Français](fr-Videos-and-Tutorials) · [Italiano](it-Videos-and-Tutorials) · [日本語](ja-Videos-and-Tutorials) · [한국어](ko-Videos-and-Tutorials) · [Polski](pl-Videos-and-Tutorials) · [Português (Brasil)](pt-BR-Videos-and-Tutorials) · [Русский](ru-Videos-and-Tutorials) · [Türkçe](tr-Videos-and-Tutorials) · [简体中文](zh-Hans-Videos-and-Tutorials) · [繁體中文](zh-Hant-Videos-and-Tutorials) · [Български](bg-Videos-and-Tutorials) · [Magyar](hu-Videos-and-Tutorials) · [Norsk](no-Videos-and-Tutorials) · [Українська](uk-Videos-and-Tutorials) · [Tiếng Việt](vi-Videos-and-Tutorials) · [العربية](ar-Videos-and-Tutorials) · [فارسی](fa-Videos-and-Tutorials) · [ไทย](th-Videos-and-Tutorials)
+
 # Videos and Tutorials
 
 Videos are often the quickest way to understand what Smart! is trying to do. Some older videos show controls or features that have changed, but they are still useful for seeing the kinds of layouts Smart! was built to support.
+
+For Smart! 35.0 / Camera 2.0, use the written [Panel and HUD](Smart-Panel-and-HUD), [Walking](Smart-Walking) and [Camera](Smart-Camera) guides alongside older videos. The shared task tabs, resume workflow and layout editor have changed since those recordings.
 
 ## Official Tutorial Series
 
@@ -38,8 +42,6 @@ These are the best starting points for the rebuilt Smart! mod on current Satisfa
 | Smart! Feature Spotlight | Enderprise Architecture | https://www.youtube.com/watch?v=U5PNgasYbP8 |
 | Smart V22 Overview | RightMindGamming | https://www.youtube.com/watch?v=QZVNIQXYnNg |
 
-> Screenshot placeholder: two thumbnail-style cards for the current Smart! overview videos.
-
 ## Legacy Smart! Feature Videos
 
 These videos are from older Smart! versions. Exact keybinds, UI, and feature details may differ from the current rebuild.
@@ -73,4 +75,4 @@ These videos are from older Smart! versions. Exact keybinds, UI, and feature det
 
 ---
 
-_Last updated: 2026-07-14 · Smart! v34.2.1_
+_Last updated: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (release draft)_

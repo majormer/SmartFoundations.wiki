@@ -1,3 +1,5 @@
+[English](Smart-Assistance) · [Deutsch](de-Smart-Assistance) · [Español](es-Smart-Assistance) · [Français](fr-Smart-Assistance) · [Italiano](it-Smart-Assistance) · [日本語](ja-Smart-Assistance) · [한국어](ko-Smart-Assistance) · [Polski](pl-Smart-Assistance) · [Português (Brasil)](pt-BR-Smart-Assistance) · [Русский](ru-Smart-Assistance) · [Türkçe](tr-Smart-Assistance) · [简体中文](zh-Hans-Smart-Assistance) · [繁體中文](zh-Hant-Smart-Assistance) · [Български](bg-Smart-Assistance) · [Magyar](hu-Smart-Assistance) · [Norsk](no-Smart-Assistance) · [Українська](uk-Smart-Assistance) · [Tiếng Việt](vi-Smart-Assistance) · [العربية](ar-Smart-Assistance) · [فارسی](fa-Smart-Assistance) · [ไทย](th-Smart-Assistance)
+
 # Smart Assistance
 
 Use **Toggle Smart (Session)** when you want to place normally for a while without editing saved mod settings.
@@ -10,6 +12,12 @@ Use **Toggle Smart (Session)** when you want to place normally for a while witho
 4. Press the toggle again to re-enable Smart assistance.
 
 The choice survives recipe changes and holstering for the current session. It does not overwrite your saved grid, Auto-Connect, or Extend configuration. Each multiplayer player controls their own assistance.
+
+![Smart Camera’s built-in view follows a single Large Fan hologram while Smart! building assistance is switched off.](https://raw.githubusercontent.com/wiki/majormer/SmartFoundations/images/v35/camera-built-in.png)
+
+Smart Camera’s built-in view follows a single Large Fan hologram while Smart! building assistance is switched off.
+
+The normal build controls remain available with assistance off. Smart Camera can still supply its own inset view.
 
 ## Large Vanilla Blueprints
 
@@ -29,4 +37,4 @@ Double-tapping Num 0 is a separate Auto-Connect/Extend shortcut; it does not rep
 
 ---
 
-_Last updated: 2026-10-06 · Smart! v34.4.0_
+_Last updated: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (release draft)_
