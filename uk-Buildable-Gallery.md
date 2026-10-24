@@ -151,3 +151,19 @@ Smart! повторює новий підіймач із вибраною вис
 ---
 
 _Оновлено: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (чернетка випуску)_
+
+---
+
+<!-- localized-navigation -->
+
+**Smart!**
+
+[Головна](uk-Home) · [Швидкий старт](uk-Quick-Start) · [Відео й навчання](uk-Videos-and-Tutorials) · [Керування](uk-Controls) · [Контролер і Steam Deck](uk-Controller-and-Steam-Deck) · [Панель Smart і HUD](uk-Smart-Panel-and-HUD) · [Часті запитання](uk-FAQ) · [Галерея можливостей](uk-Feature-Gallery) · [Галерея споруд](uk-Buildable-Gallery)
+
+**Можливості**
+
+[Допомога Smart](uk-Smart-Assistance) · [Масштабування сітки](uk-Grid-Scaling) · [Перетворення](uk-Transforms) · [Автоз’єднання](uk-Auto-Connect) · [Автоз’єднання з підіймачами](uk-Lift-Assisted-Auto-Connect) · [Сітки конвеєрних підіймачів](uk-Conveyor-Lift-Grids) · [Водяні помпи](uk-Water-Extractors) · [Креслення](uk-Blueprints) · [Розширення](uk-Extend) · [Ходьба Smart](uk-Smart-Walking) · [Відновлення Smart](uk-Smart-Restore) · [Покращення Smart](uk-Smart-Upgrade) · [Демонтаж Smart](uk-Smart-Dismantle) · [Smart Camera](uk-Smart-Camera) · [Інтеграція камери для авторів модів](uk-Smart-Camera-Integration)
+
+**Довідка**
+
+[Словник](uk-Glossary) · [Підтримувані споруди](uk-Supported-Buildings) · [Довідник налаштувань](uk-Settings-Reference) · [Сумісність і мережева гра](uk-Compatibility-and-Multiplayer) · [Часті запитання](uk-FAQ) · [Історія та подяки](uk-History-and-Credits) · [Підтримати розробку](uk-Support-Development) · [Вирішення проблем](uk-Troubleshooting) · [Перелік знімків](uk-Screenshot-Checklist)
