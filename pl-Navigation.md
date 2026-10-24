@@ -1,4 +1,4 @@
-[English](_Sidebar) · [Deutsch](de-_Sidebar) · [Español](es-_Sidebar) · [Français](fr-_Sidebar) · [Italiano](it-_Sidebar) · [日本語](ja-_Sidebar) · [한국어](ko-_Sidebar) · [Polski](pl-_Sidebar) · [Português (Brasil)](pt-BR-_Sidebar) · [Русский](ru-_Sidebar) · [Türkçe](tr-_Sidebar) · [简体中文](zh-Hans-_Sidebar) · [繁體中文](zh-Hant-_Sidebar) · [Български](bg-_Sidebar) · [Magyar](hu-_Sidebar) · [Norsk](no-_Sidebar) · [Українська](uk-_Sidebar) · [Tiếng Việt](vi-_Sidebar) · [العربية](ar-_Sidebar) · [فارسی](fa-_Sidebar) · [ไทย](th-_Sidebar)
+[English](Navigation) · [Deutsch](de-Navigation) · [Español](es-Navigation) · [Français](fr-Navigation) · [Italiano](it-Navigation) · [日本語](ja-Navigation) · [한국어](ko-Navigation) · [Polski](pl-Navigation) · [Português (Brasil)](pt-BR-Navigation) · [Русский](ru-Navigation) · [Türkçe](tr-Navigation) · [简体中文](zh-Hans-Navigation) · [繁體中文](zh-Hant-Navigation) · [Български](bg-Navigation) · [Magyar](hu-Navigation) · [Norsk](no-Navigation) · [Українська](uk-Navigation) · [Tiếng Việt](vi-Navigation) · [العربية](ar-Navigation) · [فارسی](fa-Navigation) · [ไทย](th-Navigation)
 
 # Smart!
 
