@@ -21,7 +21,7 @@ Noen Satisfactory- og fabrikkbyggingsbegreper som brukes i Smart!-wikien.
 
 ---
 
-_Sist oppdatert: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (utkast til utgivelse)_
+_Sist oppdatert: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

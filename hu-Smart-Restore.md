@@ -31,10 +31,10 @@ Minden készlet közérthető összefoglalót mutat tartalmáról (épület, rá
 
 A Modul egy teljes **Kiterjesztés-elosztórendszert** rögzít — épületek összekötött egységét szalagokkal, csövekkel, liftekkel, elosztóépületekkel és árammal —, amelyet ismételten elhelyezhetsz.
 
-- Miután előnézetben megjelenítettél vagy megépítettél egy Smart [Kiterjesztést](hu-Extend), az a fül tetején lévő **Kiterjesztés-vágólapra** kerül. A **Mentés modulként** ezt a rögzített elrendezést elnevezett, újrahasználható Modullá alakítja.
-- Egy mentett Modulnál a **Modul betöltése** újra létrehozza az elrendezést: válaszd ki forrásépületét, és élő előnézet lesz, amelyet **ismételten elhelyezhetsz** (többszöri lövéssel) és menet közben **görgetéssel méretezhetsz**.
-- Mivel a visszaállított Modul nincs egy oldalhoz kötve, mint egy friss Rácsos Kiterjesztés, elhelyezés előtt **mindkét irányban átméretezheted a sorozatot** a tengelye mentén — egyik irányba görgetve arra nő, a másikba görgetve ellenkezőleg.
-- A **Kód exportálása / Kód importálása** ugyanúgy megosztja a Modulokat, mint a készleteket.
+- Miután előnézetet készít vagy felépít egy Smart [Kiterjesztés](hu-Extend) műveletet, az a lap tetején lévő **Kiterjesztés vágólapra** kerül. A **Mentés Modulként** a rögzített elrendezést névvel ellátott, újrahasználható Modullá alakítja.
+- Használja a **Modul betöltése** lehetőséget egy mentett Modulhoz az elrendezés újraépítéséhez: az építőpisztoly automatikusan megnyithatja a forrásépületet, és élő előnézetet jelenít meg, amelyet **pecsételhet** (tűz a helyezéshez, ismételten) és **görgéssel méretezhet** repülés közben.
+- Mivel egy visszaállított Modul nincs úgy rögzítve egy oldalhoz, mint egy friss Méretezett Kiterjesztés, a sorozatot **bármelyik irányban átméretezheti** a tengelye mentén a helyezés előtt — görgessen az egyik irányba az egyik irányban történő növeléshez, a másik irányba a másik irányban történő növeléshez.
+- Az **Export Code / Import Code** ugyanúgy osztja meg a Modulokat, mint az előbeállításokat.
 
 Minden Modul összefoglalja részeit (hány szalag, cső, elosztóépület stb.), így tudod, mit épít újra.
 
@@ -66,6 +66,10 @@ A megosztott készleteket és Modulokat importálás vagy alkalmazás előtt a r
 
 Így a megosztott beállítások tisztességesek maradnak: az importálás sosem ugorja át az előrehaladást.
 
+## Futószalag tartalom és befejezés
+
+A mentett Modulok az építést és a beállításokat írják le; nem duplikálják az élő futószalagok rakományát. Vizsgálja meg a teljes anyagajánlatot a helyezés előtt. Ha egy művelet befejezetlen műveletet jelent, vizsgálja meg, mit helyeztek el az újrapróbálkozás előtt; a megszakítás nem ígéri a már elvégzett építés visszavonását.
+
 ## Lásd még
 
 - [Kiterjesztés](hu-Extend) — ennek elosztórendszereit rögzíti a Modulok fül.
@@ -74,7 +78,7 @@ A megosztott készleteket és Modulokat importálás vagy alkalmazás előtt a r
 
 ---
 
-_Utolsó frissítés: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (kiadási tervezet)_
+_Utolsó frissítés: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

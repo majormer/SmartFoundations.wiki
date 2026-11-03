@@ -39,7 +39,7 @@ Pressionar duas vezes o Num 0 é um atalho separado de Conexão Automática/Exte
 
 ---
 
-_Última atualização: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (rascunho de lançamento)_
+_Última atualização: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

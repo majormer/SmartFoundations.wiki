@@ -87,6 +87,12 @@ Kopyalanan tarifler, Güç Parçaları ve Somersloop öğeleri yerleştiren oyun
 
 Oyuncunun barındırdığı sunucuda istemcinin Uzatma/Geri Yükleme ayar ve inşası, sunucunun elde tuttuğu ön izlemeden ayrıdır. İki oyuncu aynı Smart! sürümünü kullanmalıdır.
 
+## Eğriler ve tamamlanmamış işlemler
+
+Eğri bir Uzatma, bir modülü kaynağın veya önceki bir kopyanın üzerine yerleştiremez. HUD önceki bir kopyayla örtüşme bildirirse, sayıyı azaltın veya döndürmeyi, aralığı veya adımları değiştirin. Bu kontrol, modülün tekrar tekrar yerleştirilmesini önler; genel bir çarpışma dedektörü değildir.
+
+Kopyalar, mevcut taşıma bantlarından yükleri çoğaltmaz. Belirtilen malzemeleri ve sonuçta oluşan bağlantıları inceleyin. Bir işlem tamamlanmamış bir işlem bildirirse, tekrarlamadan önce dünyayı kontrol edin; zaten tamamlanmış bir kısım kalabilir.
+
 ## Yakalanan düzeni denetleyin
 
 Uzatma, yakalanan güzergâh biçimlerini korur. Tekrarlamadan önce makinenin yanı sıra bütün bağlı modülü inceleyin: tekrar aralığı dar olduğunda uzun kaynak boru veya bantları komşu kopyaları kesebilir.
@@ -95,7 +101,7 @@ Bağlı fabrika örnekleri için [Özellik Galerisine](tr-Feature-Gallery) bakı
 
 ---
 
-_Son güncelleme: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (sürüm taslağı)_
+_Son güncelleme: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

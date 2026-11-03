@@ -77,7 +77,7 @@ Disse videoene er fra eldre Smart!-versjoner. Nøyaktige tastebindinger, grenses
 
 ---
 
-_Sist oppdatert: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (utkast til utgivelse)_
+_Sist oppdatert: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

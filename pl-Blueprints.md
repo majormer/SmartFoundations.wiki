@@ -46,7 +46,7 @@ W sekcji **Zachowanie budynku** ustaw osobne wartości **Domyślnego odstępu Sc
 
 Każda kopia pozostaje niezależnie demontowalna. Wewnątrz natywnego Kreatora, dozwolona konstrukcja Smart należy do tego Kreatora; Smart nie daje pozwolenia na umieszczenie budynku, który Kreator odrzuca.
 
-Bezpieczny limit ładunku konstrukcyjnego dotyczy również siatek Schematów. Odrzucone zbyt duże umieszczenie zachowuje podgląd: zmniejsz siatkę i buduj sekcjami. Dla dużego umieszczenia standardowego Schematu wyłącz [Asystę Smart](pl-Smart-Assistance) i wybierz go ponownie.
+**Limit bezpieczeństwa umieszczania schematów** w sekcji Zachowanie budowy jest domyślnie włączony. Dla zdalnego klienta wieloosobowego blokuje on siatkę schematu szacowaną na ponad 2000 budynków, licząc oryginał i wszystkie kopie. Możesz wyłączyć to ustawienie w trakcie gry, aby spróbować rozmieścić większą strukturę, z ryzykiem zawieszenia, rozłączenia i błędu. Zwykłe sprawdzenia materiałów, rozmieszczenia i ładunku konstrukcyjnego nadal obowiązują. Buduj w mniejszych sekcjach, jeśli rozmieszczenie zostanie odrzucone.
 
 Multiplayer używa autorytatywnej walidacji i normalnych kosztów. Zmieniona końcówka lub niewystarczające zasoby mogą unieważnić wcześniej poprawny podgląd. Zobacz [Auto-łączenie](pl-Auto-Connect) i [Kompatybilność i Multiplayer](pl-Compatibility-and-Multiplayer).
 
@@ -75,7 +75,7 @@ Wybierz Trasę pojazdu do budowy, aby zobaczyć jej strzałki kierunkowe. Połą
 
 ---
 
-_Ostatnia aktualizacja: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (wersja robocza)_
+_Ostatnia aktualizacja: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

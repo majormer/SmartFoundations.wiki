@@ -46,7 +46,7 @@ En **Comportamiento del edificio**, establece valores separados de **Espaciado X
 
 Cada copia sigue siendo desmontable de forma independiente. Dentro de un Diseñador estándar, la construcción permitida de Smart pertenece a ese Diseñador; Smart no otorga permiso para colocar un edificio que el Diseñador rechaza.
 
-El límite seguro de carga útil de construcción también se aplica a las cuadrículas de Planos. Una colocación sobredimensionada rechazada mantiene su vista previa: reduce la cuadrícula y construye por secciones. Para una colocación grande de un Plano estándar, desactiva [Asistencia de Smart](es-Smart-Assistance) y selecciónalo de nuevo.
+El **Límite de seguridad de colocación de planos** en Comportamiento de construcción está activado de forma predeterminada. Para un cliente multijugador remoto, bloquea una cuadrícula de planos estimada en más de 2.000 edificios, contando el original y todas las copias. Puede desactivar esta configuración en vivo para intentar una colocación más grande, con mayor riesgo de congelación, desconexión y fallo. Las comprobaciones normales de materiales, colocación y carga útil de construcción siguen aplicándose. Construya en secciones más pequeñas si se rechaza una colocación.
 
 El multijugador usa validación autoritativa y costes normales. Un punto final cambiado o recursos insuficientes pueden invalidar una vista previa previamente válida. Consulta [Auto-conexión](es-Auto-Connect) y [Compatibilidad y multijugador](es-Compatibility-and-Multiplayer).
 
@@ -75,7 +75,7 @@ Selecciona una Ruta de vehículo para construir y ver sus flechas de dirección.
 
 ---
 
-_Última actualización: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (borrador de lanzamiento)_
+_Última actualización: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

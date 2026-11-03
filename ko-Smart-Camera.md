@@ -93,7 +93,7 @@ Smart! 건설 지원을 끈 상태에서도 Smart Camera의 내장 뷰가 대형
 
 ---
 
-_마지막 업데이트: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (릴리스 초안)_
+_마지막 업데이트: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

@@ -70,7 +70,7 @@ Le famiglie di trivelle e di energia/capacità sono aggiornabili solo in avanti.
 
 ## Avvertenza sui nastri trasportatori
 
-Gli aggiornamenti dei nastri trasportatori di grandi dimensioni sono complessi perché Satisfactory raggruppa internamente nastri e nastri trasportatori verticali in attori di catena di trasporto. Smart! include stabilizzazione e diagnostica, ma aggiornamenti molto grandi potrebbero comunque richiedere un salvataggio/ricaricamento se il gioco segnala successivamente uno stato della catena non risolto.
+Smart! coordina la sostituzione di nastri e nastri verticali con la proprietà nativa dei nastri trasportatori e il trasferimento degli oggetti. Il carico esistente appartiene all'operazione di sostituzione; non deve essere duplicato o scartato. Un preflight fallito lascia l'originale intatto. Una volta iniziata la costruzione, un'operazione incompleta o annullata non è una promessa di un completo rollback. Se Smart! segnala un'operazione incompleta, ispeziona il risultato e conserva il log di gioco prima di riprovare. Un salvataggio/ricaricamento non è una riparazione garantita.
 
 ## Esempi in gioco
 
@@ -84,7 +84,7 @@ Migliora Rete ha un nastro trasportatore esistente selezionato e risultati di sc
 
 ---
 
-_Ultimo aggiornamento: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (bozza di rilascio)_
+_Ultimo aggiornamento: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

@@ -48,15 +48,19 @@ Durchstöbere die [Funktionsgalerie](de-Feature-Gallery) und die [Bauobjektgaler
 - [Entwicklung unterstützen](de-Support-Development)
 - [Screenshot-Checkliste](de-Screenshot-Checklist)
 
+## Smart! 35.1.0
+
+Diese Veröffentlichung verbessert die Handhabung von Förderbändern und Liften in Extend, Restore und Upgrade, korrigiert native Routengrenzen und sorgt dafür, dass Auto-Connect geeignete Verteilerzweige auswählt. Große Bauplan-Raster erhalten eine optionale Client-Sicherheitsgrenze. Siehe [Auto-Connect](de-Auto-Connect), [Baupläne](de-Blueprints) und [Smart Upgrade](de-Smart-Upgrade) für Verhalten und Grenzen.
+
 ## Abgedeckte Version
 
-Dies ist der lokale Dokumentationsentwurf für **Smart! 35.0.0 und Smart Camera 2.0.0**. Aktualisiere beide Mods zusammen, wenn ihre koordinierten kompatiblen Veröffentlichungen verfügbar sind; kombiniere Camera 2.0 nicht mit einem älteren Smart-Paket. Diese Entwurfsseiten kündigen keine Veröffentlichung an.
+**Smart! 35.1.0** unterstützt **Smart Camera 2.0.0**. Aktualisiere beide Mods, wenn du sie gemeinsam verwendest.
 
 Beginne mit dem gemeinsamen [Panel und HUD](de-Smart-Panel-and-HUD), [Gehen fortsetzen](de-Smart-Walking), [Förderlift-gestützte Auto-Verbindung](de-Auto-Connect) und [Bauplan-Nahtverbindungen](de-Blueprints).
 
 ---
 
-_Zuletzt aktualisiert: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (Entwurfsfassung)_
+_Zuletzt aktualisiert: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

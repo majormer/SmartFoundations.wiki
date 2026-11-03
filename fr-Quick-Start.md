@@ -60,7 +60,7 @@ Smart! ne crée pas de bâtiments ou de ressources gratuits. Si vous n'avez pas 
 
 ---
 
-_Dernière mise à jour : 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (brouillon de version)_
+_Dernière mise à jour : 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

@@ -46,7 +46,7 @@ Em **Comportamento do Edifício**, defina valores separados de **Espaçamento Pa
 
 Cada cópia permanece independentemente desmontável. Dentro de um Criador nativo, a construção Smart permitida pertence a esse Criador; Smart não concede permissão para colocar um edifício que o Criador rejeita.
 
-O limite seguro de carga de construção também se aplica a grades de Projetos. Uma colocação superdimensionada recusada mantém sua prévia: reduza a grade e construa em seções. Para uma colocação grande de Projeto padrão, desative [Smart Assistance](pt-BR-Smart-Assistance) e selecione-o novamente.
+O **Limite de segurança de posicionamento de projetos** em Comportamento de Construção está habilitado por padrão. Para um cliente multijogador remoto, ele bloqueia uma grade de Projetos estimada em mais de 2.000 edifícios, contando o original e todas as cópias. Você pode desabilitar essa configuração ao vivo para tentar uma colocação maior, com risco aumentado de travamento, desconexão e falha. As verificações normais de materiais, colocação e carga útil de construção ainda se aplicam. Construa em seções menores se uma colocação for recusada.
 
 O multijogador usa validação autoritativa e custos normais. Uma extremidade alterada ou recursos insuficientes podem invalidar uma prévia previamente válida. Veja [Auto-Conexão](pt-BR-Auto-Connect) e [Compatibilidade e Multijogador](pt-BR-Compatibility-and-Multiplayer).
 
@@ -75,7 +75,7 @@ Selecione um Trajeto do veículo para construir e visualizar suas setas de dire�
 
 ---
 
-_Última atualização: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (rascunho de lançamento)_
+_Última atualização: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

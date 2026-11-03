@@ -38,7 +38,7 @@ Zrzuty ekranu ilustrują przedstawiony stan; nie potwierdzają zachowania transp
 
 ---
 
-_Ostatnia aktualizacja: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (wersja robocza)_
+_Ostatnia aktualizacja: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

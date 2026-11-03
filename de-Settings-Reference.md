@@ -55,6 +55,10 @@ Ein separater Schalter für die Nähte zwischen skalierten Kopien deiner **eigen
 
 Strom-Nahtverbindungen erfordern zusätzlich **Strom-Auto-Verbindung**. Jedes Kabel verwendet eine passende Steckdose an einem Strommast mit verfügbarer Kapazität; interne Drähte und die beiden Seiten eines Wandstromverteilers zählen separat.
 
+## Sicherheitslimit für Blaupausenplatzierung
+
+Die **Sicherheitslimit für Blaupausenplatzierung** unter Gebäudeverhalten ist standardmäßig aktiviert. Für einen entfernten Mehrspieler-Client blockiert sie ein Bauplan-Raster mit einer geschätzten Anzahl von über 2.000 Gebäuden, wobei das Original und alle Kopien gezählt werden. Sie können diese Einstellung live deaktivieren, um eine größere Platzierung zu versuchen, mit erhöhtem Risiko für Einfrieren, Trennung und Fehler. Normale Material-, Platzierungs- und Konstruktionsnutzlastprüfungen gelten weiterhin. Bauen Sie in kleineren Abschnitten, wenn eine Platzierung abgelehnt wird. Kein Neuladen der Welt ist erforderlich.
+
 ## Standardwerte für Bauplan-Abstände
 
 Unter **Gebäudeverhalten** wähle mit **Standard-X/Y/Z-Abstand für Baupläne (m)** den Startabstand für jede Achse einer neuen Bauplan-Sitzung. Der Standardwert beträgt jeweils **1 m** und akzeptiert **0–100 m**. Null ermöglicht bündiges Anlegen; sehr kurze Abstände lassen möglicherweise keinen Platz für Förderband- oder Rohrnähte.
@@ -123,7 +127,7 @@ In **Mods → Smart! Camera** erscheinen Ansichten automatisch unter den Namen d
 
 ---
 
-_Zuletzt aktualisiert: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (Entwurfsfassung)_
+_Zuletzt aktualisiert: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

@@ -70,7 +70,7 @@ Les Foreuses et les familles d'alimentation/capacité ne peuvent qu'être améli
 
 ## Avertissement sur les convoyeurs
 
-Les améliorations de convoyeurs de grande taille sont complexes car Satisfactory regroupe les convoyeurs et les convoyeurs verticaux en acteurs de chaîne de convoyeurs en interne. Smart! inclut la stabilisation et les diagnostics, mais les très grandes améliorations peuvent encore nécessiter une sauvegarde/rechargement si le jeu signale un état de chaîne non résolu par la suite.
+Smart! coordonne le remplacement des convoyeurs et des convoyeurs verticaux avec la propriété native des convoyeurs et le transfert d'objets. La cargaison existante appartient à l'opération de remplacement ; elle ne doit pas être dupliquée ni jetée. Une pré-vérification échouée laisse l'original intact. Une fois la construction commencée, une opération incomplète ou annulée n'est pas une promesse de retour arrière complet. Si Smart! signale une opération inachevée, inspectez le résultat et conservez le journal du jeu avant de réessayer. Une sauvegarde/rechargement n'est pas une réparation garantie.
 
 ## Exemples en jeu
 
@@ -84,7 +84,7 @@ L'Amélioration Réseau a un convoyeur existant sélectionné et des résultats 
 
 ---
 
-_Dernière mise à jour : 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (brouillon de version)_
+_Dernière mise à jour : 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

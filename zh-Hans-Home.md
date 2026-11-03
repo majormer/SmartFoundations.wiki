@@ -48,15 +48,19 @@ Smart! 仍使用正常 Satisfactory 建筑和正常材料成本。它是建造�
 - [支持开发](zh-Hans-Support-Development)
 - [截图清单](zh-Hans-Screenshot-Checklist)
 
+## Smart! 35.1.0
+
+此版本改进了延伸、恢复和升级中的传送带和垂直传送带处理，修正了原生路径限制，并使自动连接选择合适的分配器分支。大型蓝图网格获得了可选的客户端安全限制。有关行为和限制，请参阅 [自动连接](zh-Hans-Auto-Connect)、[蓝图](zh-Hans-Blueprints) 和 [Smart 升级](zh-Hans-Smart-Upgrade)。
+
 ## 文档对应版本
 
-这是 **Smart! 35.0.0 与 Smart Camera 2.0.0** 的本地文档草稿。协调兼容的版本发布后请同时更新两个模组；不要将 Camera 2.0 与旧 Smart 包搭配。这些草稿页不代表发布公告。
+**Smart! 35.1.0** 支持 **Smart Camera 2.0.0**。如果一起使用，请同时更新这两个模组。
 
 先了解共用[面板与 HUD](zh-Hans-Smart-Panel-and-HUD)、[继续行走](zh-Hans-Smart-Walking)、[垂直传送带辅助自动连接](zh-Hans-Auto-Connect)和[蓝图接缝连接](zh-Hans-Blueprints)。
 
 ---
 
-_最后更新：2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0（发布草稿）_
+_最后更新：2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

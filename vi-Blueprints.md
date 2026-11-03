@@ -46,7 +46,7 @@ Trong **Hành vi công trình**, đặt riêng **Khoảng cách X/Y/Z mặc đ�
 
 Mỗi bản sao tháo dỡ độc lập. Trong Trình Thiết Kế gốc, phần xây Smart được phép thuộc Trình Thiết Kế đó; Smart không cho phép đặt công trình bị Trình Thiết Kế từ chối.
 
-Giới hạn dữ liệu xây an toàn cũng áp dụng cho lưới Bản Thiết Kế. Nếu vị trí quá lớn bị từ chối, xem trước vẫn giữ: giảm lưới và xây từng phần. Để đặt Bản Thiết Kế gốc lớn, tắt [Hỗ trợ Smart](vi-Smart-Assistance) rồi chọn lại.
+**Giới hạn an toàn khi đặt bản thiết kế** trong mục Hành vi Xây dựng được bật theo mặc định. Đối với máy khách nhiều người chơi từ xa, nó chặn một lưới Bản Thiết Kế được ước tính có hơn 2.000 công trình, bao gồm cả bản gốc và tất cả các bản sao. Bạn có thể tắt cài đặt này trực tiếp để thử đặt một lưới lớn hơn, với rủi ro tăng về việc đóng băng, mất kết nối và thất bại. Các kiểm tra vật liệu, vị trí đặt và tải trọng xây dựng thông thường vẫn được áp dụng. Hãy xây dựng theo từng phần nhỏ hơn nếu một lần đặt bị từ chối.
 
 Nhiều người chơi dùng xác thực có thẩm quyền và chi phí bình thường. Đầu nối đổi hoặc thiếu tài nguyên có thể làm xem trước từng hợp lệ trở nên không hợp lệ. Xem [Tự động kết nối](vi-Auto-Connect) và [Tương thích và nhiều người chơi](vi-Compatibility-and-Multiplayer).
 
@@ -75,7 +75,7 @@ Trang bị Vehicle Path để thấy mũi tên hướng đi. Nối đầu đi v�
 
 ---
 
-_Cập nhật: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (bản nháp phát hành)_
+_Cập nhật lần cuối: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

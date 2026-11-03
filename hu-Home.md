@@ -48,15 +48,19 @@ Játékbeli példákért nézd meg a [Funkciógalériát](hu-Feature-Gallery) é
 - [A fejlesztés támogatása](hu-Support-Development)
 - [Képernyőkép-ellenőrzőlista](hu-Screenshot-Checklist)
 
+## Smart! 35.1.0
+
+Ez a kiadás javítja a futószalagok és liftek kezelését a Kiterjesztésben, a Visszaállításban és a Fejlesztésben, korrigálja az alapjátékbeli útvonal-korlátokat, és lehetővé teszi, hogy az Auto-Connect megfelelő elosztóágakat válasszon. A nagy tervrajzrácsok opcionális kliensoldali biztonsági korlátot kapnak. Lásd az [Auto-Connect](hu-Auto-Connect), a [Tervrajzok](hu-Blueprints) és a [Smart Fejlesztés](hu-Smart-Upgrade) oldalakat a viselkedés és a korlátok miatt.
+
 ## Dokumentált verzió
 
-Ez a **Smart! 35.0.0 és Smart Camera 2.0.0** helyi dokumentációtervezete. A két modot együtt frissítsd, amikor az összehangolt, kompatibilis kiadásaik elérhetővé válnak; ne párosítsd a Camera 2.0-t régebbi Smart csomaggal. Ezek a tervezetoldalak nem jelentenek közzétételt.
+A **Smart! 35.1.0** támogatja a **Smart Camera 2.0.0** verziót. Ha együtt használod őket, frissítsd mindkét modot.
 
 Kezdd a közös [Panel és HUD](hu-Smart-Panel-and-HUD), a [Séta folytatása](hu-Smart-Walking), a [teherliftes automatikus csatlakozás](hu-Auto-Connect) és a [tervrajzok közötti kapcsolatok](hu-Blueprints) útmutatóival.
 
 ---
 
-_Utolsó frissítés: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (kiadási tervezet)_
+_Utolsó frissítés: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

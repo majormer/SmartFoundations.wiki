@@ -31,10 +31,10 @@ Każdy zestaw wyświetla prostym językiem podsumowanie swojej zawartości (budy
 
 Moduł przechwytuje cały **manifold Rozszerzenia** — połączony przewodem zestaw budynków wraz z ich taśmociągami, rurami, podnośnikami, rozdzielaczami i instalacją energetyczną — który można wielokrotnie odtwarzać.
 
-- Po podglądzie lub zbudowaniu Smart [Rozszerzenia](pl-Extend), trafia on do **schowka Rozszerzenia** u góry zakładki. **Zapisz jako Moduł** zamienia ten przechwycony układ w nazwany, wielokrotnego użytku Moduł.
-- **Wczytaj Moduł** dla zapisanego Modułu, aby odbudować ten układ: wyposaż się w jego budynek źródłowy, a stanie się on aktywnym podglądem, który możesz **odtwarzać** (strzelać, aby umieścić, wielokrotnie) i **skalować kółkiem myszy** w locie.
-- Ponieważ przywrócony Moduł nie jest zablokowany po jednej stronie tak jak świeże Skalowane Rozszerzenie, możesz **skalować przebieg w obu kierunkach** wzdłuż jego osi przed umieszczeniem — przewijaj w jedną stronę, aby rosnął w jedną, a w drugą, aby rosnął w drugą.
-- **Eksportuj kod / Importuj kod** udostępniają Moduły w ten sam sposób co zestawy.
+- Po podglądzie lub zbudowaniu Smart [Rozszerzenia](pl-Extend) trafia ono do **schowka Rozszerzenia** u góry karty. **Zapisz jako Moduł** zamienia ten przechwycony układ w nazwany, wielokrotnego użytku Moduł.
+- **Wczytaj moduł** dla zapisanego Modułu, aby odbudować ten układ: materializator FICSIT może automatycznie otworzyć swój budynek źródłowy i wyświetlić podgląd na żywo, który możesz **stemplować** (strzelać, aby umieścić, wielokrotnie) i **skalować kółkiem myszy** w locie.
+- Ponieważ przywrócony Moduł nie jest zablokowany do jednej strony tak jak świeże Skalowane Rozszerzenie, możesz **skalować przebieg w obu kierunkach** wzdłuż jego osi przed umieszczeniem — przewijaj w jedną stronę, aby zwiększyć w jedną, a w drugą stronę, aby zwiększyć w drugą.
+- **Eksportuj kod / Importuj kod** udostępniają Moduły tak samo jak zestawy.
 
 Każdy Moduł wyświetla podsumowanie swoich części (ile taśmociągów, rur, rozdzielaczy itp.), abyś wiedział, co odtwarza.
 
@@ -66,6 +66,10 @@ Udostępnione ustawienia i Moduły są sprawdzane pod kątem Twoich obecnych odb
 
 To utrzymuje uczciwość udostępnianych konfiguracji: importowanie konfiguracji nigdy nie pomija Postępu.
 
+## Zawartość taśmociągów i ukończenie
+
+Zapisane Moduły opisują konstrukcję i ustawienia; nie duplikują aktywnego ładunku taśmociągów. Przeglądaj pełną wycenę materiałów przed rozmieszczeniem. Jeśli operacja zgłasza niedokończoną operację, sprawdź, co zostało umieszczone, przed ponowną próbą; anulowanie nie gwarantuje cofnięcia już wykonanej konstrukcji.
+
 ## Zobacz też
 
 - [Rozszerzenie](pl-Extend) — funkcja, której rozgałęzienia przechwytuje zakładka Moduły.
@@ -74,7 +78,7 @@ To utrzymuje uczciwość udostępnianych konfiguracji: importowanie konfiguracji
 
 ---
 
-_Ostatnia aktualizacja: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (wersja robocza)_
+_Ostatnia aktualizacja: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

@@ -27,6 +27,10 @@ O Smart! pode prever esteiras entre distribuidores compatíveis e de distribuido
 
 Veja o guia passo a passo de [Conexão Automática com Esteira Vertical](pt-BR-Lift-Assisted-Auto-Connect).
 
+### Ramificações de distribuidor
+
+Uma ramificação de divisor ou unificador deve estar voltada para a conexão da máquina que ela atende. Smart! permite uma ramificação por fábrica e não envia duas ramificações para o mesmo lado de uma linha de máquinas. Linhas de máquinas opostas podem usar ramificações opostas. Essas regras também se aplicam às variantes Smart, Programável e Prioridade. Gire ou reposicione o distribuidor se a porta desejada estiver voltada para fora; uma porta não utilizada voltada para fora é normal e, por si só, não gera um aviso.
+
 ### Conexões de máquinas com esteira vertical
 
 Escolha **Somente Esteiras** (padrão), **Esteira vertical no Distribuidor** ou **Esteira vertical no Edifício** no Painel ou nas configurações globais de Conexão Automática de Esteiras. As opções de esteira vertical lidam com a diferença de altura mantendo o nível da esteira plana na conexão da máquina. Use deslocamento e escalonamento em Z para posicionar divisores ou unificadores em alturas e distâncias diferentes ao longo de uma linha de Fabricante.
@@ -57,6 +61,10 @@ As configurações de conexão são ao vivo: alterar o nível da tubulação, es
 ![Uma grade girada de Suportes de Parede para Tubulação com a prévia da tubulação de conexão.](https://raw.githubusercontent.com/wiki/majormer/SmartFoundations/images/v35/pipe-wall-rotation.png)
 
 Uma grade girada de Suportes de Parede para Tubulação com a prévia da tubulação de conexão.
+
+### Ramificações de junção de tubulação
+
+As ramificações de junção de tubulação seguem as mesmas regras de orientação e lado da máquina. As portas de Junção em T e de Tubulação cruzada mantêm suas direções reais quando giradas. Smart! ignora uma ramificação inadequada, mantendo as conexões válidas. As verificações de comprimento da rota e inclinação da esteira usam os limites de construção nativos aplicáveis, em vez de um limite universal de 25 m para tubulação ou 30 graus para esteira.
 
 ## Conexão Automática de Hipertubos
 
@@ -103,7 +111,7 @@ Alguns layouts ainda precisam de uma conexão manual depois. Isso é normal.
 
 ---
 
-_Última atualização: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (rascunho de lançamento)_
+_Última atualização: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

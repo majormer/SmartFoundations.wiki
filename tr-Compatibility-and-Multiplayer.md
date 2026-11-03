@@ -6,9 +6,9 @@ Smart!, kaydetme dostu olacak şekilde tasarlanmıştır. Normal Satisfactory bi
 
 ## Desteklenen Oyun Sürümü
 
-Smart! 35.0.0, **Satisfactory 1.2.4 / CL 502094 veya daha yeni** ve **SML 3.12.x** sürümlerini hedefler. Kurulumdan önce oyunu ve mod yükleyicisini güncelleyin. Eski oyun derlemeleri desteklenmez.
+Smart! 35.1.0, **Satisfactory 1.2.4 / CL 502094 veya daha yeni** ve **SML 3.12.x** sürümlerini hedefler. Kurulumdan önce oyunu ve mod yükleyicisini güncelleyin. Eski oyun derlemeleri desteklenmez.
 
-Her ikisi de yüklendiğinde, Smart Camera 2.0 ve Smart! 35.0 uyumlu bir çift olarak güncellenmelidir. Camera tek başına da çalışır; Smart'in bina araçları Camera gerektirmez. Camera tercihleri ve HUD görünümü, sunucudaki herkesin değil, her yerel oyuncunun özelliğidir.
+Smart Camera 2.0 ve Smart! 35.1, her ikisi de yüklendiğinde uyumlu bir çift olarak güncellenmelidir. Camera tek başına da çalışır; Smart'in yapı araçları Camera gerektirmez. Camera tercihleri ve HUD görünümü, sunucudaki herkesin değil, her yerel oyuncunun kendisine aittir.
 
 ## Kayıt Güvenliği
 
@@ -29,9 +29,8 @@ Bazı modlu veya alışılmadık inşa edilebilirler, Smart! onlar için açık�
 Smart!, adanmış sunucularda çok oyunculu modda çalışır. Her Smart! özelliği — Izgara Ölçekleme, Otomatik Bağlantı (bantlar, borular ve güç), Smart Şablonları, Uzatma, Smart Yükseltme, Smart Geri Yükleme ve Smart Sökme — normal inşa maliyetleriyle istemci olarak oynadığınızda çalışır. Smart!'in yerleştirdiği her şey, standart, tamamen çoğaltılmış bir oyun binasıdır: Diğer oyuncular onu görür, kullanabilir ve elle inşa etmişsiniz gibi söküp takabilir.
 
 - **Adanmış sunucular:** Hem Windows hem de Linux desteklenir.
-- **Smart Şablon boyut sınırı:** Bir sunucudaki tek bir şablon-ızgara yerleştirmesi sınırlıdır (yaklaşık birkaç bin bina veya birkaç yüz bağlantı bandı/boru, hangisi önce gelirse). Bunu aştığınızda Smart! yerleştirmeyi reddeder — HUD size daha küçük bölümler halinde inşa etmenizi söyler ve ızgara, bunu yapabilmeniz için aktif kalır. Güvenli inşa yükü sınırı, tek oyunculu ve dinleyici sunucu oturumlarında da geçerlidir. Büyük bir standart şablonu normal şekilde yerleştirmek için [Smart Yardım](tr-Smart-Assistance) özelliğini devre dışı bırakın ve tarifi tekrar seçin.
-- **Büyük ızgaralar aşamalı olarak inşa edilir:** Çok büyük ölçekli bir inşayı onaylamak, sunucunun yanıt verebilir kalmasını ve inşa sırasında kimsenin bağlantısının kopmamasını sağlamak için birkaç an içinde arka planda oluşturur.
-- **Sunucu yöneticileri için:** Smart! sürümünü sunucuya ve her istemciye aynı şekilde kurun. Mod Yöneticisi, güncellediğinizde bunları eşleştirilmiş tutar.
+- Yapı Davranışı altındaki **Plan Yerleştirme Güvenlik Sınırı** varsayılan olarak etkindir. Uzaktaki bir çok oyunculu istemci için, orijinali ve tüm kopyaları sayarak tahmini 2.000 binanın üzerindeki bir Şablon ızgarasını engeller. Daha büyük bir yerleştirmeyi denemek için donma, bağlantı kesilmesi ve başarısızlık riskinin artması pahasına bu ayarı canlı olarak devre dışı bırakabilirsiniz. Normal malzeme, yerleştirme ve inşaat yükü kontrolleri uygulanmaya devam eder. Bir yerleştirme reddedilirse daha küçük bölümler halinde inşa edin.
+- **Sunucu yöneticileri için:** Sunucuya ve her istemciye aynı Smart! sürümünü kurun. Mod Yöneticisi, güncelleme yaptığınızda bunları eşleşmiş halde tutar.
 - **Smart Camera** (eşlikçi mod) çok oyunculu modda da çalışır.
 
 Çok oyunculu, tek oyunculudan daha yenidir, bu nedenle bir çok oyunculu oturumda bir şey tek oyunculu oturumdaki gibi davranmıyorsa, bu bir hatadır — lütfen GitHub veya Discord'da bildirin ve ne inşa ettiğinizi ve sunucu sahibi mi yoksa istemci mi olduğunuzu belirtin.
@@ -51,7 +50,7 @@ Desteklenen standart yerleştirmeler, Şablon kaydedildiğinde yakalanmaları i�
 
 ---
 
-_Son güncelleme: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (sürüm taslağı)_
+_Son güncelleme: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

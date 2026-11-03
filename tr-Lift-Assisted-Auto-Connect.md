@@ -47,7 +47,7 @@ Bu eşleşen yan görünümler aynı iki Üreticiyi ve yükseltilmiş ayırıcı
 
 ---
 
-_Son güncelleme: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (sürüm taslağı)_
+_Son güncelleme: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

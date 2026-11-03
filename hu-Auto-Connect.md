@@ -27,6 +27,10 @@ A Smart! megjelenítheti a kompatibilis elosztóépületek közötti, illetve az
 
 Lásd a [Teherliftes automatikus csatlakozás](hu-Lift-Assisted-Auto-Connect) lépésről lépésre haladó útmutatóját.
 
+### Elosztóágak
+
+Az elosztó vagy egyesítő ágnak a kiszolgált gép csatlakozási pontja felé kell néznie. A Smart! gyáronként egy ágat enged meg, és nem küld két ágat a gépsor ugyanazon oldala felé. A szemközti gépsorok használhatnak szemközti ágakat. Ezek a szabályok vonatkoznak a Smart-, a Programozható és a Prioritásos változatokra is. Forgassa el vagy helyezze át az elosztót, ha a kívánt port elfelé néz; egy elfelé néző, nem használt port normális, és önmagában nem okoz figyelmeztetést.
+
 ### Teherliftes gépcsatlakozások
 
 A panelen vagy a futószalagok automatikus csatlakozásának globális beállításaiban válassz a **Csak futószalagok** (alapértelmezett), **Teherlift az elosztónál** és **Lift az épületnél** lehetőségek közül. A liftes lehetőségek áthidalják a magasságkülönbséget, miközben a vízszintes szalag a gépcsatlakozás szintjén marad. Eltolással és Z irányú ismétléssel helyezd az elosztókat vagy egyesítőket különböző magasságokba és távolságokra egy Gyártócsarnok-sor mentén.
@@ -57,6 +61,10 @@ A csatlakozási beállítások élők: a csőszint, stílus vagy útvonalválasz
 ![Elforgatott Csővezeték fali tartóállvány-rács az összekötő cső előnézetével.](https://raw.githubusercontent.com/wiki/majormer/SmartFoundations/images/v35/pipe-wall-rotation.png)
 
 Elforgatott Csővezeték fali tartóállvány-rács az összekötő cső előnézetével.
+
+### Csővezeték-csomópont ágak
+
+A csővezeték-csomópont ágak ugyanazokat az irányítási és gépoldali szabályokat követik. A T-elágazás és a kereszteződés portjai elforgatáskor megtartják tényleges irányukat. A Smart! kihagy egy alkalmatlan ágat, miközben megőrzi az érvényes kapcsolatokat. Az útvonalhossz és a futószalag lejtésének ellenőrzése az alkalmazandó alapjátékbeli építési korlátokat használja, nem pedig az univerzális 25 m-es cső vagy 30 fokos futószalag korlátot.
 
 ## Hipertranszport csövek automatikus csatlakozása
 
@@ -103,7 +111,7 @@ Néhány elrendezés utólag kézi csatlakozást igényel. Ez normális.
 
 ---
 
-_Utolsó frissítés: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (kiadási tervezet)_
+_Utolsó frissítés: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

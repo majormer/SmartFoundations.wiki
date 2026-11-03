@@ -60,7 +60,7 @@ Smart! no crea edificios ni recursos gratis. Si no tienes suficientes materiales
 
 ---
 
-_Última actualización: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (borrador de lanzamiento)_
+_Última actualización: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

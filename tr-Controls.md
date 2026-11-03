@@ -118,7 +118,7 @@ Herhangi bir mod tuşu basılı değilken `Num 0` tuşuna çift basmak, mevcut o
 
 ---
 
-_Son güncelleme: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (sürüm taslağı)_
+_Son güncelleme: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

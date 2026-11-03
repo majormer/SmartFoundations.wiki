@@ -56,7 +56,7 @@ Zobacz [Sterowanie](pl-Controls), [Chodzenie Smart](pl-Smart-Walking), [Ulepsz S
 
 ---
 
-_Ostatnia aktualizacja: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (wersja robocza)_
+_Ostatnia aktualizacja: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

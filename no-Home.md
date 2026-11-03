@@ -48,15 +48,19 @@ Se [Funksjonsgalleriet](no-Feature-Gallery) og [Byggegalleriet](no-Buildable-Gal
 - [Støtt utviklingen](no-Support-Development)
 - [Sjekkliste for skjermbilder](no-Screenshot-Checklist)
 
+## Smart! 35.1.0
+
+Denne utgivelsen forbedrer håndtering av transportbånd og heiser i Utvidelse, Gjenopprett og Oppgrader, korrigerer native rutebegrensninger, og gjør at Auto-Connect velger egnede fordelerforgreninger. Store byggeplannettverk får en valgfri klient-sikkerhetsgrense. Se [Auto-Connect](no-Auto-Connect), [Byggeplaner](no-Blueprints) og [Smart Oppgrader](no-Smart-Upgrade) for atferd og begrensninger.
+
 ## Versjonen som dekkes
 
-Dette er det lokale dokumentasjonsutkastet for **Smart! 35.0.0 og Smart Camera 2.0.0**. Oppdater begge modene sammen når deres samordnede, kompatible utgivelser blir tilgjengelige; ikke kombiner Camera 2.0 med en eldre Smart-pakke. Disse utkastssidene kunngjør ingen publisering.
+**Smart! 35.1.0** støtter **Smart Camera 2.0.0**. Oppdater begge moddene hvis du bruker dem sammen.
 
 Start med det felles [Panelet og HUD](no-Smart-Panel-and-HUD), [gjenoppta Gang](no-Smart-Walking), [auto-tilkobling med transportbåndheiser](no-Auto-Connect) og [koblinger mellom byggeplaner](no-Blueprints).
 
 ---
 
-_Sist oppdatert: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (utkast til utgivelse)_
+_Sist oppdatert: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

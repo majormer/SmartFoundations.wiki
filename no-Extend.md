@@ -87,6 +87,12 @@ Kopierte oppskrifter, Kraftskår og Somersløkker bruker lageret til spilleren s
 
 På en spillervertet server holder en klients Utvidelse eller Gjenopprett sine innstillinger og byggetilstand adskilt fra vertens valgte forhåndsvisning. Begge spillere bør bruke samme Smart!-versjon.
 
+## Kurver og ufullstendige operasjoner
+
+En buet Utvidelse kan ikke plassere en modul tilbake på kilden eller en tidligere kopi. Hvis HUD rapporterer overlapp med en tidligere kopi, reduser antallet eller endre rotasjon, avstand eller trinn. Denne kontrollen forhindrer gjentatt modulplassering; det er ikke en generell kollisjonsdetektor.
+
+Kopier dupliserer ikke last fra eksisterende transportbånd. Inspekter de angitte materialene og de resulterende tilkoblingene. Hvis en operasjon rapporterer ufullstendig utførelse, sjekk verden før du gjentar den; en allerede fullført del kan forbli.
+
 ## Kontroller det fangede oppsettet
 
 Utvidelse bevarer de fangede ruteformene. Kontroller hele den tilkoblede modulen i tillegg til selve maskinen før du gjentar den: lange kilderør eller bånd kan krysse nabokopier når gjentakingsintervallet er for lite for oppsettet.
@@ -95,7 +101,7 @@ Se [Funksjonsgalleriet](no-Feature-Gallery) for eksempler på sammenkoblede fabr
 
 ---
 
-_Sist oppdatert: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (utkast til utgivelse)_
+_Sist oppdatert: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

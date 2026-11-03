@@ -31,10 +31,10 @@ Jedes Preset zeigt eine verständliche Zusammenfassung dessen, was es enthält (
 
 Ein Modul erfasst eine gesamte **Erweitern-Verzweigung** – eine verdrahtete Einheit aus Gebäuden mit ihren Förderbändern, Rohren, Förderliften, Verteilern und Stromversorgung –, die du wiederholt platzieren kannst.
 
-- Nachdem du eine Smart [Erweitern](de-Extend) Vorschau erstellt oder gebaut hast, landet sie in der **Erweitern-Zwischenablage** oben im Register. **Als Modul speichern** wandelt das erfasste Layout in ein benanntes, wiederverwendbares Modul um.
-- **Modul laden** für ein gespeichertes Modul, um das Layout neu aufzubauen: Rüste das Quellengebäude aus und es wird zu einer Live-Vorschau, die du **stempeln** (feuern zum Platzieren, wiederholt) und **durch Scrollen skalieren** kannst.
-- Da ein wiederhergestelltes Modul nicht wie ein frisch skaliertes Erweitern auf eine Seite festgelegt ist, kannst du die **Strecke in beide Richtungen** entlang ihrer Achse vor dem Platzieren neu skalieren – scrolle in eine Richtung, um sie in diese Richtung zu vergrößern, und in die andere Richtung, um sie in die andere Richtung zu vergrößern.
-- **Code exportieren / Code importieren** teilt Module auf dieselbe Weise wie Presets.
+- Nachdem Sie eine Smart [Erweiterung](de-Extend) in der Vorschau betrachtet oder gebaut haben, landet sie in der **Erweiterungs-Zwischenablage** oben im Tab. **Als Modul speichern** wandelt dieses erfasste Layout in ein benanntes, wiederverwendbares Modul um.
+- **Modul laden** für ein gespeichertes Modul, um dieses Layout neu aufzubauen: Das FICSIT-Bauwerkzeug kann das Quellgebäude automatisch öffnen und eine Live-Vorschau anzeigen, die Sie **stempeln** (feuern zum Platzieren, wiederholt) und **durch Scrollen skalieren** können.
+- Da ein wiederhergestelltes Modul nicht wie eine frische skalierte Erweiterung an eine Seite gebunden ist, können Sie die **Laufweite in beide Richtungen** entlang seiner Achse vor dem Platzieren neu skalieren – scrollen Sie in eine Richtung, um sie in diese Richtung zu vergrößern, in die andere Richtung, um sie in die andere Richtung zu vergrößern.
+- **Code exportieren / Code importieren** teilen Module auf dieselbe Weise wie Presets.
 
 Jedes Modul zeigt eine Zusammenfassung seiner Teile (wie viele Förderbänder, Rohre, Verteiler usw.), damit du weißt, was es neu aufbaut.
 
@@ -66,6 +66,10 @@ Geteilte Presets und Module werden vor dem Import oder Anwenden gegen deine aktu
 
 Das hält geteilte Setups ehrlich: Der Import eines Presets überspringt niemals den Fortschritt.
 
+## Förderbandinhalte und Abschluss
+
+Gespeicherte Module beschreiben Konstruktion und Einstellungen; sie duplizieren keine lebende Förderbandfracht. Überprüfen Sie das vollständige Materialangebot vor der Platzierung. Wenn ein Vorgang eine unvollständige Abwicklung meldet, prüfen Sie, was platziert wurde, bevor Sie es erneut versuchen; Abbrechen verspricht nicht, die bereits durchgeführte Konstruktion rückgängig zu machen.
+
 ## Siehe auch
 
 - [Erweitern](de-Extend) — die Funktion, deren Verteiler das Modul-Tab erfasst.
@@ -74,7 +78,7 @@ Das hält geteilte Setups ehrlich: Der Import eines Presets überspringt niemals
 
 ---
 
-_Zuletzt aktualisiert: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (Entwurfsfassung)_
+_Zuletzt aktualisiert: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

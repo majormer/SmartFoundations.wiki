@@ -70,7 +70,7 @@ Borerigger og strøm-/kapasitetstyper kan bare oppgraderes. Logistikknedgraderin
 
 ## Advarsel om transportbånd
 
-Store transportbåndoppgraderinger er kompliserte fordi Satisfactory internt grupperer bånd og heiser i transportbåndkjedeaktører. Smart! inneholder stabilisering og diagnostikk, men svært store oppgraderinger kan fortsatt trenge lagring/ny lasting hvis spillet etterpå rapporterer en uavklart kjedetilstand.
+Smart! koordinerer erstatning av bånd og heiser med spillets eget eierskap til transportbånd og vareoverføring. Eksisterende last tilhører erstatningsoperasjonen; den må ikke dupliseres eller forkastes. En feilet forhåndskontroll lar originalen være urørt. Når konstruksjonen har startet, er en ufullstendig eller avbrutt operasjon ikke et løfte om full tilbakerulling. Hvis Smart! rapporterer ufullstendig utførelse, inspiser resultatet og behold spillloggen før du prøver igjen. En lagring/lasting er ikke en garantert reparasjon.
 
 ## Eksempler fra spillet
 
@@ -84,7 +84,7 @@ Nettverksoppgradering har et valgt, eksisterende bånd og utfylte skanneresultat
 
 ---
 
-_Sist oppdatert: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (utkast til utgivelse)_
+_Sist oppdatert: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

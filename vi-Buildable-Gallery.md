@@ -150,7 +150,7 @@ Xem trước Pháo Tuyết theo mùa.
 
 ---
 
-_Cập nhật: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (bản nháp phát hành)_
+_Cập nhật: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

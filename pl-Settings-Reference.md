@@ -55,6 +55,10 @@ Osobny przełącznik dla styków między skalowanymi kopiami Twoich **własnych*
 
 Połączenia energetyczne na stykach dodatkowo wymagają włączenia opcji **Automatyczne łączenie energii**. Każdy kabel wykorzystuje pasujące gniazdo słupa energetycznego z dostępną pojemnością; wewnętrzne przewody oraz dwie strony gniazda ściennego liczone są osobno.
 
+## Limit bezpieczeństwa umieszczania schematów
+
+**Limit bezpieczeństwa umieszczania schematów** w sekcji Zachowanie budowy jest domyślnie włączony. Dla zdalnego klienta wieloosobowego blokuje on siatkę schematu szacowaną na ponad 2000 budynków, licząc oryginał i wszystkie kopie. Możesz wyłączyć to ustawienie w trakcie gry, aby spróbować rozmieścić większą strukturę, z ryzykiem zawieszenia, rozłączenia i błędu. Zwykłe sprawdzenia materiałów, rozmieszczenia i ładunku konstrukcyjnego nadal obowiązują. Buduj w mniejszych sekcjach, jeśli rozmieszczenie zostanie odrzucone. Nie jest wymagane ponowne wczytanie świata.
+
 ## Domyślne odstępy schematów
 
 W sekcji **Zachowanie budynków** opcje **Domyślny odstęp X/Y/Z schematu (m)** pozwalają wybrać początkowy odstęp dla każdej osi nowej sesji budowania ze schematu. Domyślnie każda wynosi **1 m** i akceptuje wartości **0-100 m**. Zero pozwala na idealne przyleganie; bardzo krótkie odstępy mogą nie zostawić miejsca na styki taśmociągów lub rurociągów.
@@ -123,7 +127,7 @@ W **Mody → Smart! Camera** widoki pojawiają się automatycznie pod nazwami mo
 
 ---
 
-_Ostatnia aktualizacja: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (wersja robocza)_
+_Ostatnia aktualizacja: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

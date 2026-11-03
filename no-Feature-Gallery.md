@@ -127,7 +127,7 @@ Se [Byggegalleriet](no-Buildable-Gallery) for valgt grunnspillgeometri og kontro
 
 ---
 
-_Sist oppdatert: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (utkast til utgivelse)_
+_Sist oppdatert: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

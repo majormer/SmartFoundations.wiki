@@ -39,7 +39,7 @@ Pulsar dos veces el 0 numérico es un atajo separado de Auto-Conexión/Extensió
 
 ---
 
-_Última actualización: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (borrador de lanzamiento)_
+_Última actualización: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

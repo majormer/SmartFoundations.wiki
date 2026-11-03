@@ -87,6 +87,12 @@ A másolt receptek, Energiaszilánkok és Somersloopok az elhelyező játékos k
 
 Játékos által hosztolt szerveren a kliens Kiterjesztése vagy Visszaállítása elkülöníti saját beállításait és építési állapotát a házigazda előnézetétől. Mindkét játékos ugyanazt a Smart!-verziót használja.
 
+## Ívek és befejezetlen műveletek
+
+Egy ívelt Kiterjesztés nem helyezhet el modult a forráson vagy egy korábbi másolaton. Ha a HUD átfedést jelent egy korábbi másolattal, csökkentse a darabszámot, vagy módosítsa a forgatást, a térközt vagy a lépcsőket. Ez az ellenőrzés a modulok ismételt elhelyezését akadályozza meg; nem általános ütközésdetektor.
+
+A másolatok nem duplikálják a meglévő futószalagok rakományát. Vizsgálja meg az idézett anyagokat és a keletkező kapcsolatokat. Ha egy művelet befejezetlen rendezést jelent, ellenőrizze a világot az ismétlés előtt; egy már befejezett rész megmaradhat.
+
 ## A rögzített elrendezés ellenőrzése
 
 A Kiterjesztés megőrzi a rögzített útvonalak alakját. Ismétlés előtt a géptest mellett a teljes csatlakoztatott modult is ellenőrizd: hosszú forráscsövek vagy szalagok keresztezhetik a szomszédos példányokat, ha az ismétlési távolság túl kicsi az elrendezéshez.
@@ -95,7 +101,7 @@ A Kiterjesztés megőrzi a rögzített útvonalak alakját. Ismétlés előtt a 
 
 ---
 
-_Utolsó frissítés: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (kiadási tervezet)_
+_Utolsó frissítés: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

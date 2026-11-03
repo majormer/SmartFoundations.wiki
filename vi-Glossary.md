@@ -21,7 +21,7 @@ Một số thuật ngữ Satisfactory và xây nhà máy dùng trong wiki Smart!
 
 ---
 
-_Cập nhật: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (bản nháp phát hành)_
+_Cập nhật: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

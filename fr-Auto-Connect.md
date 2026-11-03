@@ -27,6 +27,10 @@ Smart! peut prévisualiser des convoyeurs entre des répartiteurs/groupeurs comp
 
 Voir le guide étape par étape [Connexion automatique assistée par convoyeur vertical](fr-Lift-Assisted-Auto-Connect).
 
+### Branches de distributeur
+
+Une branche de répartiteur ou de groupeur doit être orientée vers la connexion de la machine qu'elle dessert. Smart! autorise une branche par usine et n'envoie pas deux branches vers le même côté d'une rangée de machines. Des rangées de machines opposées peuvent utiliser des branches opposées. Ces règles s'appliquent également aux variantes Smart, Programmable et Prioritaire. Faites pivoter ou repositionnez le distributeur si le port souhaité est orienté vers l'extérieur ; un port inutilisé orienté vers l'extérieur est normal et ne génère pas en soi d'avertissement.
+
 ### Connexions de machines assistées par convoyeur vertical
 
 Choisissez **Convoyeurs uniquement** (par défaut), **Convoyeur vertical au distributeur** ou **Convoyeur vertical au Bâtiment** dans le Panneau ou les paramètres globaux de connexion automatique des convoyeurs. Les options de convoyeur vertical gèrent la différence de hauteur tout en maintenant le niveau du convoyeur plat à la connexion de la machine. Utilisez le décalage et la mise à l'échelle en Z pour placer des répartiteurs ou des groupeurs à différentes hauteurs et distances le long d'une ligne de Façonneuse.
@@ -57,6 +61,10 @@ Les paramètres de connexion sont en direct : changer le niveau du pipeline, le 
 ![Une grille de Supports muraux pour pipeline pivotée, avec l'aperçu du pipeline de liaison.](https://raw.githubusercontent.com/wiki/majormer/SmartFoundations/images/v35/pipe-wall-rotation.png)
 
 Une grille de Supports muraux pour pipeline pivotée, avec l'aperçu du pipeline de liaison.
+
+### Branches de jonction de pipeline
+
+Les branches de jonction de pipeline suivent les mêmes règles d'orientation et de côté de machine. Les ports des jonctions en T et en croix conservent leurs directions réelles lors de la rotation. Smart! ignore une branche inadaptée tout en conservant les connexions valides. Les vérifications de longueur de route et de pente de convoyeur utilisent les limites de construction natives applicables, plutôt qu'une limite universelle de 25 m pour les pipelines ou de 30 degrés pour les convoyeurs.
 
 ## Connexion automatique des hypertubes
 
@@ -103,7 +111,7 @@ Certaines dispositions nécessitent encore une connexion manuelle par la suite. 
 
 ---
 
-_Dernière mise à jour : 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (brouillon de version)_
+_Dernière mise à jour : 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

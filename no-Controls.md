@@ -118,7 +118,7 @@ Dobbelttrykk på `Num 0` uten modustast inne slår Smart Auto-tilkobling og Utvi
 
 ---
 
-_Sist oppdatert: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (utkast til utgivelse)_
+_Sist oppdatert: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

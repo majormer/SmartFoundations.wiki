@@ -6,9 +6,9 @@ Smart! è progettato per essere sicuro per i salvataggi. Posiziona normali edifi
 
 ## Versione del gioco supportata
 
-Smart! 35.0.0 è destinato a **Satisfactory 1.2.4 / CL 502094 o versioni successive** e **SML 3.12.x**. Aggiorna il gioco e il mod loader prima dell'installazione. Le vecchie versioni del gioco non sono supportate.
+Smart! 35.1.0 è progettato per **Satisfactory 1.2.4 / CL 502094 o versioni successive** e **SML 3.12.x**. Aggiorna il gioco e il mod loader prima dell'installazione. Le vecchie versioni del gioco non sono supportate.
 
-Smart Camera 2.0 e Smart! 35.0 devono essere aggiornati come coppia compatibile quando entrambi sono installati. Camera funziona anche da sola; gli strumenti di costruzione di Smart non richiedono Camera. Le preferenze di Camera e l'aspetto di HUD appartengono a ogni giocatore locale, non a tutti sul server.
+Smart Camera 2.0 e Smart! 35.1 devono essere aggiornati come coppia compatibile quando entrambi sono installati. Camera funziona anche da sola; gli strumenti di costruzione di Smart non richiedono Camera. Le preferenze di Camera e l'aspetto di HUD appartengono a ogni giocatore locale, non a tutti sul server.
 
 ## Sicurezza del salvataggio
 
@@ -29,10 +29,9 @@ Alcuni edifici moddati o insoliti potrebbero non scalare correttamente finché S
 Smart! funziona in multiplayer sui server dedicati. Ogni funzionalità di Smart! — Scalatura griglia, Auto-connessione (nastri, condutture ed energia), Smart Progetti, Estensione, Smart Migliora, Smart Ripristina e Smart Smantellamento — funziona quando giochi come client, con i normali costi di costruzione. Tutto ciò che Smart! posiziona è un edificio di gioco standard e completamente replicato: gli altri giocatori lo vedono, possono usarlo e smantellarlo, proprio come se lo avessi costruito a mano.
 
 - **Server dedicati:** sono supportati sia Windows che Linux.
-- **Limite di dimensione dei Smart Progetti:** il posizionamento di una singola griglia di progetti su un server ha un limite (circa un paio di migliaia di edifici, o alcune centinaia di nastri/condutture di collegamento, a seconda di quale soglia viene raggiunta per prima). Se lo superi, Smart! rifiuta il posizionamento — il HUD ti suggerisce di costruire in sezioni più piccole, e la griglia rimane attiva così puoi farlo. Il limite sicuro per il payload di costruzione si applica anche nelle sessioni in singolo giocatore e in quelle con server locale. Disattiva [Smart Assistenza](it-Smart-Assistance) e seleziona di nuovo la ricetta per posizionare normalmente un grande progetto vanilla.
-- **Le griglie grandi vengono costruite progressivamente:** confermare una costruzione scalata molto grande la costruisce in background in pochi istanti, così il server rimane reattivo e nessuno viene disconnesso durante la costruzione.
+- Il **Limite di sicurezza per il posizionamento dei progetti** sotto Comportamento di costruzione è abilitato per impostazione predefinita. Per un client multigiocatore remoto, blocca una griglia di progetti stimata con oltre 2.000 edifici, contando l'originale e tutte le copie. Puoi disabilitare questa impostazione in tempo reale per tentare un posizionamento più grande, con un rischio maggiore di congelamento, disconnessione e fallimento. Si applicano ancora i normali controlli di materiali, posizionamento e carico di costruzione. Costruisci in sezioni più piccole se un posizionamento viene rifiutato.
 - **Per gli amministratori del server:** installa la stessa versione di Smart! sul server e su ogni client. Il Mod Manager mantiene queste versioni abbinate quando effettui aggiornamenti.
-- **Smart Camera** (la mod companion) funziona anche in multiplayer.
+- **Smart Camera** (il mod companion) funziona anche in multigiocatore.
 
 Il multiplayer è più recente del singolo giocatore, quindi se qualcosa si comporta diversamente in una sessione multiplayer rispetto al singolo giocatore, si tratta di un bug — segnalalo su GitHub o Discord, e specifica cosa stavi costruendo e se eri l'host o un client.
 
@@ -51,7 +50,7 @@ I posizionamenti nativi supportati mantengono la proprietà del Progettatore in 
 
 ---
 
-_Ultimo aggiornamento: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (bozza di rilascio)_
+_Ultimo aggiornamento: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

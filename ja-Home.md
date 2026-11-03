@@ -48,15 +48,19 @@ Smart! は依然として通常の Satisfactory の建物と通常の材料コ�
 - [開発支援](ja-Support-Development)
 - [スクリーンショットチェックリスト](ja-Screenshot-Checklist)
 
+## Smart! 35.1.0
+
+このリリースでは、Extend、Restore、および Upgrade におけるコンベアとリフトの処理が改善され、ネイティブなルート制限が修正され、Auto-Connect が適切なディストリビューター分岐を選択するようになりました。大規模なブループリントグリッドには、オプションのクライアント安全制限が追加されました。動作と制限については、[Auto-Connect](ja-Auto-Connect)、[Blueprints](ja-Blueprints)、および [Smart Upgrade](ja-Smart-Upgrade) を参照してください。
+
 ## 対応バージョン
 
-これは **Smart! 35.0.0 および Smart Camera 2.0.0** のローカルドキュメント草案です。協調動作可能なリリースが利用可能になった時点で、両方のMODを同時に更新してください。Camera 2.0 を古い Smart パッケージと組み合わせないでください。これらの草案ページは公開を告知するものではありません。
+**Smart! 35.1.0**は**Smart Camera 2.0.0**に対応しています。併用する場合は両方のModを更新してください。
 
 共有の [パネルと HUD](ja-Smart-Panel-and-HUD)、[ウォーク再開](ja-Smart-Walking)、[リフト支援付き自動接続](ja-Auto-Connect)、および [ブループリント継ぎ目接続](ja-Blueprints) から始めてください。
 
 ---
 
-_最終更新: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (リリースドラフト)_
+_最終更新: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

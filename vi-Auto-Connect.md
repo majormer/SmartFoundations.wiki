@@ -27,6 +27,10 @@ Smart! có thể xem trước băng chuyền giữa các bộ phân phối tươ
 
 Xem hướng dẫn từng bước [Tự động kết nối bằng thang máy băng chuyền](vi-Lift-Assisted-Auto-Connect).
 
+### Nhánh bộ Chia/Kết Hợp
+
+Nhánh của bộ Chia (Splitter) hoặc bộ Kết Hợp (Merger) phải hướng về phía cổng kết nối của máy mà nó phục vụ. Smart! cho phép mỗi nhà máy có một nhánh và không gửi hai nhánh về cùng một phía của hàng máy. Các hàng máy đối diện có thể sử dụng các nhánh đối diện. Các quy tắc này cũng áp dụng cho các biến thể Smart, Lập trình được (Programmable) và Ưu tiên (Priority). Hãy xoay hoặc định vị lại bộ Chia/Kết Hợp nếu cổng mong muốn quay ra ngoài; một cổng không sử dụng quay ra ngoài là bình thường và bản thân nó không tạo ra cảnh báo.
+
 ### Kết nối máy bằng thang máy băng chuyền
 
 Chọn **Chỉ Băng Chuyền** (mặc định), **Thang Máy Băng Chuyền Tại Chia/Kết Hợp** hoặc **Thang Máy Băng Chuyền tại Tòa nhà** trong Bảng hoặc cài đặt chung. Các lựa chọn thang máy xử lý chênh lệch độ cao, giữ băng chuyền ngang cùng mức với cổng máy. Dùng Lệch và co giãn Z để đặt bộ chia hoặc kết hợp ở nhiều độ cao và khoảng cách dọc hàng Máy Sản Xuất.
@@ -57,6 +61,10 @@ Cài đặt kết nối có hiệu lực trực tiếp: đổi cấp ống, ki�
 ![Lưới Hỗ Trợ Tường Ống Dẫn đã xoay cùng bản xem trước ống nối.](https://raw.githubusercontent.com/wiki/majormer/SmartFoundations/images/v35/pipe-wall-rotation.png)
 
 Lưới Hỗ Trợ Tường Ống Dẫn đã xoay cùng bản xem trước ống nối.
+
+### Nhánh ngã ba/ngã tư ống dẫn
+
+Các nhánh ngã ba/ngã tư ống dẫn tuân theo cùng các quy tắc về hướng và phía máy. Các cổng ngã ba và ngã tư giữ nguyên hướng thực tế của chúng khi được xoay. Smart! bỏ qua một nhánh không phù hợp trong khi vẫn giữ lại các kết nối hợp lệ. Kiểm tra độ dài tuyến đường và độ dốc băng chuyền sử dụng các giới hạn xây dựng gốc tương ứng, thay vì giới hạn chung là ống 25 m hoặc băng chuyền 30 độ.
 
 ## Tự động kết nối đường ống siêu dẫn
 
@@ -103,7 +111,7 @@ Một số bố cục vẫn cần nối thủ công sau đó. Điều này bình
 
 ---
 
-_Cập nhật: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (bản nháp phát hành)_
+_Cập nhật lần cuối: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

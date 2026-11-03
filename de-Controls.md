@@ -118,7 +118,7 @@ Doppeltes Tippen auf `Num 0`, ohne eine Modus-Taste zu halten, schaltet Smart Au
 
 ---
 
-_Zuletzt aktualisiert: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (Entwurfsfassung)_
+_Zuletzt aktualisiert: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

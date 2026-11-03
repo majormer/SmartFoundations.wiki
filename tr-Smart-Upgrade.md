@@ -70,7 +70,7 @@ Madenci ve elektrik/kapasite ailesi yalnız yükselir. Bant, asansör ve boru d�
 
 ## Konveyör uyarısı
 
-Satisfactory bant ve asansörleri içeride taşıma zinciri aktörlerinde grupladığı için büyük yükseltmeler karmaşıktır. Smart! kararlılık ve tanı içerir ama zincir oturmamışsa çok büyük işlem sonrası kaydet/yükle gerekebilir.
+Smart!, bant ve taşıma asansörü değiştirmeyi, yerleşik taşıma bandı sahipliği ve öğe transferi ile koordine eder. Mevcut yük, değiştirme işlemine aittir; çoğaltılmamalı veya atılmamalıdır. Başarısız bir ön kontrol, orijinali dokunulmamış bırakır. İnşaat başladıktan sonra, tamamlanmamış veya iptal edilen bir işlem, tam bir geri alma sözü değildir. Smart! tamamlanmamış bir işlem bildirirse, sonucu inceleyin ve tekrar denemeden önce oyun günlüğünü saklayın. Kaydetme/yeniden yükleme, garanti edilen bir onarım değildir.
 
 ## Oyun içi örnekler
 
@@ -84,7 +84,7 @@ Ağ Yükseltmede mevcut bant seçilmiş ve tarama sonuçları doludur. Tarama ma
 
 ---
 
-_Son güncelleme: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (sürüm taslağı)_
+_Son güncelleme: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

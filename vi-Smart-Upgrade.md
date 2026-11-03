@@ -70,7 +70,7 @@ Máy Khoan và nhóm điện/dung lượng chỉ nâng. Băng, thang và ống v
 
 ## Cảnh báo băng chuyền
 
-Nâng băng lớn phức tạp vì Satisfactory gộp băng/thang thành tác thể chuỗi nội bộ. Smart! có ổn định và chẩn đoán, nhưng nâng rất lớn có thể cần lưu/tải nếu trò chơi báo chuỗi chưa ổn định sau đó.
+Smart! phối hợp việc thay thế băng chuyền và thang máy băng chuyền với quyền sở hữu băng chuyền gốc và việc chuyển hàng hóa. Hàng hóa hiện có thuộc về thao tác thay thế; nó không được nhân bản hoặc loại bỏ. Một kiểm tra trước (preflight) thất bại sẽ để nguyên bản gốc. Một khi việc xây dựng đã bắt đầu, một thao tác chưa hoàn tất hoặc bị hủy không phải là lời hứa về việc hoàn tác đầy đủ. Nếu Smart! báo cáo thao tác chưa hoàn tất, hãy kiểm tra kết quả và giữ lại nhật ký trò chơi trước khi thử lại. Việc lưu/tải lại không phải là một cách sửa chữa được đảm bảo.
 
 ## Ví dụ trong trò chơi
 
@@ -84,7 +84,7 @@ Nâng cấp Mạng đã chọn băng chuyền có sẵn và có kết quả qué
 
 ---
 
-_Cập nhật: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (bản nháp phát hành)_
+_Cập nhật lần cuối: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

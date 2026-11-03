@@ -46,7 +46,7 @@ Sous **Comportement du bâtiment**, définissez des valeurs distinctes pour **Es
 
 Chaque copie reste indépendamment démontable. Au sein d'un Modeleur natif, la construction Smart autorisée appartient à ce Modeleur ; Smart n'accorde pas la permission de placer un bâtiment que le Modeleur rejette.
 
-La limite de charge utile de construction sûre s'applique également aux grilles de Plans. Un placement surdimensionné refusé conserve son aperçu : réduisez la grille et construisez par sections. Pour un grand placement de Plan vanilla, désactivez [Assistance Smart](fr-Smart-Assistance) et sélectionnez-le à nouveau.
+La **Limite de sécurité du placement des plans** sous Comportement de construction est activée par défaut. Pour un client multijoueur distant, elle bloque une grille de plan estimée à plus de 2 000 bâtiments, en comptant l'original et toutes les copies. Vous pouvez désactiver ce paramètre en direct pour tenter un placement plus grand, avec un risque accru de gel, de déconnexion et d'échec. Les vérifications normales de matériaux, de placement et de charge utile de construction s'appliquent toujours. Construisez en sections plus petites si un placement est refusé.
 
 Le multijoueur utilise une validation par le serveur et des coûts normaux. Un point de fin modifié ou des ressources insuffisantes peuvent invalider un aperçu précédemment valide. Voir [Auto-connexion](fr-Auto-Connect) et [Compatibilité et multijoueur](fr-Compatibility-and-Multiplayer).
 
@@ -75,7 +75,7 @@ Sélectionnez un Trajet de véhicule à construire pour voir ses flèches de dir
 
 ---
 
-_Dernière mise à jour : 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (brouillon de version)_
+_Dernière mise à jour : 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

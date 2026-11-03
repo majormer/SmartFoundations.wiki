@@ -37,7 +37,7 @@ Xem [Thư viện công trình](vi-Buildable-Gallery) về hình chọn, gắn g�
 
 ---
 
-_Cập nhật: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (bản nháp phát hành)_
+_Cập nhật: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

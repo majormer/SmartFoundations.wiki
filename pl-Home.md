@@ -48,15 +48,19 @@ Przeglądaj [Galerię funkcji](pl-Feature-Gallery) i [Galerię elementów budowl
 - [Wsparcie dla rozwoju](pl-Support-Development)
 - [Lista kontrolna zrzutów ekranu](pl-Screenshot-Checklist)
 
+## Smart! 35.1.0
+
+Ta wersja ulepsza obsługę taśmociągów i podnośników w Rozszerzeniu, Przywracaniu i Ulepszaniu, poprawia limity tras z gry podstawowej i sprawia, że Auto-Connect wybiera odpowiednie gałęzie rozdzielacza. Duże siatki schematów zyskują opcjonalny limit bezpieczeństwa klienta. Zobacz [Auto-Connect](pl-Auto-Connect), [Schematy](pl-Blueprints) i [Ulepszanie Smart](pl-Smart-Upgrade), aby poznać zachowanie i limity.
+
 ## Obsługiwana wersja
 
-To jest lokalny szkic dokumentacji dla **Smart! 35.0.0 i Smart Camera 2.0.0**. Aktualizuj oba mody razem, gdy dostępne będą ich skoordynowane, kompatybilne wydania; nie łącz Camera 2.0 ze starszym pakietem Smart. Te strony szkicowe nie ogłaszają publikacji.
+**Smart! 35.1.0** obsługuje **Smart Camera 2.0.0**. Jeśli używasz obu modów razem, zaktualizuj oba.
 
 Zacznij od wspólnego [Panelu i HUD](pl-Smart-Panel-and-HUD), [Wznawiania chodzenia](pl-Smart-Walking), [Auto-Connect z podnośnikami](pl-Auto-Connect) i [Połączeń stykowych schematów](pl-Blueprints).
 
 ---
 
-_Ostatnia aktualizacja: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (wersja robocza)_
+_Ostatnia aktualizacja: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

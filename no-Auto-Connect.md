@@ -27,6 +27,10 @@ Smart! kan forhåndsvise bånd mellom kompatible fordelere og fra fordelere til 
 
 Se den trinnvise veiledningen [Auto-tilkobling med transportbåndheiser](no-Lift-Assisted-Auto-Connect).
 
+### Fordelerforgreninger
+
+En splitter- eller samlerforgrening må vende mot maskintilkoblingen den tjener. Smart! tillater én forgrening per fabrikk og sender ikke to forgreninger mot samme side av en maskinrekke. Motstilte maskinrekker kan bruke motstilte forgreninger. Disse reglene gjelder også for Smart- og Prioritetsvarianter. Roter eller flytt fordeleren hvis ønsket port vender bort; en ubrukt port som vender bort er normalt og gir ikke i seg selv en advarsel.
+
 ### Maskintilkoblinger med transportbåndheiser
 
 Velg **Kun bånd** (standard), **Transportbåndheis ved fordeler** eller **Transportbåndheis ved bygning** i panelet eller de globale innstillingene for Auto-tilkobling av bånd. Heisalternativene håndterer høydeforskjellen mens det flate båndet holdes på nivå med maskintilkoblingen. Bruk forskyvning og Z-skalering til å plassere splittere eller samlere i ulike høyder og avstander langs en rekke Produsenter.
@@ -57,6 +61,10 @@ Tilkoblingsinnstillingene er direkte: endring av rørnivå, stil eller ruteføri
 ![Et rotert rutenett med Rørledningstøtte for vegg og en forhåndsvisning av forbindelsesrøret.](https://raw.githubusercontent.com/wiki/majormer/SmartFoundations/images/v35/pipe-wall-rotation.png)
 
 Et rotert rutenett med Rørledningstøtte for vegg og en forhåndsvisning av forbindelsesrøret.
+
+### Rørkryssforgreninger
+
+Rørkryssforgreninger følger de samme reglene for retning og maskinside. T-kryss- og krysskryssporter beholder sine faktiske retninger ved rotasjon. Smart! hopper over en uegnet forgrening mens gyldige tilkoblinger beholdes. Rutekontroll for lengde og transportbåndhellning bruker de gjeldende native byggegrensene, i stedet for en universell grense på 25 m for rør eller 30 grader for bånd.
 
 ## Auto-tilkobling av hyperrør
 
@@ -103,7 +111,7 @@ Noen oppsett trenger fortsatt en manuell forbindelse etterpå. Det er normalt.
 
 ---
 
-_Sist oppdatert: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (utkast til utgivelse)_
+_Sist oppdatert: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

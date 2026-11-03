@@ -87,6 +87,12 @@ Skopiowane przepisy, Odłamki mocy i Somerslopy korzystają z ekwipunku gracza, 
 
 Na serwerze nasłuchującym funkcje Rozszerzenia lub Przywracania klienta utrzymują jego ustawienia i stan budowy oddzielnie od podglądu trzymanego przez hosta. Obaj gracze powinni korzystać z tej samej wersji Smart!.
 
+## Krzywe i niekompletne operacje
+
+Zakrzywione Rozszerzenie nie może umieścić modułu z powrotem na źródle lub wcześniejszej kopii. Jeśli HUD zgłasza nakładanie się z wcześniejszą kopią, zmniejsz liczbę lub zmień obrót, odstęp lub stopnie. Ta kontrola zapobiega powtarzalnemu rozmieszczaniu modułów; nie jest to ogólny detektor kolizji.
+
+Kopie nie duplikują ładunku z istniejących taśmociągów. Sprawdź podany koszt materiałów i wynikające połączenia. Jeśli operacja zgłasza niedokończoną operację, sprawdź świat przed powtórzeniem; już ukończona część może pozostać.
+
 ## Sprawdź przechwycony układ
 
 Rozszerzenie zachowuje przechwycone kształty tras. Przed powtórzeniem sprawdź cały połączony moduł oraz korpus maszyny: długie rury lub taśmociągi źródłowe mogą przecinać sąsiednie kopie, gdy interwał powtarzania jest zbyt mały dla tego układu.
@@ -95,7 +101,7 @@ Zobacz [Galerię funkcji](pl-Feature-Gallery), aby zobaczyć przykłady układó
 
 ---
 
-_Ostatnia aktualizacja: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (wersja robocza)_
+_Ostatnia aktualizacja: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

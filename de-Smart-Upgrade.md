@@ -70,7 +70,7 @@ Miner und Strom-/Kapazitätsfamilien sind nur als Upgrade verfügbar. Downgrades
 
 ## Förderband-Warnung
 
-Große Förderband-Upgrades sind kompliziert, da Satisfactory Förderbänder und Förderlifte intern zu Förderketten-Akteuren gruppiert. Smart! enthält Stabilisierungs- und Diagnosefunktionen, aber sehr große Upgrades erfordern möglicherweise dennoch ein Speichern/Neuladen, wenn das Spiel danach einen unklaren Kettenzustand meldet.
+Smart! koordiniert den Austausch von Förderbändern und Liften mit nativem Förderbandbesitz und Item-Transfer. Vorhandene Fracht gehört zum Austauschvorgang; sie darf nicht dupliziert oder verworfen werden. Eine fehlgeschlagene Vorprüfung lässt das Original unberührt. Sobald die Konstruktion begonnen hat, ist ein unvollständiger oder abgebrochener Vorgang kein Versprechen auf eine vollständige Rückabwicklung. Wenn Smart! eine unvollständige Abwicklung meldet, prüfen Sie das Ergebnis und bewahren Sie das Spielprotokoll auf, bevor Sie es erneut versuchen. Ein Speichern/Neuladen ist keine garantierte Reparatur.
 
 ## Beispiele im Spiel
 
@@ -84,7 +84,7 @@ Netzwerk-Upgrade hat ein ausgewähltes bestehendes Förderband und ausgefüllte 
 
 ---
 
-_Zuletzt aktualisiert: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (Entwurfsfassung)_
+_Zuletzt aktualisiert: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

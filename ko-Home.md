@@ -48,15 +48,19 @@ Smart!는 여전히 일반적인 Satisfactory 건물과 일반적인 재료 비�
 - [개발 지원](ko-Support-Development)
 - [스크린샷 체크리스트](ko-Screenshot-Checklist)
 
+## Smart! 35.1.0
+
+이 릴리스는 Extend, Restore 및 Upgrade에서의 컨베이어 및 리프트 처리를 개선하고, 네이티브 경로 제한을 수정하며, Auto-Connect가 적합한 분배기 분기를 선택하도록 합니다. 대형 청사진 그리드에는 선택적 클라이언트 안전 제한이 추가되었습니다. 동작 및 제한 사항은 [Auto-Connect](ko-Auto-Connect), [청사진](ko-Blueprints) 및 [Smart 업그레이드](ko-Smart-Upgrade)를 참조하십시오.
+
 ## 지원 버전
 
-이 문서는 **Smart! 35.0.0 및 Smart Camera 2.0.0**용 로컬 문서 초안입니다. 호환되는 릴리스가 함께 출시될 때 두 모드를 함께 업데이트하세요. Camera 2.0을 이전 Smart 패키지와 함께 사용하지 마세요. 이 초안 페이지는 공식 출시를 알리지 않습니다.
+**Smart! 35.1.0**은 **Smart Camera 2.0.0**을 지원합니다. 함께 사용하는 경우 두 모드를 모두 업데이트하세요.
 
 공용 [패널 및 HUD](ko-Smart-Panel-and-HUD), [걷기(Walking) 재개](ko-Smart-Walking), [리프트 지원 자동 연결](ko-Auto-Connect) 및 [청사진 이음새 연결](ko-Blueprints)부터 시작하세요.
 
 ---
 
-_마지막 업데이트: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (릴리스 초안)_
+_마지막 업데이트: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

@@ -31,9 +31,9 @@ Cada preset mostra um resumo em linguagem simples do que ele contém (edifício,
 
 Um Módulo captura um **manifold de Extensão** inteiro — uma unidade conectada de edifícios com suas esteiras, tubulações, esteiras verticais, distribuidores e energia — que você pode carimbar repetidamente.
 
-- Depois de visualizar ou construir uma [Extensão](pt-BR-Extend) do Smart, ela vai para a **área de transferência de Extensão** no topo da aba. **Salvar como Módulo** transforma esse layout capturado em um Módulo nomeado e reutilizável.
-- Use **Carregar Módulo** em um Módulo salvo para reconstruir esse layout: equipe o edifício de origem e ele se torna uma prévia ao vivo que você pode **carimbar** (disparar para colocar, repetidamente) e **rolar para escalar** na hora.
-- Como um Módulo restaurado não está travado em um lado da mesma forma que uma Extensão Escalonada nova, você pode **redimensionar a sequência em qualquer direção** ao longo de seu eixo antes de colocar — role para um lado para aumentá-lo em uma direção, e para o outro para aumentá-lo na outra.
+- Depois de visualizar ou construir uma [Extensão](pt-BR-Extend) Smart, ela vai para a **área de transferência da Extensão** no topo da aba. **Salvar como Módulo** transforma esse layout capturado em um Módulo nomeado e reutilizável.
+- **Carregar Módulo** para um Módulo salvo para reconstruir esse layout: a Ferramenta de Construção FICSIT pode abrir automaticamente o edifício de origem e exibir uma prévia ao vivo que você pode **carimbar** (disparar para colocar, repetidamente) e **escalar com a roda do mouse** na hora.
+- Como um Módulo restaurado não está travado em um lado da mesma forma que uma Extensão Escalonada nova, você pode **redimensionar a sequência em qualquer direção** ao longo do seu eixo antes de colocar — role para um lado para crescer em uma direção, e para o outro para crescer na outra.
 - **Exportar Código / Importar Código** compartilham Módulos da mesma forma que os presets.
 
 Cada Módulo mostra um resumo de suas partes (quantas esteiras, tubulações, distribuidores, etc.) para que você saiba o que ele reconstrói.
@@ -66,6 +66,10 @@ Presets compartilhados e Módulos são verificados em relação aos seus desbloq
 
 Isso mantém as configurações compartilhadas honestas: importar uma nunca pula a progressão.
 
+## Conteúdo das esteiras e conclusão
+
+Os Módulos salvos descrevem a construção e as configurações; eles não duplicam a carga ativa das esteiras. Revise a cotação completa de materiais antes da colocação. Se uma operação relatar operação incompleta, inspecione o que foi colocado antes de tentar novamente; o cancelamento não promete desfazer a construção já realizada.
+
 ## Veja Também
 
 - [Extensão](pt-BR-Extend) — o recurso cujos manifolds a aba Módulos captura.
@@ -74,7 +78,7 @@ Isso mantém as configurações compartilhadas honestas: importar uma nunca pula
 
 ---
 
-_Última atualização: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (rascunho de lançamento)_
+_Última atualização: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

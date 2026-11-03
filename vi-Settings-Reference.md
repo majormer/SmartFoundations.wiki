@@ -55,6 +55,10 @@ Công tắc riêng cho mối ghép giữa bản sao **bản thiết kế của b
 
 Mối ghép điện còn cần **Tự động kết nối điện**. Mỗi dây dùng cổng cột phù hợp còn chỗ; dây nội bộ và hai mặt ổ tường tính riêng.
 
+## Giới hạn an toàn khi đặt bản thiết kế
+
+**Giới hạn an toàn khi đặt bản thiết kế** trong mục Hành vi Xây dựng được bật theo mặc định. Đối với máy khách nhiều người chơi từ xa, nó chặn một lưới Bản Thiết Kế được ước tính có hơn 2.000 công trình, bao gồm cả bản gốc và tất cả các bản sao. Bạn có thể tắt cài đặt này trực tiếp để thử đặt một lưới lớn hơn, với rủi ro tăng về việc đóng băng, mất kết nối và thất bại. Các kiểm tra vật liệu, vị trí đặt và tải trọng xây dựng thông thường vẫn được áp dụng. Hãy xây dựng theo từng phần nhỏ hơn nếu một lần đặt bị từ chối. Không cần tải lại thế giới.
+
 ## Khoảng cách mặc định Bản Thiết Kế
 
 Trong **Hành vi công trình**, **Khoảng cách X/Y/Z mặc định Bản Thiết Kế (m)** chọn khe khởi đầu từng trục cho phiên mới. Mỗi trục mặc định **1 m**, nhận **0–100 m**. Giá trị 0 cho phép ghép sát; khe quá nhỏ có thể không đủ chỗ nối băng/ống.
@@ -123,7 +127,7 @@ Trong **Mod → Smart! Camera**, góc nhìn tự hiện dưới tên mod và cam
 
 ---
 
-_Cập nhật: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (bản nháp phát hành)_
+_Cập nhật lần cuối: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

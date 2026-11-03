@@ -27,6 +27,10 @@ Smart! kann Förderbänder zwischen kompatiblen Verteilern und von Verteilern zu
 
 Siehe die schrittweise Anleitung [Lift-gestütztes Auto-Connect](de-Lift-Assisted-Auto-Connect).
 
+### Verteilerzweige
+
+Ein Splitter- oder Fusionsatorzweig muss auf den Maschinenanschluss zeigen, den er bedient. Smart! erlaubt einen Zweig pro Fabrik und sendet keine zwei Zweige auf dieselbe Seite einer Maschinenreihe. Gegenüberliegende Maschinenreihen können gegenüberliegende Zweige nutzen. Diese Regeln gelten auch für Smart sowie die Varianten Programmierbar und Priorität. Drehen oder verschieben Sie den Verteiler, wenn der gewünschte Anschluss nach außen zeigt; ein ungenutzter, nach außen zeigender Anschluss ist normal und erzeugt für sich allein keine Warnung.
+
 ### Lift-gestützte Maschinenverbindungen
 
 Wähle **Nur Förderbänder** (Standard), **Förderlift am Verteiler** oder **Förderlift am Gebäude** im Panel oder in den globalen Förderband-Auto-Connect-Einstellungen. Die Förderlift-Optionen behandeln den Höhenunterschied, während die flache Förderbandebene an der Maschinenverbindung beibehalten wird. Nutze Versatz und Z-Skalierung, um Förderbandsplitter oder Förderband-Fusionatoren in verschiedenen Höhen und Abständen entlang einer Manufaktor-Linie zu platzieren.
@@ -57,6 +61,10 @@ Verbindungseinstellungen sind live: Das Ändern der Pipeline-Stufe, des Stils od
 ![Ein gedrehtes Raster aus Pipeline-Wandhalterungen mit der Vorschau der verbindenden Rohrleitung.](https://raw.githubusercontent.com/wiki/majormer/SmartFoundations/images/v35/pipe-wall-rotation.png)
 
 Ein gedrehtes Raster aus Pipeline-Wandhalterungen mit der Vorschau der verbindenden Rohrleitung.
+
+### Rohrleitungskreuzungszweige
+
+Zweige von Rohrleitungskreuzungen folgen denselben Regeln für Ausrichtung und Maschinenseite. Anschlüsse von T- und Kreuzverteilern behalten ihre tatsächlichen Richtungen bei, wenn sie gedreht werden. Smart! überspringt einen ungeeigneten Zweig, behält aber gültige Verbindungen bei. Routenlängen- und Förderbandneigungsprüfungen verwenden die geltenden nativen Baugrenzen, anstelle einer universellen Grenze von 25 m für Rohre oder 30 Grad für Förderbänder.
 
 ## Hypertube-Auto-Connect
 
@@ -103,7 +111,7 @@ Einige Layouts erfordern danach immer noch eine manuelle Verbindung. Das ist nor
 
 ---
 
-_Zuletzt aktualisiert: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (Entwurfsfassung)_
+_Zuletzt aktualisiert: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

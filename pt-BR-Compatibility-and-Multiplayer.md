@@ -6,9 +6,9 @@ O Smart! foi projetado para ser amigável a salvamentos. Ele coloca edifícios n
 
 ## Versão do Jogo Suportada
 
-O Smart! 35.0.0 tem como alvo **Satisfactory 1.2.4 / CL 502094 ou mais recente** e **SML 3.12.x**. Atualize o jogo e o carregador de mods antes de instalar. Versões antigas do jogo não são suportadas.
+Smart! 35.1.0 tem como alvo o **Satisfactory 1.2.4 / CL 502094 ou mais recente** e o **SML 3.12.x**. Atualize o jogo e o carregador de mods antes de instalar. Versões antigas do jogo não são suportadas.
 
-O Smart Camera 2.0 e o Smart! 35.0 devem ser atualizados como um par compatível quando ambos estiverem instalados. A Câmera também funciona sozinha; as ferramentas de construção do Smart não exigem a Câmera. As preferências da Câmera e a aparência do HUD pertencem a cada jogador local, não a todos no servidor.
+Smart Camera 2.0 e Smart! 35.1 devem ser atualizados como um par compatível quando ambos estiverem instalados. A Câmera também funciona sozinha; as ferramentas de construção do Smart não exigem a Câmera. As preferências da Câmera e a aparência do HUD pertencem a cada jogador local, não a todos no servidor.
 
 ## Segurança do Salvamento
 
@@ -29,10 +29,9 @@ Alguns construíveis de mods ou incomuns podem não escalar corretamente até qu
 O Smart! funciona em multiplayer em servidores dedicados. Todos os recursos do Smart! — Escalonamento de Grade, Conexão Automática (esteiras, tubulações e energia), Projetos do Smart, Extensão, Atualização do Smart, Restauração do Smart e Demolição do Smart — funcionam quando você joga como cliente, com custos de construção normais. Tudo o que o Smart! coloca é uma construção padrão do jogo, totalmente replicada: outros jogadores podem vê-la, usá-la e demoli-la, exatamente como se você a tivesse construído manualmente.
 
 - **Servidores dedicados:** tanto Windows quanto Linux são suportados.
-- **Limite de tamanho dos Projetos do Smart:** uma única colocação de grade de projeto em um servidor tem um limite (aproximadamente alguns milhares de edifícios, ou algumas centenas de esteiras/tubulações de conexão, o que vier primeiro). Se ultrapassar esse limite, o Smart! recusa a colocação — o HUD informa para construir em seções menores, e a grade permanece ativa para que você possa fazê-lo. O limite seguro de carga de construção também se aplica em sessões de jogador único e de servidor de escuta. Desative a [Assistência do Smart](pt-BR-Smart-Assistance) e selecione a receita novamente para colocar um grande projeto padrão normalmente.
-- **Grandes grades são construídas progressivamente:** confirmar uma construção escalada muito grande a constrói em segundo plano ao longo de alguns momentos, para que o servidor permaneça responsivo e ninguém seja desconectado enquanto ela é construída.
+- O **Limite de segurança de posicionamento de projetos** em Comportamento de Construção está habilitado por padrão. Para um cliente multijogador remoto, ele bloqueia uma grade de Projetos estimada em mais de 2.000 edifícios, contando o original e todas as cópias. Você pode desabilitar essa configuração ao vivo para tentar uma colocação maior, com risco aumentado de travamento, desconexão e falha. As verificações normais de materiais, colocação e carga útil de construção ainda se aplicam. Construa em seções menores se uma colocação for recusada.
 - **Para administradores de servidor:** instale a mesma versão do Smart! no servidor e em todos os clientes. O Gerenciador de Mods mantém essas versões correspondentes quando você atualiza.
-- **Smart Camera** (o mod complementar) também funciona em multiplayer.
+- O **Smart Camera** (o mod companheiro) também funciona em multijogador.
 
 O multiplayer é mais recente que o jogador único, então, se algo se comportar de forma diferente em uma sessão multiplayer do que em jogador único, isso é um bug — por favor, reporte-o no GitHub ou Discord, e mencione o que você estava construindo e se você era o anfitrião ou um cliente.
 
@@ -51,7 +50,7 @@ As colocações nativas suportadas mantêm a propriedade do Criador de Projetos,
 
 ---
 
-_Última atualização: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (rascunho de lançamento)_
+_Última atualização: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

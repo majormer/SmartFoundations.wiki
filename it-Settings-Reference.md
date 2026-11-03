@@ -55,6 +55,10 @@ Un interruttore separato per le giunzioni tra le copie scalate dei tuoi **propri
 
 Le connessioni elettriche alle giunzioni richiedono inoltre l'**Auto-Connessione Energia**. Ogni cavo utilizza una presa per palo della corrente compatibile con capacità disponibile; i fili interni e le due facce di una presa da parete contano separatamente.
 
+## Limite di sicurezza per il posizionamento dei progetti
+
+Il **Limite di sicurezza per il posizionamento dei progetti** sotto Comportamento di costruzione è abilitato per impostazione predefinita. Per un client multigiocatore remoto, blocca una griglia di progetti stimata con oltre 2.000 edifici, contando l'originale e tutte le copie. Puoi disabilitare questa impostazione in tempo reale per tentare un posizionamento più grande, con un rischio maggiore di congelamento, disconnessione e fallimento. Si applicano ancora i normali controlli di materiali, posizionamento e carico di costruzione. Costruisci in sezioni più piccole se un posizionamento viene rifiutato. Non è richiesto un ricaricamento del mondo.
+
 ## Impostazioni Predefinite Spaziatura Progetti
 
 In **Comportamento Edifici**, **Spaziatura Predefinita X/Y/Z Progetto (m)** scegli lo spazio iniziale per ogni asse di una nuova sessione di costruzione di un progetto. Il valore predefinito è **1 m** e accetta **0-100 m**. Lo zero consente l'accostamento a filo; spazi molto brevi potrebbero non lasciare spazio per le giunzioni di nastri o condutture.
@@ -123,7 +127,7 @@ In **Mod → Smart! Camera**, le viste appaiono automaticamente sotto il nome de
 
 ---
 
-_Ultimo aggiornamento: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (bozza di rilascio)_
+_Ultimo aggiornamento: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

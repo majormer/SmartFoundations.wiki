@@ -21,7 +21,7 @@ Alcuni termini di Satisfactory e di costruzione di fabbriche utilizzati in tutto
 
 ---
 
-_Ultimo aggiornamento: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (bozza di rilascio)_
+_Ultimo aggiornamento: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

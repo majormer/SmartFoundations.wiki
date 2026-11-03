@@ -87,6 +87,12 @@ Công thức, Tinh Thể Năng Lượng và Somersloop sao chép dùng kho ngư�
 
 Trên máy chủ kiêm máy chơi, Mở rộng/Khôi phục của khách giữ cài đặt và trạng thái xây riêng với xem trước của chủ. Hai người nên dùng cùng phiên bản Smart!.
 
+## Đường cong và các thao tác chưa hoàn tất
+
+Một Mở rộng (Extend) dạng cong không thể đặt một mô-đun trở lại nguồn hoặc một bản sao trước đó. Nếu HUD báo cáo sự chồng chéo với một bản sao trước đó, hãy giảm số lượng hoặc thay đổi độ xoay, khoảng cách hoặc bậc (Steps). Kiểm tra này ngăn chặn việc đặt mô-đun lặp đi lặp lại; nó không phải là một trình phát hiện va chạm chung.
+
+Các bản sao không nhân bản hàng hóa từ các băng chuyền hiện có. Hãy kiểm tra các vật liệu được báo giá và các kết nối kết quả. Nếu một thao tác báo cáo thao tác chưa hoàn tất, hãy kiểm tra thế giới trước khi lặp lại nó; một phần đã hoàn thành có thể vẫn còn.
+
 ## Kiểm tra bố cục đã thu
 
 Mở rộng giữ hình dạng tuyến đã thu. Kiểm tra cả mô-đun nối lẫn thân máy trước khi lặp: ống/băng chuyền nguồn dài có thể xuyên bản sao bên cạnh nếu khoảng lặp quá nhỏ.
@@ -95,7 +101,7 @@ Xem [Thư viện tính năng](vi-Feature-Gallery) về bố cục nhà máy kế
 
 ---
 
-_Cập nhật: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (bản nháp phát hành)_
+_Cập nhật lần cuối: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

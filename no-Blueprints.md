@@ -46,7 +46,7 @@ Under **Byggeoppførsel** angir du egne verdier for **Standard X/Y/Z-avstand for
 
 Hver kopi kan fortsatt demonteres uavhengig. Inne i grunnspillets Byggeplanmaker tilhører tillatt Smart-bygging den Byggeplanmakeren; Smart tillater ikke plassering av bygninger som den avviser.
 
-Den trygge grensen for byggedata gjelder også byggeplanrutenett. En avvist, for stor plassering beholder forhåndsvisningen: reduser rutenettet og bygg i deler. For en stor byggeplan fra grunnspillet, deaktiver [Smart-hjelp](no-Smart-Assistance) og velg den på nytt.
+**Sikkerhetsgrense for plassering av tegninger** under Bygging atferd er aktivert som standard. For en ekstern flerspillerklient blokkerer den et byggeplannettverk estimert til over 2 000 bygninger, der originalen og alle kopier telles. Du kan deaktivere denne innstillingen live for å prøve en større plassering, med økt risiko for frysing, frakobling og feil. Vanlige kontroller for materialer, plassering og byggepayload gjelder fortsatt. Bygg i mindre seksjoner hvis en plassering avslås.
 
 Flerspiller bruker autoritativ kontroll og vanlige kostnader. Et endret endepunkt eller utilstrekkelige ressurser kan ugyldiggjøre en tidligere gyldig forhåndsvisning. Se [Auto-tilkobling](no-Auto-Connect) og [Kompatibilitet og flerspiller](no-Compatibility-and-Multiplayer).
 
@@ -75,7 +75,7 @@ Velg en Kjøretøyløype for å se retningspilene. Koble en utgående ende til e
 
 ---
 
-_Sist oppdatert: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (utkast til utgivelse)_
+_Sist oppdatert: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

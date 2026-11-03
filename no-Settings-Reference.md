@@ -55,6 +55,10 @@ En egen bryter for skjøtene mellom skalerte kopier av dine **egne** byggeplaner
 
 Strømskjøter krever i tillegg **Auto-tilkobling av strøm**. Hver kabel bruker en samsvarende strømstolpekontakt med ledig kapasitet; interne ledninger og de to sidene av et vegguttak teller separat.
 
+## Sikkerhetsgrense for plassering av tegninger
+
+**Sikkerhetsgrense for plassering av tegninger** under Bygging atferd er aktivert som standard. For en ekstern flerspillerklient blokkerer den et byggeplannettverk estimert til over 2 000 bygninger, der originalen og alle kopier telles. Du kan deaktivere denne innstillingen live for å prøve en større plassering, med økt risiko for frysing, frakobling og feil. Vanlige kontroller for materialer, plassering og byggepayload gjelder fortsatt. Bygg i mindre seksjoner hvis en plassering avslås. Ingen verdenso lasting er nødvendig.
+
 ## Standardavstand for byggeplaner
 
 Under **Byggeoppførsel** velger **Standard X/Y/Z-avstand for byggeplaner (m)** startgapet for hver akse i en ny byggeplanøkt. Standard er **1 m**, og området er **0-100 m**. Null tillater plassering kant i kant; svært små gap kan mangle plass til bånd- eller rørskjøter.
@@ -123,7 +127,7 @@ I **Moder → Smart! Camera** vises visningene automatisk under mod- og kamerana
 
 ---
 
-_Sist oppdatert: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (utkast til utgivelse)_
+_Sist oppdatert: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

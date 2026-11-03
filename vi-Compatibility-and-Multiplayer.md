@@ -6,9 +6,9 @@ Smart! được thiết kế thân thiện với bản lưu. Nó đặt công tr
 
 ## Phiên bản trò chơi hỗ trợ
 
-Smart! 35.0.0 nhắm tới **Satisfactory 1.2.4 / CL 502094 trở lên** và **SML 3.12.x**. Cập nhật trò chơi và trình nạp mod trước khi cài. Không hỗ trợ bản trò chơi cũ.
+Smart! 35.1.0 nhắm mục tiêu **Satisfactory 1.2.4 / CL 502094 trở lên** và **SML 3.12.x**. Hãy cập nhật trò chơi và trình tải mod trước khi cài đặt. Các bản dựng trò chơi cũ hơn không được hỗ trợ.
 
-Khi cài cả hai, Smart Camera 2.0 và Smart! 35.0 phải cập nhật thành cặp tương thích. Camera cũng chạy riêng; công cụ xây của Smart không cần Camera. Tùy chọn camera và giao diện HUD thuộc từng người chơi cục bộ, không áp cho mọi người trên máy chủ.
+Smart Camera 2.0 và Smart! 35.1 phải được cập nhật như một cặp tương thích khi cả hai đều được cài đặt. Camera cũng hoạt động độc lập; các công cụ xây dựng của Smart không yêu cầu Camera. Tùy chọn Camera và giao diện của HUD thuộc về từng người chơi cục bộ, không phải tất cả mọi người trên máy chủ.
 
 ## An toàn bản lưu
 
@@ -28,11 +28,10 @@ Một số công trình mod hoặc đặc biệt có thể co giãn sai cho đ�
 
 Smart! hoạt động nhiều người trên máy chủ chuyên dụng. Mọi tính năng Smart! — Co giãn lưới, Tự động kết nối (băng chuyền, ống, điện), Bản Thiết Kế Smart, Mở rộng, Smart Nâng cấp, Smart Khôi phục và Smart Tháo dỡ — dùng được trên máy khách với chi phí bình thường. Mọi thứ Smart! đặt đều là công trình tiêu chuẩn được đồng bộ đầy đủ: người khác thấy, dùng và tháo dỡ như bạn xây bằng tay.
 
-- **Máy chủ chuyên dụng:** hỗ trợ cả Windows và Linux.
-- **Giới hạn kích thước Bản Thiết Kế Smart:** mỗi lần đặt lưới trên máy chủ có giới hạn (khoảng vài nghìn công trình hoặc vài trăm băng chuyền/ống nối, tùy mốc nào đến trước). Vượt giới hạn, Smart! từ chối; HUD yêu cầu xây từng phần nhỏ hơn và giữ lưới hoạt động để chỉnh. Giới hạn dữ liệu xây an toàn cũng áp dụng cho chơi đơn và máy chủ kiêm máy chơi. Tắt [Hỗ trợ Smart](vi-Smart-Assistance) rồi chọn lại công thức để đặt bản thiết kế gốc lớn bình thường.
-- **Lưới lớn xây dần:** xác nhận bố cục rất lớn sẽ xây nền trong chốc lát, giữ máy chủ phản hồi và không làm ai mất kết nối.
-- **Quản trị máy chủ:** cài cùng phiên bản Smart! trên máy chủ và mọi máy khách. Trình Quản Lý Mod giữ chúng khớp khi cập nhật.
-- **Smart Camera** (mod đồng hành) cũng hoạt động nhiều người.
+- **Máy chủ chuyên dụng:** cả Windows và Linux đều được hỗ trợ.
+- **Giới hạn an toàn khi đặt bản thiết kế** trong mục Hành vi Xây dựng được bật theo mặc định. Đối với máy khách nhiều người chơi từ xa, nó chặn một lưới Bản Thiết Kế được ước tính có hơn 2.000 công trình, bao gồm cả bản gốc và tất cả các bản sao. Bạn có thể tắt cài đặt này trực tiếp để thử đặt một lưới lớn hơn, với rủi ro tăng về việc đóng băng, mất kết nối và thất bại. Các kiểm tra vật liệu, vị trí đặt và tải trọng xây dựng thông thường vẫn được áp dụng. Hãy xây dựng theo từng phần nhỏ hơn nếu một lần đặt bị từ chối.
+- **Đối với quản trị viên máy chủ:** cài đặt cùng phiên bản Smart! trên máy chủ và trên mọi máy khách. Mod Manager giữ cho chúng khớp nhau khi bạn cập nhật.
+- **Smart Camera** (mod đồng hành) cũng hoạt động trong chế độ nhiều người chơi.
 
 Hỗ trợ nhiều người mới hơn chơi đơn. Nếu hành vi trong phiên nhiều người khác chơi đơn, đó là lỗi: hãy báo trên GitHub hoặc Discord, nói rõ đang xây gì và bạn là chủ hay khách.
 
@@ -51,7 +50,7 @@ Vị trí gốc được hỗ trợ giữ quyền sở hữu của Trình Thiế
 
 ---
 
-_Cập nhật: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (bản nháp phát hành)_
+_Cập nhật lần cuối: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

@@ -31,9 +31,9 @@ Ogni preset mostra un riepilogo in linguaggio semplice di ciò che contiene (edi
 
 Un Modulo cattura un intero **manifold di Estensione** — un'unità cablata di edifici con i loro nastri, condutture, nastri trasportatori verticali, distributori e alimentazione — che puoi posizionare ripetutamente.
 
-- Dopo aver visualizzato in anteprima o costruito un'[Estensione](it-Extend) Smart, questo finisce negli **Appunti di Estensione** in cima alla scheda. **Salva come Modulo** trasforma quel layout catturato in un Modulo nominato e riutilizzabile.
-- **Carica Modulo** per un Modulo salvato per ricostruire quel layout: equipaggia il suo edificio sorgente e diventa un'anteprima live che puoi **posizionare** (spara per posizionare, ripetutamente) e **scorrere per scalare** al volo.
-- Poiché un Modulo ripristinato non è bloccato su un lato come un'Estensione scalata appena avviata, puoi **riscalare la tratta in entrambe le direzioni** lungo il suo asse prima di posizionare — scorri in un senso per farla crescere in un senso, nell'altro senso per farla crescere nell'altro.
+- Dopo aver anteprima o costruito un'[Estensione](it-Extend) Smart, questa finisce negli **Appunti di Estensione** nella parte superiore della scheda. **Salva come Modulo** trasforma quel layout catturato in un Modulo nominato e riutilizzabile.
+- **Carica modulo** per un Modulo salvato per ricostruire quel layout: lo strumento costruttore può aprire automaticamente l'edificio sorgente e visualizzare un'anteprima live che puoi **timbrare** (spara per posizionare, ripetutamente) e **ridimensionare con la rotella** al volo.
+- Poiché un Modulo ripristinato non è bloccato su un lato come un'Estensione Scalata nuova, puoi **ridimensionare la corsa in entrambe le direzioni** lungo il suo asse prima del posizionamento — ruota la rotella in un senso per ingrandirlo in una direzione, nell'altro senso per ingrandirlo nell'altra.
 - **Esporta Codice / Importa Codice** condividono i Moduli nello stesso modo in cui fanno i preset.
 
 Ogni Modulo mostra un riepilogo delle sue parti (quanti nastri, condutture, distributori e così via) così sai cosa ricostruisce.
@@ -66,6 +66,10 @@ I preset e i Moduli condivisi vengono controllati rispetto alle tue attuali sblo
 
 Questo mantiene onesti gli assetti condivisi: importarne uno non salta mai la Progressione.
 
+## Contenuto dei nastri trasportatori e completamento
+
+I Moduli salvati descrivono la costruzione e le impostazioni; non duplicano il carico live dei nastri trasportatori. Rivedi il preventivo completo dei materiali prima del posizionamento. Se un'operazione segnala un'operazione incompleta, ispeziona cosa è stato posizionato prima di riprovare; l'annullamento non promette di annullare la costruzione già eseguita.
+
 ## Vedi Anche
 
 - [Estensione](it-Extend) — la funzione i cui manifold vengono catturati dalla scheda Moduli.
@@ -74,7 +78,7 @@ Questo mantiene onesti gli assetti condivisi: importarne uno non salta mai la Pr
 
 ---
 
-_Ultimo aggiornamento: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (bozza di rilascio)_
+_Ultimo aggiornamento: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

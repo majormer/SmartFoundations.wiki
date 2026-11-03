@@ -31,10 +31,10 @@ Hvert forvalg viser et lettfattelig sammendrag av innholdet (bygning, rutenett, 
 
 En Modul fanger en hel **Utvidelse-manifold** — en tilkoblet enhet av bygninger med bånd, rør, heiser, fordelere og strøm — som du kan plassere gjentatte ganger.
 
-- Etter at du forhåndsviser eller bygger en Smart-[Utvidelse](no-Extend), havner den i **Utvidelse-utklippstavlen** øverst i fanen. **Lagre som modul** gjør det fangede oppsettet til en navngitt, gjenbrukbar Modul.
-- **Last modul** på en lagret Modul gjenskaper oppsettet: velg kildebygningen, så blir det en levende forhåndsvisning du kan **plassere gjentatte ganger** (avfyr for å plassere) og **rulle for å skalere** underveis.
-- Fordi en gjenopprettet Modul ikke er låst til én side slik en ny Skalert Utvidelse er, kan du **skalere strekningen begge veier** langs aksen før plassering — rull én vei for å vokse den veien, den andre for å vokse motsatt vei.
-- **Eksporter kode / Importer kode** deler Moduler på samme måte som forvalg.
+- Etter at du forhåndsviser eller bygger en Smart [Utvidelse](no-Extend), havner den i **Utvidelsesutklippstavlen** øverst i fanen. **Lagre som modul** gjør det fangede oppsettet om til en navngitt, gjenbrukbar Modul.
+- **Last modul** for en lagret Modul for å gjenoppbygge det oppsettet: byggepistolen kan åpne sin kildebygning automatisk og vise en live-forhåndsvisning du kan **stemple** (skyte for å plassere, gjentatte ganger) og **skrolle for å skalere** på farten.
+- Fordi en gjenopprettet Modul ikke er låst til én side på samme måte som en ny Skalert Utvidelse, kan du **skalere løpet i begge retninger** langs aksen før plassering – skroll én vei for å vokse den ene veien, den andre veien for å vokse den andre.
+- **Eksporter kode / Importer kode** deler Moduler på samme måte som forhåndsinnstillinger.
 
 Hver Modul viser et sammendrag av delene (antall bånd, rør, fordelere og så videre), slik at du vet hva den gjenskaper.
 
@@ -66,6 +66,10 @@ Delte forvalg og Moduler kontrolleres mot det du har låst opp, før de kan impo
 
 Dette holder delte oppsett ærlige: import hopper aldri over fremdrift.
 
+## Transportbåndinnhold og fullføring
+
+Lagrede Moduler beskriver konstruksjon og innstillinger; de dupliserer ikke levende transportbåndlast. Gå gjennom hele materialtilbudet før plassering. Hvis en operasjon rapporterer ufullstendig utførelse, inspiser hva som ble plassert før du prøver igjen; avbrytelse lover ikke å angre konstruksjon som allerede er utført.
+
 ## Se også
 
 - [Utvidelse](no-Extend) — funksjonen som leverer manifoldene Moduler-fanen fanger.
@@ -74,7 +78,7 @@ Dette holder delte oppsett ærlige: import hopper aldri over fremdrift.
 
 ---
 
-_Sist oppdatert: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (utkast til utgivelse)_
+_Sist oppdatert: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

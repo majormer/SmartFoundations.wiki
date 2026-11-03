@@ -6,9 +6,9 @@ Smart! está diseñado para ser compatible con las partidas guardadas. Coloca ed
 
 ## Versión del juego compatible
 
-Smart! 35.0.0 está destinado a **Satisfactory 1.2.4 / CL 502094 o posterior** y **SML 3.12.x**. Actualiza el juego y el cargador de mods antes de instalar. Las versiones antiguas del juego no son compatibles.
+Smart! 35.1.0 está dirigido a **Satisfactory 1.2.4 / CL 502094 o posterior** y **SML 3.12.x**. Actualice el juego y el cargador de mods antes de instalar. Las versiones anteriores del juego no son compatibles.
 
-Smart Camera 2.0 y Smart! 35.0 deben actualizarse como un par compatible cuando ambos estén instalados. Camera también funciona solo; las herramientas de construcción de Smart no requieren Camera. Las preferencias de Camera y la apariencia de HUD pertenecen a cada jugador local, no a todos los del servidor.
+Smart Camera 2.0 y Smart! 35.1 deben actualizarse como un par compatible cuando ambos estén instalados. Camera también funciona solo; las herramientas de construcción de Smart no requieren Camera. Las preferencias de Camera y la apariencia de HUD pertenecen a cada jugador local, no a todos los del servidor.
 
 ## Seguridad de la partida guardada
 
@@ -29,9 +29,8 @@ Algunas construcciones de mods o inusuales pueden no escalar correctamente hasta
 Smart! funciona en multijugador en servidores dedicados. Todas las funciones de Smart! — Escalado de cuadrícula, Auto-conexión (cintas, tuberías y electricidad), Smart Planos, Extensión, Smart Mejorar, Smart Restaurar y Smart Desmontar — funcionan cuando juegas como cliente, con costes de construcción normales. Todo lo que Smart! coloca es una construcción estándar del juego, totalmente replicada: otros jugadores la ven, pueden usarla y pueden desmontarla, igual que si la hubieras construido a mano.
 
 - **Servidores dedicados:** se admiten tanto Windows como Linux.
-- **Límite de tamaño de Smart Planos:** una sola colocación de planos en cuadrícula en un servidor tiene un tope (aproximadamente un par de miles de edificios, o unos cientos de cintas/tuberías de conexión, lo que ocurra primero). Si te pasas, Smart! rechaza la colocación — el HUD te indica que construyas en secciones más pequeñas, y la cuadrícula permanece activa para que puedas hacerlo. El límite seguro de carga de construcción también se aplica en sesiones de un solo jugador y de servidor local. Desactiva [Smart Asistencia](es-Smart-Assistance) y selecciona la receta de nuevo para colocar un plano vanilla grande normalmente.
-- **Las cuadrículas grandes se construyen progresivamente:** confirmar una construcción escalada muy grande la construye en segundo plano durante unos momentos, por lo que el servidor se mantiene receptivo y nadie se desconecta mientras se construye.
-- **Para administradores de servidores:** instala la misma versión de Smart! en el servidor y en cada cliente. El Gestor de Mods mantiene estas versiones emparejadas cuando actualizas.
+- El **Límite de seguridad de colocación de planos** en Comportamiento de construcción está activado de forma predeterminada. Para un cliente multijugador remoto, bloquea una cuadrícula de planos estimada en más de 2.000 edificios, contando el original y todas las copias. Puede desactivar esta configuración en vivo para intentar una colocación más grande, con mayor riesgo de congelación, desconexión y fallo. Las comprobaciones normales de materiales, colocación y carga útil de construcción siguen aplicándose. Construya en secciones más pequeñas si se rechaza una colocación.
+- **Para administradores de servidor:** instale la misma versión de Smart! en el servidor y en cada cliente. El Gestor de Mods mantiene estas versiones coincidentes cuando actualiza.
 - **Smart Camera** (el mod complementario) también funciona en multijugador.
 
 El multijugador es más reciente que el modo de un solo jugador, por lo que si algo se comporta de manera diferente en una sesión multijugador en comparación con el modo de un solo jugador, es un error — infórmalo en GitHub o Discord, y menciona qué estabas construyendo y si eras el anfitrión o un cliente.
@@ -51,7 +50,7 @@ Las colocaciones nativas admitidas conservan la propiedad del Diseñador para qu
 
 ---
 
-_Última actualización: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (borrador de lanzamiento)_
+_Última actualización: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

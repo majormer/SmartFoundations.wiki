@@ -31,10 +31,10 @@ Her ön ayar bina, ızgara, dönüşüm ve tarif özetini gösterir; kolayca ay�
 
 Modül tüm **Uzatma dağıtım hattını** yakalar: binalar, bantlar, borular, asansörler, dağıtıcılar ve elektrikten oluşan bağlı birim tekrar yerleştirilebilir.
 
-- Smart [Uzatma](tr-Extend) ön izlemesi/inşası sekme üstündeki **Uzatma panosuna** gelir. **Modül Olarak Kaydet** adlandırılmış tekrar kullanılabilir modül yapar.
-- **Modül Yükle**: kaynak binayı alın; düzen canlı ön izleme olur, **tekrar yerleştirip** **tekerlekle ölçekleyebilirsiniz**.
-- Geri yüklenen Modül, yeni Ölçekli Uzatma gibi tek tarafa kilitli değildir; yerleştirmeden **iki yönde ölçekleyin**, her yöndeki kaydırma o yöne büyütür.
-- **Kodu Dışa Aktar / İçe Aktar** modülleri de paylaşır.
+- Bir Smart [Uzatma](tr-Extend) önizlemesi yaptığınızda veya inşa ettiğinizde, sekmenin üst kısmındaki **Uzatma panosuna** yerleşir. **Modül Olarak Kaydet**, o yakalanan düzeni adlandırılmış, yeniden kullanılabilir bir Modüle dönüştürür.
+- O düzeni yeniden oluşturmak için kaydedilmiş bir Modül için **Modülü Yükle** seçeneğini kullanın: inşaat silahı, kaynak binayı otomatik olarak açabilir ve anlık olarak **damgalayabileceğiniz** (yerleştirmek için ateş edin, tekrar tekrar) ve **kaydırarak ölçeklendirebileceğiniz** canlı bir önizleme görüntüleyebilir.
+- Geri yüklenen bir Modül, yeni bir Ölçekli Uzatma gibi tek bir tarafa kilitli olmadığından, yerleştirmeden önce ekseni boyunca **çalışmayı her iki yönde de yeniden ölçeklendirebilirsiniz** — bir yöne kaydırmak bir yönde büyütür, diğer yöne kaydırmak diğer yönde büyütür.
+- **Kodu Dışa Aktar / Kodu İçe Aktar**, Modülleri ön ayarlarla aynı şekilde paylaşır.
 
 Modül kaç bant, boru, dağıtıcı vb. içerdiğini özetler.
 
@@ -66,6 +66,10 @@ Paylaşılan ön ayar ve Modüller içe aktarma/uygulamadan önce açtıkların�
 
 Böylece içe aktarma hiçbir zaman ilerlemeyi atlatmaz.
 
+## Taşıma bandı içeriği ve tamamlanma
+
+Kaydedilen Modüller, inşaatı ve ayarları tanımlar; canlı taşıma bandı yüklerini çoğaltmaz. Yerleştirmeden önce tam malzeme teklifini gözden geçirin. Bir işlem tamamlanmamış bir işlem bildirirse, tekrar denemeden önce neyin yerleştirildiğini inceleyin; iptal, zaten gerçekleştirilen inşaatı geri alacağına dair bir söz vermez.
+
 ## Ayrıca bakın
 
 - [Uzatma](tr-Extend) — Modülün yakaladığı dağıtım hattı.
@@ -74,7 +78,7 @@ Böylece içe aktarma hiçbir zaman ilerlemeyi atlatmaz.
 
 ---
 
-_Son güncelleme: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (sürüm taslağı)_
+_Son güncelleme: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

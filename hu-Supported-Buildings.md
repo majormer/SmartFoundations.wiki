@@ -37,7 +37,7 @@ A kiválasztott alakokhoz, alapjátékbeli szereléshez és építményspecifiku
 
 ---
 
-_Utolsó frissítés: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (kiadási tervezet)_
+_Utolsó frissítés: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

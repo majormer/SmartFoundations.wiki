@@ -48,15 +48,19 @@ Sfoglia la [Galleria delle Funzionalità](it-Feature-Gallery) e la [Galleria deg
 - [Supporta lo sviluppo](it-Support-Development)
 - [Lista di controllo screenshot](it-Screenshot-Checklist)
 
+## Smart! 35.1.0
+
+Questa versione migliora la gestione dei nastri trasportatori e dei nastri verticali in Estensione, Ripristino e Miglioramento, corregge i limiti di percorso nativi e fa sì che Auto-Connect scelga diramazioni del distributore adatte. Le grandi griglie di progetti guadagnano un limite di sicurezza client opzionale. Vedi [Auto-Connect](it-Auto-Connect), [Progetti](it-Blueprints) e [Miglioramento Smart](it-Smart-Upgrade) per il comportamento e i limiti.
+
 ## Versione coperta
 
-Questa è la bozza di documentazione locale per **Smart! 35.0.0 e Smart Camera 2.0.0**. Aggiorna entrambi i mod insieme quando diventano disponibili le loro versioni compatibili coordinate; non abbinare Camera 2.0 a un pacchetto Smart più vecchio. Queste pagine di bozza non annunciano la pubblicazione.
+**Smart! 35.1.0** supporta **Smart Camera 2.0.0**. Aggiorna entrambe le mod se le usi insieme.
 
 Inizia con [Pannello e HUD](it-Smart-Panel-and-HUD) condivisi, [Ripresa Camminata](it-Smart-Walking), [Auto-Connect assistito da nastro trasportatore verticale](it-Auto-Connect) e [Connessioni di giunzione Progetto](it-Blueprints).
 
 ---
 
-_Ultimo aggiornamento: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (bozza di rilascio)_
+_Ultimo aggiornamento: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

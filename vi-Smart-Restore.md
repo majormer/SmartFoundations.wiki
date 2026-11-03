@@ -31,10 +31,10 @@ Mỗi mẫu hiện tóm tắt dễ hiểu (công trình, lưới, biến đổi,
 
 Mô-đun thu toàn **hệ góp Mở rộng**: cụm nối công trình với băng, ống, thang máy, bộ phân phối và điện, có thể đặt lặp.
 
-- Sau khi xem trước hoặc xây Smart [Mở rộng](vi-Extend), nó vào **bộ nhớ Mở rộng** đầu thẻ. **Lưu thành Mô-đun** biến bố cục thu thành mô-đun có tên để dùng lại.
-- **Tải Mô-đun** dựng lại bố cục: trang bị công trình nguồn để có xem trước trực tiếp, **in lặp** (bắn để đặt) và **cuộn co giãn** ngay.
-- Mô-đun khôi phục không khóa một phía như Mở rộng có co giãn mới, nên **co giãn chiều dài theo cả hai hướng** dọc trục trước khi đặt; cuộn mỗi phía để mở rộng phía đó.
-- **Xuất mã / Nhập mã** chia sẻ mô-đun như mẫu.
+- Sau khi bạn xem trước hoặc xây dựng một [Mở rộng](vi-Extend) Smart, nó sẽ nằm trong **bảng tạm Mở rộng** ở đầu tab. **Lưu thành Module** biến bố cục đã chụp đó thành một Module có tên, có thể tái sử dụng.
+- **Tải Module** cho một Module đã lưu để xây dựng lại bố cục đó: súng xây dựng có thể tự động mở công trình nguồn của nó và hiển thị bản xem trước trực tiếp mà bạn có thể **đóng dấu** (bắn để đặt, lặp đi lặp lại) và **cuộn để thay đổi tỷ lệ** ngay lập tức.
+- Vì một Module được khôi phục không bị khóa vào một phía theo cách mà một Mở rộng Tỷ lệ mới bị khóa, bạn có thể **thay đổi tỷ lệ của chuỗi theo cả hai hướng** dọc theo trục của nó trước khi đặt — cuộn theo một hướng để mở rộng theo hướng đó, cuộn theo hướng kia để mở rộng theo hướng kia.
+- **Xuất Mã / Nhập Mã** chia sẻ các Module theo cách giống như các cài đặt sẵn (presets).
 
 Mỗi mô-đun tóm tắt số băng, ống, bộ phân phối… để biết nó dựng lại gì.
 
@@ -66,6 +66,10 @@ Mẫu và mô-đun chia sẻ được kiểm tra mở khóa trước khi nhập/
 
 Nhờ vậy thiết lập chia sẻ đúng luật: nhập không bỏ qua tiến trình.
 
+## Nội dung băng chuyền và sự hoàn tất
+
+Các Module đã lưu mô tả việc xây dựng và các cài đặt; chúng không nhân bản hàng hóa đang hoạt động trên băng chuyền. Hãy xem xét toàn bộ báo giá vật liệu trước khi đặt. Nếu một thao tác báo cáo thao tác chưa hoàn tất, hãy kiểm tra những gì đã được đặt trước khi thử lại; việc hủy bỏ không hứa hẹn sẽ hoàn tác việc xây dựng đã thực hiện.
+
 ## Xem thêm
 
 - [Mở rộng](vi-Extend) — tính năng có hệ góp được thẻ Mô-đun thu.
@@ -74,7 +78,7 @@ Nhờ vậy thiết lập chia sẻ đúng luật: nhập không bỏ qua tiến
 
 ---
 
-_Cập nhật: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (bản nháp phát hành)_
+_Cập nhật lần cuối: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

@@ -46,7 +46,7 @@ Bu, her şerit için ayrı bir Z ofseti değildir ve her makine portunu bağlama
 
 Her kopya bağımsız olarak sökülebilir kalır. Yerleşik Tasarımcı içinde, izin verilen Smart inşaatı o Tasarımcıya aittir; Smart, Tasarımcının reddettiği bir binayı yerleştirme izni vermez.
 
-Güvenli inşaat yükü sınırı Şablon ızgaraları için de geçerlidir. Reddedilen aşırı büyük yerleşim önizlemesini korur: ızgarayı küçültün ve bölümler halinde inşa edin. Büyük bir yerleşik Şablon yerleşimi için [Smart Assistance](tr-Smart-Assistance) özelliğini devre dışı bırakın ve tekrar seçin.
+Yapı Davranışı altındaki **Plan Yerleştirme Güvenlik Sınırı** varsayılan olarak etkindir. Uzaktaki bir çok oyunculu istemci için, orijinali ve tüm kopyaları sayarak tahmini 2.000 binanın üzerindeki bir Şablon ızgarasını engeller. Daha büyük bir yerleştirmeyi denemek için donma, bağlantı kesilmesi ve başarısızlık riskinin artması pahasına bu ayarı canlı olarak devre dışı bırakabilirsiniz. Normal malzeme, yerleştirme ve inşaat yükü kontrolleri uygulanmaya devam eder. Bir yerleştirme reddedilirse daha küçük bölümler halinde inşa edin.
 
 Çok oyunculu modu yetkili doğrulama ve normal maliyetleri kullanır. Değişen bir uç nokta veya yetersiz kaynaklar, önceden geçerli bir önizlemeyi geçersiz kılabilir. [Otomatik Bağlantı](tr-Auto-Connect) ve [Uyumluluk ve Çok Oyunculu](tr-Compatibility-and-Multiplayer) bölümüne bakın.
 
@@ -75,7 +75,7 @@ Yön oklarını görmek için Araç Yolu seçin. Bir çıkış ucunu uyumlu bir 
 
 ---
 
-_Son güncelleme: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (sürüm taslağı)_
+_Son güncelleme: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

@@ -46,7 +46,7 @@ Sotto **Comportamento Edificio**, imposta valori separati di **Spaziatura Predef
 
 Ogni copia rimane indipendentemente smontabile. All'interno di un Progettatore standard, la costruzione Smart permessa appartiene a quel Progettatore; Smart non concede il permesso di posizionare un edificio che il Progettatore rifiuta.
 
-Il limite sicuro del payload di costruzione si applica anche alle griglie di Progetti. Un posizionamento troppo grande rifiutato mantiene la sua anteprima: riduci la griglia e costruisci a sezioni. Per un grande posizionamento di un Progetto standard, disabilita [Assistenza Smart](it-Smart-Assistance) e selezionalo di nuovo.
+Il **Limite di sicurezza per il posizionamento dei progetti** sotto Comportamento di costruzione è abilitato per impostazione predefinita. Per un client multigiocatore remoto, blocca una griglia di progetti stimata con oltre 2.000 edifici, contando l'originale e tutte le copie. Puoi disabilitare questa impostazione in tempo reale per tentare un posizionamento più grande, con un rischio maggiore di congelamento, disconnessione e fallimento. Si applicano ancora i normali controlli di materiali, posizionamento e carico di costruzione. Costruisci in sezioni più piccole se un posizionamento viene rifiutato.
 
 Il multigiocatore usa la validazione autorevole e i costi normali. Un endpoint modificato o risorse insufficienti possono invalidare un'anteprima precedentemente valida. Vedi [Auto-Connessione](it-Auto-Connect) e [Compatibilità e Multigiocatore](it-Compatibility-and-Multiplayer).
 
@@ -75,7 +75,7 @@ Seleziona un Percorso del veicolo da costruire per visualizzarne le frecce direz
 
 ---
 
-_Ultimo aggiornamento: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (bozza di rilascio)_
+_Ultimo aggiornamento: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

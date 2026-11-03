@@ -93,7 +93,7 @@ Smart Camera 在建造時提供額外視圖。沒有 Smart! 時跟隨普通全�
 
 ---
 
-_最後更新：2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0（發布草稿）_
+_最後更新：2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

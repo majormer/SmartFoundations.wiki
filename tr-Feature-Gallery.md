@@ -127,7 +127,7 @@ Seçili temel geometri ve binaya özgü kontroller için [Bina Galerisi](tr-Buil
 
 ---
 
-_Son güncelleme: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (sürüm taslağı)_
+_Son güncelleme: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

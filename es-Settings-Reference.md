@@ -55,6 +55,10 @@ Un interruptor independiente para las uniones entre copias escaladas de tus **pr
 
 Las conexiones eléctricas de unión requieren además **Auto-conexión eléctrica**. Cada Cable utiliza una toma de poste de energía compatible con capacidad disponible; los Alambres internos y las dos caras de una Toma de corriente de pared cuentan por separado.
 
+## Límite de seguridad de colocación de planos
+
+El **Límite de seguridad de colocación de planos** en Comportamiento de construcción está activado de forma predeterminada. Para un cliente multijugador remoto, bloquea una cuadrícula de planos estimada en más de 2.000 edificios, contando el original y todas las copias. Puede desactivar esta configuración en vivo para intentar una colocación más grande, con mayor riesgo de congelación, desconexión y fallo. Las comprobaciones normales de materiales, colocación y carga útil de construcción siguen aplicándose. Construya en secciones más pequeñas si se rechaza una colocación. No se requiere recargar el mundo.
+
 ## Valores predeterminados de espaciado de planos
 
 En **Comportamiento de construcción**, **Espaciado X/Y/Z predeterminado de planos (m)** elige la separación inicial para cada eje de una nueva sesión de construcción de planos. Cada uno tiene un valor predeterminado de **1 m** y acepta **0-100 m**. Cero permite un encaje perfecto; las separaciones muy cortas pueden no dejar espacio para uniones de cintas o tuberías.
@@ -123,7 +127,7 @@ En **Mods → Smart! Camera**, las vistas aparecen automáticamente bajo los nom
 
 ---
 
-_Última actualización: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (borrador de lanzamiento)_
+_Última actualización: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

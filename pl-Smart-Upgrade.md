@@ -70,7 +70,7 @@ Wiertnice oraz rodziny dotyczące mocy/pojemności można tylko ulepszać. Opcja
 
 ## Ostrzeżenie dotyczące taśmociągów
 
-Duże ulepszenia taśmociągów są skomplikowane, ponieważ Satisfactory wewnętrznie grupuje taśmociągi i podnośniki w obiekty łańcucha transportowego. Smart! zawiera mechanizmy stabilizacji i diagnostyki, ale bardzo duże ulepszenia mogą nadal wymagać zapisania i ponownego wczytania gry, jeśli system zgłosi niestabilny stan łańcucha.
+Smart! koordynuje wymianę taśmociągów i podnośników z natywną własnością taśmociągów i transferem przedmiotów. Istniejący ładunek należy do operacji wymiany; nie może być duplikowany ani odrzucony. Nieudany wstępny test pozostawia oryginał nietknięty. Gdy budowa się rozpoczęła, niekompletna lub anulowana operacja nie gwarantuje pełnego wycofania. Jeśli Smart! zgłasza niedokończoną operację, sprawdź wynik i zachowaj log gry przed ponowną próbą. Zapis/wczytanie nie jest gwarantowaną naprawą.
 
 ## Przykłady w grze
 
@@ -84,7 +84,7 @@ Ulepszanie Sieci ma wybrany istniejący taśmociąg i wypełnione wyniki skanowa
 
 ---
 
-_Ostatnia aktualizacja: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (wersja robocza)_
+_Ostatnia aktualizacja: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

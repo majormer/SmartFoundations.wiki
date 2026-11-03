@@ -55,6 +55,10 @@ Un interrupteur distinct pour les jonctions entre les copies mises à l'échelle
 
 Les connexions électriques aux jonctions nécessitent également la **Connexion automatique de l'alimentation**. Chaque câble utilise une prise de poteau électrique correspondante avec une capacité disponible ; les fils internes et les deux faces d'une prise murale sont comptés séparément.
 
+## Limite de sécurité du placement des plans
+
+La **Limite de sécurité du placement des plans** sous Comportement de construction est activée par défaut. Pour un client multijoueur distant, elle bloque une grille de plan estimée à plus de 2 000 bâtiments, en comptant l'original et toutes les copies. Vous pouvez désactiver ce paramètre en direct pour tenter un placement plus grand, avec un risque accru de gel, de déconnexion et d'échec. Les vérifications normales de matériaux, de placement et de charge utile de construction s'appliquent toujours. Construisez en sections plus petites si un placement est refusé. Aucun rechargement du monde n'est requis.
+
 ## Espacement par défaut des plans
 
 Dans **Comportement des bâtiments**, **Espacement X/Y/Z par défaut des plans (m)** définit l'écart initial pour chaque axe d'une nouvelle session de construction de plan. La valeur par défaut est de **1 m** et accepte **0-100 m**. Zéro permet un pavage sans joint ; des écarts très courts peuvent ne laisser aucune place pour les jonctions de convoyeurs ou de tuyaux.
@@ -123,7 +127,7 @@ Dans **Mods → Smart! Camera**, les vues apparaissent automatiquement sous le n
 
 ---
 
-_Dernière mise à jour : 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (brouillon de version)_
+_Dernière mise à jour : 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

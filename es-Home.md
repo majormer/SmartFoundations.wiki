@@ -48,15 +48,19 @@ Explora la [Galería de Funciones](es-Feature-Gallery) y la [Galería de Constru
 - [Apoyar el desarrollo](es-Support-Development)
 - [Lista de comprobación de capturas de pantalla](es-Screenshot-Checklist)
 
+## Smart! 35.1.0
+
+Esta versión mejora el manejo de cintas y elevadores en Extensión, Restaurar y Mejorar, corrige los límites de rutas nativos y hace que Auto-Connect elija ramas de distribuidor adecuadas. Las cuadrículas de planos grandes obtienen un límite de seguridad opcional para el cliente. Consulte [Auto-Connect](es-Auto-Connect), [Planos](es-Blueprints) y [Mejora de Smart](es-Smart-Upgrade) para conocer el comportamiento y los límites.
+
 ## Versión cubierta
 
-Este es el borrador de documentación local para **Smart! 35.0.0 y Smart Camera 2.0.0**. Actualiza los dos mods juntos cuando estén disponibles sus lanzamientos coordinados compatibles; no emparejes Camera 2.0 con un paquete Smart más antiguo. Estas páginas de borrador no anuncian la publicación.
+**Smart! 35.1.0** es compatible con **Smart Camera 2.0.0**. Actualiza ambos mods si los usas juntos.
 
 Comienza con el [Panel y HUD](es-Smart-Panel-and-HUD) compartido, la [reanudación de Recorrido](es-Smart-Walking), la [Auto-conexión asistida por cinta elevadora](es-Auto-Connect) y las [conexiones de unión de planos](es-Blueprints).
 
 ---
 
-_Última actualización: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (borrador de lanzamiento)_
+_Última actualización: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

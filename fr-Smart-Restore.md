@@ -31,10 +31,10 @@ Chaque préréglage affiche un résumé en langage clair de son contenu (bâtime
 
 Un Module capture un ensemble complet de **manifold Extension** — une unité câblée de bâtiments avec leurs convoyeurs, pipelines, convoyeurs verticaux, répartiteurs et alimentation — que vous pouvez reproduire à plusieurs reprises.
 
-- Après avoir prévisualisé ou construit une [Extension](fr-Extend) Smart, elle se retrouve dans le **presse-papiers Extension** en haut de l'onglet. **Enregistrer comme Module** transforme cette disposition capturée en un Module nommé et réutilisable.
-- **Charger le Module** pour un Module enregistré afin de reconstruire cette disposition : équipez son bâtiment source et il devient une prévisualisation active que vous pouvez **reproduire** (tirer pour placer, à plusieurs reprises) et **ajuster l'échelle avec la molette** à la volée.
-- Parce qu'un Module restauré n'est pas verrouillé sur un seul côté comme une Extension Mise à l'échelle fraîche, vous pouvez **redimensionner le tracé dans les deux sens** le long de son axe avant de placer — faites défiler dans un sens pour l'agrandir dans une direction, dans l'autre sens pour l'agrandir dans l'autre.
-- **Exporter le Code / Importer le Code** partagent les Modules de la même manière que les préréglages.
+- Après avoir prévisualisé ou construit une [Extension](fr-Extend) Smart, elle se retrouve dans le **Presse-papiers d'Extension** en haut de l'onglet. **Enregistrer comme Module** transforme cette disposition capturée en un Module nommé et réutilisable.
+- **Charger le module** pour un Module enregistré afin de reconstruire cette disposition : l'outil de construction peut ouvrir automatiquement son bâtiment source et afficher un aperçu en direct que vous pouvez **estampiller** (tirer pour placer, à plusieurs reprises) et **ajuster par défilement** à la volée.
+- Parce qu'un Module restauré n'est pas verrouillé sur un seul côté comme une Extension mise à l'échelle fraîche, vous pouvez **redimensionner la série dans les deux sens** le long de son axe avant de placer — faites défiler dans un sens pour l'agrandir dans un sens, dans l'autre sens pour l'agrandir dans l'autre.
+- **Exporter le code / Importer le code** partagent les Modules de la même manière que les préréglages.
 
 Chaque Module affiche un résumé de ses composants (nombre de convoyeurs, pipelines, répartiteurs, etc.) afin que vous sachiez ce qu'il reconstruit.
 
@@ -66,6 +66,10 @@ Les préréglages partagés et les Modules sont vérifiés par rapport à vos d�
 
 Cela garantit l'intégrité des configurations partagées : l'importation de l'une d'elles ne saute jamais une étape de progression.
 
+## Contenu des convoyeurs et achèvement
+
+Les Modules enregistrés décrivent la construction et les paramètres ; ils ne dupliquent pas la cargaison active des convoyeurs. Passez en revue le devis complet des matériaux avant le placement. Si une opération signale une opération inachevée, inspectez ce qui a été placé avant de réessayer ; l'annulation ne promet pas d'annuler la construction déjà effectuée.
+
 ## Voir aussi
 
 - [Extension](fr-Extend) — la fonctionnalité dont les Modules capturent les collecteurs.
@@ -74,7 +78,7 @@ Cela garantit l'intégrité des configurations partagées : l'importation de l'u
 
 ---
 
-_Dernière mise à jour : 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (brouillon de version)_
+_Dernière mise à jour : 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

@@ -27,6 +27,10 @@ Smart! può previsualizzare nastri trasportatori tra distributori compatibili e 
 
 Vedi la guida passo-passo [Auto-connessione assistita da nastro trasportatore verticale](it-Lift-Assisted-Auto-Connect).
 
+### Diramazioni del distributore
+
+Una diramazione di un separatore o di un unificatore deve essere rivolta verso la connessione della macchina che serve. Smart! consente una sola diramazione per fabbrica e non invia due diramazioni verso lo stesso lato di una fila di macchine. File di macchine opposte possono utilizzare diramazioni opposte. Queste regole si applicano anche alle varianti Smart, Programmabile e Priorità. Ruota o riposiziona il distributore se la porta desiderata è rivolta nella direzione opposta; una porta inutilizzata rivolta nella direzione opposta è normale e non produce di per sé un avviso.
+
 ### Connessioni alle macchine assistite da nastro trasportatore verticale
 
 Scegli **Solo nastri** (predefinito), **Nastro trasportatore verticale al distributore** o **Nastro trasportatore verticale all'Edificio** nel Pannello o nelle impostazioni globali di auto-connessione nastri trasportatori. Le opzioni con nastro trasportatore verticale gestiscono la differenza di altezza mantenendo il livello del nastro piatto alla connessione della macchina. Usa lo sfalsamento e la scalatura Z per posizionare separatori o unificatori a diverse altezze e distanze lungo una linea di Produttori.
@@ -57,6 +61,10 @@ Le impostazioni di connessione sono in tempo reale: modificare il livello, lo st
 ![Una griglia ruotata di Supporti da parete per condutture con l'anteprima della conduttura di collegamento.](https://raw.githubusercontent.com/wiki/majormer/SmartFoundations/images/v35/pipe-wall-rotation.png)
 
 Una griglia ruotata di Supporti da parete per condutture con l'anteprima della conduttura di collegamento.
+
+### Diramazioni delle giunzioni per condutture
+
+Le diramazioni delle giunzioni per condutture seguono le stesse regole di orientamento e lato macchina. Le porte delle giunzioni a T e a croce mantengono le loro direzioni effettive quando ruotate. Smart! ignora una diramazione inadatta mantenendo le connessioni valide. I controlli sulla lunghezza del percorso e sulla pendenza dei nastri trasportatori utilizzano i limiti di costruzione nativi applicabili, anziché un limite universale di 25 m per le condutture o di 30 gradi per i nastri.
 
 ## Auto-connessione ipertubi
 
@@ -103,7 +111,7 @@ Alcuni layout richiedono comunque una connessione manuale in seguito. È normale
 
 ---
 
-_Ultimo aggiornamento: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (bozza di rilascio)_
+_Ultimo aggiornamento: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

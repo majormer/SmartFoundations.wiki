@@ -93,7 +93,7 @@ Smart! の建築支援をオフにした状態で、Smart Camera の内蔵ビュ
 
 ---
 
-_最終更新: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (リリースドラフト)_
+_最終更新: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

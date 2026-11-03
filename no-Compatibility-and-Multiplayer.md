@@ -6,9 +6,9 @@ Smart! er laget for å være vennlig mot lagringer. Den plasserer vanlige Satisf
 
 ## Støttet spillversjon
 
-Smart! 35.0.0 er rettet mot **Satisfactory 1.2.4 / CL 502094 eller nyere** og **SML 3.12.x**. Oppdater spillet og modlasteren før installasjon. Eldre spillversjoner støttes ikke.
+Smart! 35.1.0 er rettet mot **Satisfactory 1.2.4 / CL 502094 eller nyere** og **SML 3.12.x**. Oppdater spillet og mod-lasteren før installasjon. Eldre spillversjoner støttes ikke.
 
-Smart Camera 2.0 og Smart! 35.0 må oppdateres som et kompatibelt par når begge er installert. Camera fungerer også alene; byggeverktøyene til Smart krever ikke Camera. Kameravalg og HUD-utseende tilhører hver lokal spiller, ikke alle på serveren.
+Smart Camera 2.0 og Smart! 35.1 må oppdateres som et kompatibelt par når begge er installert. Camera fungerer også alene; Smarts byggeverktøy krever ikke Camera. Camera-preferanser og HUD-utseende tilhører hver lokal spiller, ikke alle på serveren.
 
 ## Trygge lagringer
 
@@ -29,10 +29,9 @@ Noen moddede eller uvanlige byggeobjekter skaleres kanskje ikke riktig før Smar
 Smart! fungerer i flerspiller på dedikerte servere. Alle Smart!-funksjoner — Rutenettskalering, Auto-tilkobling (bånd, rør og strøm), Smart-byggeplaner, Utvidelse, Smart-oppgradering, Smart Gjenopprett og Smart-demontering — fungerer når du spiller som klient, med normale byggekostnader. Alt Smart! plasserer er en vanlig, fullstendig replikert spillbygning: andre spillere ser den, kan bruke den og demontere den akkurat som om du bygde den manuelt.
 
 - **Dedikerte servere:** både Windows og Linux støttes.
-- **Størrelsesgrense for Smart-byggeplaner:** én byggeplanrutenettplassering på en server har en grense (omtrent et par tusen bygninger eller noen hundre forbindelsesbånd/rør, det som nås først). Skalerer du forbi den, avviser Smart! plasseringen — HUD ber deg bygge i mindre deler, og rutenettet forblir aktivt slik at du kan gjøre det. Den trygge grensen for byggedata gjelder også i enkeltspiller og på spillervertede servere. Deaktiver [Smart-hjelp](no-Smart-Assistance) og velg oppskriften på nytt for å plassere en stor byggeplan normalt.
-- **Store rutenett bygges gradvis:** svært store skalerte bygg konstrueres i bakgrunnen over noen øyeblikk, slik at serveren svarer og ingen kobles fra under byggingen.
-- **For serveradministratorer:** installer samme Smart!-versjon på serveren og alle klienter. Modbehandleren holder dem like ved oppdatering.
-- **Smart Camera** (tilleggmoden) fungerer også i flerspiller.
+- **Sikkerhetsgrense for plassering av tegninger** under Bygging atferd er aktivert som standard. For en ekstern flerspillerklient blokkerer den et byggeplannettverk estimert til over 2 000 bygninger, der originalen og alle kopier telles. Du kan deaktivere denne innstillingen live for å prøve en større plassering, med økt risiko for frysing, frakobling og feil. Vanlige kontroller for materialer, plassering og byggepayload gjelder fortsatt. Bygg i mindre seksjoner hvis en plassering avslås.
+- **For serveradministratorer:** installer samme Smart!-versjon på serveren og på hver klient. Mod Manager holder disse synkronisert når du oppdaterer.
+- **Smart Camera** (den tilhørende modden) fungerer også i flerspiller.
 
 Flerspiller er nyere enn enkeltspiller, så hvis noe oppfører seg annerledes i flerspiller enn alene, er det en feil — rapporter den på GitHub eller Discord, og oppgi hva du bygde og om du var vert eller klient.
 
@@ -51,7 +50,7 @@ Støttede plasseringer fra grunnspillet beholder Byggeplanmaker-eierskapet, slik
 
 ---
 
-_Sist oppdatert: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (utkast til utgivelse)_
+_Sist oppdatert: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

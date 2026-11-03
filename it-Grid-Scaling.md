@@ -70,7 +70,7 @@ Se un edificio non scala correttamente, prova prima un test più piccolo e segna
 
 ---
 
-_Ultimo aggiornamento: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (bozza di rilascio)_
+_Ultimo aggiornamento: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

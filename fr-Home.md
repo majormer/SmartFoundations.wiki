@@ -48,15 +48,19 @@ Parcourez la [Galerie de fonctionnalités](fr-Feature-Gallery) et la [Galerie d'
 - [Soutenir le développement](fr-Support-Development)
 - [Liste de contrôle des captures d'écran](fr-Screenshot-Checklist)
 
+## Smart! 35.1.0
+
+Cette version améliore la gestion des convoyeurs et des convoyeurs verticaux dans Extension, Restauration et Amélioration, corrige les limites de route natives et permet à Auto-Connect de choisir des branches de distributeur adaptées. Les grandes grilles de plans bénéficient d'une limite de sécurité client facultative. Consultez [Auto-Connect](fr-Auto-Connect), [Plans](fr-Blueprints) et [Amélioration Smart](fr-Smart-Upgrade) pour le comportement et les limites.
+
 ## Version couverte
 
-Ceci est le brouillon de documentation locale pour **Smart! 35.0.0 et Smart Camera 2.0.0**. Mettez à jour les deux mods ensemble lorsque leurs versions compatibles coordonnées sont disponibles ; ne couplez pas Camera 2.0 avec un ancien package Smart. Ces pages de brouillon n'annoncent pas la publication.
+**Smart! 35.1.0** est compatible avec **Smart Camera 2.0.0**. Mettez les deux mods à jour si vous les utilisez ensemble.
 
 Commencez par le [Panneau et HUD](fr-Smart-Panel-and-HUD) partagé, la [reprise de marche](fr-Smart-Walking), la [connexion automatique assistée par convoyeur vertical](fr-Auto-Connect) et les [connexions de jonction de plan](fr-Blueprints).
 
 ---
 
-_Dernière mise à jour : 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (brouillon de version)_
+_Dernière mise à jour : 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

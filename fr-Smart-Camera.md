@@ -93,7 +93,7 @@ Développeurs : consultez le [guide de l'API consommateur](fr-Smart-Camera-Integ
 
 ---
 
-_Dernière mise à jour : 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (brouillon de version)_
+_Dernière mise à jour : 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

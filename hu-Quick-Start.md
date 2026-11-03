@@ -60,7 +60,7 @@ A Smart! nem hoz létre ingyenes épületeket vagy erőforrásokat. Ha nincs ele
 
 ---
 
-_Utolsó frissítés: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (kiadási tervezet)_
+_Utolsó frissítés: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

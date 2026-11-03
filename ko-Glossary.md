@@ -21,7 +21,7 @@ Smart! 위키 전체에서 사용되는 몇 가지 Satisfactory 및 팩토리 �
 
 ---
 
-_마지막 업데이트: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (릴리스 초안)_
+_마지막 업데이트: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

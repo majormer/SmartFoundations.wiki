@@ -70,7 +70,7 @@ Wenn ein Bauobjekt nicht korrekt skaliert wird, versuche es zuerst mit einem kle
 
 ---
 
-_Zuletzt aktualisiert: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (Entwurfsfassung)_
+_Zuletzt aktualisiert: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

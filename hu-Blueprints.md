@@ -46,7 +46,7 @@ A **Tervrajzok példányközi automatikus csatlakozása** független a szokásos
 
 Minden példány külön bontható marad. Alapjátékbeli Tervezőn belül az engedélyezett Smart építmény ehhez a Tervezőhöz tartozik; a Smart nem engedélyez olyan épületet, amelyet a Tervező elutasít.
 
-A biztonságos építési adatméretkorlát a tervrajzrácsokra is érvényes. Az elutasított, túl nagy elhelyezés megtartja előnézetét: csökkentsd a rácsot, és építs szakaszonként. Nagy alapjátékbeli tervrajz elhelyezéséhez kapcsold ki a [Smart segítséget](hu-Smart-Assistance), és válaszd ki újra.
+A **Tervrajzelhelyezési biztonsági korlát** az Építési viselkedés alatt alapértelmezés szerint engedélyezve van. Egy távoli többjátékos kliens esetén blokkolja a 2 000 épületnél többet becsült tervrajzrácsot, az eredetit és az összes másolatot számítva. Élőben letilthatja ezt a beállítást egy nagyobb elhelyezés kísérletéhez, megnövekedett fagyás, lecsatlakozás és hiba kockázatával. A normál anyag-, elhelyezési és építési terhelés ellenőrzések továbbra is érvényesek. Építsen kisebb szakaszokban, ha egy elhelyezést elutasítanak.
 
 A többjátékos mód hiteles oldali ellenőrzést és normál költségeket használ. Egy megváltozott végpont vagy elégtelen erőforrás érvénytelenné teheti a korábban érvényes előnézetet. Lásd az [Automatikus csatlakozás](hu-Auto-Connect) és [Kompatibilitás és többjátékos mód](hu-Compatibility-and-Multiplayer) oldalakat.
 
@@ -75,7 +75,7 @@ Válassz Jármű útvonalat az iránynyilak megjelenítéséhez. Kimenő véget 
 
 ---
 
-_Utolsó frissítés: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (kiadási tervezet)_
+_Utolsó frissítés: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

@@ -48,15 +48,19 @@ Oyun örnekleri için [Özellik Galerisi](tr-Feature-Gallery) ve [Bina Galerisi]
 - [Geliştirmeyi Destekle](tr-Support-Development)
 - [Ekran Görüntüsü Listesi](tr-Screenshot-Checklist)
 
+## Smart! 35.1.0
+
+Bu sürüm, Uzatma, Geri Yükleme ve Yükseltme işlemlerinde taşıma bandı ve taşıma asansörü yönetimini iyileştirir, yerleşik (native) rota sınırlarını düzeltir ve Auto-Connect'in uygun ayırıcı dalları seçmesini sağlar. Büyük Şablon ızgaraları, isteğe bağlı bir istemci güvenlik sınırı kazanır. Davranış ve sınırlar için [Auto-Connect](tr-Auto-Connect), [Şablonlar](tr-Blueprints) ve [Smart Yükseltme](tr-Smart-Upgrade) sayfalarına bakın.
+
 ## Kapsanan sürüm
 
-Bu, **Smart! 35.0.0 ve Smart Camera 2.0.0** yerel belge taslağıdır. Uyumlu sürümler çıktığında birlikte güncelleyin; Camera 2.0'ı eski Smart ile eşleştirmeyin. Taslak sayfalar yayın duyurusu değildir.
+**Smart! 35.1.0**, **Smart Camera 2.0.0** sürümünü destekler. Birlikte kullanıyorsanız her iki modu da güncelleyin.
 
 Ortak [Panel ve HUD](tr-Smart-Panel-and-HUD), [Yürümeyi sürdürme](tr-Smart-Walking), [asansörlü bağlantı](tr-Auto-Connect) ve [Plan birleşimleri](tr-Blueprints) ile başlayın.
 
 ---
 
-_Son güncelleme: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (sürüm taslağı)_
+_Son güncelleme: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

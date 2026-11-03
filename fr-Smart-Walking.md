@@ -76,7 +76,7 @@ Une vue latérale surélevée sépare le segment Droit du Chemin de véhicule de
 
 ---
 
-_Dernière mise à jour : 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (brouillon de version)_
+_Dernière mise à jour : 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

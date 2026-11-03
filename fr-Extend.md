@@ -87,6 +87,12 @@ Les recettes copiées, les Éclats de charge et les Somersloops utilisent l'inve
 
 Sur un serveur d'écoute, l'Extension ou la Restauration d'un client conserve ses paramètres et son état de construction séparément de l'aperçu tenu par l'hôte. Les deux joueurs doivent utiliser la même version Smart!.
 
+## Courbes et opérations incomplètes
+
+Une Extension courbée ne peut pas replacer un module sur la source ou une copie antérieure. Si HUD signale un chevauchement avec une copie antérieure, réduisez le nombre ou modifiez la rotation, l'espacement ou les paliers. Cette vérification empêche le placement répété de modules ; ce n'est pas un détecteur de collisions général.
+
+Les copies ne dupliquent pas la cargaison des convoyeurs existants. Inspectez les matériaux cités et les connexions résultantes. Si une opération signale une opération inachevée, vérifiez le monde avant de la répéter ; une partie déjà terminée peut subsister.
+
 ## Vérifiez la disposition capturée
 
 L'Extension conserve les formes des tracés capturés. Inspectez le module connecté complet ainsi que le corps de la machine avant de le répéter : de longs tuyaux ou convoyeurs sources peuvent traverser les copies voisines si l'intervalle de répétition est trop petit pour cette disposition.
@@ -95,7 +101,7 @@ Consultez la [Galerie de fonctionnalités](fr-Feature-Gallery) pour des exemples
 
 ---
 
-_Dernière mise à jour : 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (brouillon de version)_
+_Dernière mise à jour : 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

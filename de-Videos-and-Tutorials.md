@@ -77,7 +77,7 @@ Diese Videos stammen aus älteren Smart!-Versionen. Genaue Tastenbelegungen, UI 
 
 ---
 
-_Zuletzt aktualisiert: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (Entwurfsfassung)_
+_Zuletzt aktualisiert: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

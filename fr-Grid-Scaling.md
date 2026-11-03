@@ -70,7 +70,7 @@ Si un élément constructible ne se met pas à l'échelle correctement, essayez 
 
 ---
 
-_Dernière mise à jour : 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (brouillon de version)_
+_Dernière mise à jour : 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

@@ -27,6 +27,10 @@ Smart! puede previsualizar cintas entre distribuidores compatibles y desde distr
 
 Consulta la guía paso a paso de [Autoconexión asistida por elevación](es-Lift-Assisted-Auto-Connect).
 
+### Ramas de distribuidor
+
+Una rama de divisor o unión debe orientarse hacia la conexión de la máquina a la que sirve. Smart! permite una rama por fábrica y no envía dos ramas hacia el mismo lado de una fila de máquinas. Las filas de máquinas opuestas pueden usar ramas opuestas. Estas reglas también se aplican a las variantes Smart, Programable y Prioritaria. Gire o reposicione el distribuidor si el puerto deseado mira hacia afuera; un puerto no utilizado que mira hacia afuera es normal y no produce por sí solo una advertencia.
+
 ### Conexiones de máquinas asistidas por elevación
 
 Elige **Solo cintas** (predeterminado), **Cinta elevadora en distribuidor** o **Cinta elevadora en edificio** en el Panel o en los ajustes globales de autoconexión de cintas. Las opciones de elevación gestionan la diferencia de altura manteniendo el nivel plano de la cinta en la conexión de la máquina. Utiliza el escalonado y el escalado en Z para colocar divisores o uniones a diferentes alturas y distancias a lo largo de una línea de Productor.
@@ -57,6 +61,10 @@ Los ajustes de conexión son en tiempo real: cambiar el nivel, estilo o enrutami
 ![Una cuadrícula girada de Soportes de pared para tubería con la vista previa de la tubería de conexión.](https://raw.githubusercontent.com/wiki/majormer/SmartFoundations/images/v35/pipe-wall-rotation.png)
 
 Una cuadrícula girada de Soportes de pared para tubería con la vista previa de la tubería de conexión.
+
+### Ramas de unión de tuberías
+
+Las ramas de unión de tuberías siguen las mismas reglas de orientación y lado de máquina. Los puertos de unión en T y en cruz conservan sus direcciones reales al girar. Smart! omite una rama inadecuada mientras mantiene las conexiones válidas. Las comprobaciones de longitud de ruta y pendiente de cinta utilizan los límites de construcción nativos aplicables, en lugar de un límite universal de 25 m para tuberías o 30 grados para cintas.
 
 ## Autoconexión de hipertubos
 
@@ -103,7 +111,7 @@ Algunos diseños aún necesitan una conexión manual después. Eso es normal.
 
 ---
 
-_Última actualización: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (borrador de lanzamiento)_
+_Última actualización: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

@@ -87,6 +87,12 @@ Las recetas, Esquirlas de energía y Somertocs copiados usan el inventario del j
 
 En un servidor de escucha, la Extensión o Restauración de un cliente mantiene sus ajustes y estado de construcción separados de la vista previa seleccionada del anfitrión. Ambos jugadores deben usar la misma versión de Smart!.
 
+## Curvas y operaciones incompletas
+
+Una Extensión curva no puede colocar un módulo sobre la fuente o una copia anterior. Si HUD informa de una superposición con una copia anterior, reduzca la cantidad o cambie la rotación, el espaciado o los incrementos. Esta comprobación evita la colocación repetida de módulos; no es un detector general de colisiones.
+
+Las copias no duplican la carga de las cintas existentes. Inspeccione los materiales cotizados y las conexiones resultantes. Si una operación informa de una operación sin completar, compruebe el mundo antes de repetirla; una parte ya completada puede permanecer.
+
 ## Comprueba la disposición capturada
 
 Extensión preserva las formas de ruta capturadas. Inspecciona el módulo conectado completo así como el cuerpo de la máquina antes de repetirlo: tuberías o cintas fuente largas pueden cruzar copias vecinas cuando el intervalo de repetición es demasiado pequeño para esa disposición.
@@ -95,7 +101,7 @@ Consulta la [Galería de funciones](es-Feature-Gallery) para ver ejemplos de dis
 
 ---
 
-_Última actualización: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (borrador de lanzamiento)_
+_Última actualización: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

@@ -27,6 +27,10 @@ Smart! może wyświetlać podgląd taśmociągów między kompatybilnymi rozdzie
 
 Zobacz szczegółowy poradnik [Auto-Connect z podnośnikiem](pl-Lift-Assisted-Auto-Connect).
 
+### Gałęzie rozdzielacza
+
+Gałąź rozdzielacza lub łącznika musi być skierowana do połączenia maszyny, którą obsługuje. Smart! zezwala na jedną gałąź na fabrykę i nie wysyła dwóch gałęzi na tę samą stronę rzędu maszyn. Przeciwległe rzędy maszyn mogą używać przeciwległych gałęzi. Te zasady dotyczą również wariantów Smart, Programowalny i Priorytetowy. Obróć lub przemieść rozdzielacz, jeśli żądany port jest skierowany w inną stronę; niewykorzystany port skierowany w inną stronę jest normalny i sam w sobie nie generuje ostrzeżenia.
+
 ### Połączenia maszyn z podnośnikiem
 
 Wybierz **Tylko taśmociągi** (domyślnie), **Podnośnik przy rozdzielaczu** lub **Podnośnik przy Budynku** w Panelu lub globalnych ustawieniach Auto-Connect taśmociągów. Opcje podnośnika radzą sobie z różnicą wysokości, zachowując poziom poziomego taśmociągu przy połączeniu z maszyną. Użyj przesunięcia i skalowania w osi Z, aby umieścić rozdzielacze lub łączniki na różnych wysokościach i odległościach wzdłuż linii Producenta.
@@ -57,6 +61,10 @@ Ustawienia połączeń są aktywne na żywo: zmiana klasy rurociągu, stylu lub 
 ![Obrócona siatka Ściennych wsporników rurociągu z podglądem łączącej je rury.](https://raw.githubusercontent.com/wiki/majormer/SmartFoundations/images/v35/pipe-wall-rotation.png)
 
 Obrócona siatka Ściennych wsporników rurociągu z podglądem łączącej je rury.
+
+### Gałęzie skrzyżowań rurociągów
+
+Gałęzie skrzyżowań rurociągów podlegają tym samym zasadom dotyczącym kierunku i strony maszyny. Porty skrzyżowań typu T i krzyżowych zachowują swoje faktyczne kierunki po obrocie. Smart! pomija nieodpowiednią gałąź, zachowując prawidłowe połączenia. Sprawdzanie długości trasy i nachylenia taśmociągu wykorzystuje odpowiednie limity budowy z gry podstawowej, a nie uniwersalny limit 25 m dla rurociągu lub 30 stopni dla taśmociągu.
 
 ## Auto-Connect hipertub
 
@@ -103,7 +111,7 @@ Niektóre układy nadal wymagają ręcznego połączenia po fakcie. To normalne.
 
 ---
 
-_Ostatnia aktualizacja: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (wersja robocza)_
+_Ostatnia aktualizacja: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

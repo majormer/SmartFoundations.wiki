@@ -48,15 +48,19 @@ Smart! 仍使用正常 Satisfactory 建築和正常材料成本。它是建造�
 - [支持開發](zh-Hant-Support-Development)
 - [截圖清單](zh-Hant-Screenshot-Checklist)
 
+## Smart! 35.1.0
+
+此版本改進了 Extend、Restore 和 Upgrade 中的輸送帶和輸送梯處理，修正了原生路由限制，並使 Auto-Connect 選擇合適的分流器分支。大型藍圖網格新增了可選的客戶端安全限制。請參閱 [Auto-Connect](zh-Hant-Auto-Connect)、[Blueprints](zh-Hant-Blueprints) 和 [Smart Upgrade](zh-Hant-Smart-Upgrade) 以了解行為和限制。
+
 ## 文檔對應版本
 
-這是 **Smart! 35.0.0 與 Smart Camera 2.0.0** 的本地文檔草稿。協調相容的版本發布後請同時更新兩個模組；不要將 Camera 2.0 與舊 Smart 包搭配。這些草稿頁不代表發布公告。
+**Smart! 35.1.0** 支援 **Smart Camera 2.0.0**。如果一起使用，請同時更新這兩個模組。
 
 先了解共用[面板與 HUD](zh-Hant-Smart-Panel-and-HUD)、[繼續行走](zh-Hant-Smart-Walking)、[輸送梯輔助自動連接](zh-Hant-Auto-Connect)和[藍圖接縫連接](zh-Hant-Blueprints)。
 
 ---
 
-_最後更新：2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0（發布草稿）_
+_最後更新：2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

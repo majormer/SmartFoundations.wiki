@@ -48,15 +48,19 @@ Navegue pela [Galeria de Recursos](pt-BR-Feature-Gallery) e [Galeria de Constru�
 - [Apoie o Desenvolvimento](pt-BR-Support-Development)
 - [Lista de Verificação de Capturas de Tela](pt-BR-Screenshot-Checklist)
 
+## Smart! 35.1.0
+
+Esta versão melhora o manuseio de esteiras e elevadores em Extensão, Restaurar e Atualizar, corrige os limites de rota nativos e faz o Auto-Connect escolher ramificações de distribuidor adequadas. Grandes grades de Projetos ganham um limite de segurança opcional para o cliente. Veja [Auto-Connect](pt-BR-Auto-Connect), [Projetos](pt-BR-Blueprints) e [Atualização Smart](pt-BR-Smart-Upgrade) para o comportamento e os limites.
+
 ## Versão coberta
 
-Este é o rascunho da documentação local para **Smart! 35.0.0 e Smart Camera 2.0.0**. Atualize os dois mods juntos quando suas versões compatíveis coordenadas estiverem disponíveis; não combine a Camera 2.0 com um pacote Smart mais antigo. Estas páginas de rascunho não anunciam a publicação.
+**Smart! 35.1.0** é compatível com **Smart Camera 2.0.0**. Atualize os dois mods se usá-los juntos.
 
 Comece com o [Painel e HUD](pt-BR-Smart-Panel-and-HUD) compartilhado, [Retomar Caminhada](pt-BR-Smart-Walking), [Auto-Conexão assistida por esteira vertical](pt-BR-Auto-Connect) e [Conexões entre Projetos](pt-BR-Blueprints).
 
 ---
 
-_Última atualização: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (rascunho de lançamento)_
+_Última atualização: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

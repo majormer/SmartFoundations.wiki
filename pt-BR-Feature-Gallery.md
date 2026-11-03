@@ -127,7 +127,7 @@ Consulte a [Galeria de Construíveis](pt-BR-Buildable-Gallery) para ver a geomet
 
 ---
 
-_Última atualização: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (rascunho de lançamento)_
+_Última atualização: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

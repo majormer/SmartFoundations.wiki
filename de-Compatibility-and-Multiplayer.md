@@ -6,9 +6,9 @@ Smart! ist so konzipiert, dass Spielstände kompatibel bleiben. Es platziert nor
 
 ## Unterstützte Spielversion
 
-Smart! 35.0.0 zielt auf **Satisfactory 1.2.4 / CL 502094 oder neuer** und **SML 3.12.x**. Aktualisiere das Spiel und den Mod-Loader vor der Installation. Ältere Spielversionen werden nicht unterstützt.
+Smart! 35.1.0 zielt auf **Satisfactory 1.2.4 / CL 502094 oder neuer** und **SML 3.12.x**. Aktualisieren Sie das Spiel und den Mod-Loader vor der Installation. Ältere Spielversionen werden nicht unterstützt.
 
-Smart Camera 2.0 und Smart! 35.0 müssen als kompatibles Paar aktualisiert werden, wenn beide installiert sind. Camera funktioniert auch allein; die Bauwerkzeuge von Smart erfordern Camera nicht. Camera-Einstellungen und das Aussehen von HUD gehören zu jedem lokalen Spieler, nicht zu allen auf dem Server.
+Smart Camera 2.0 und Smart! 35.1 müssen als kompatibles Paar aktualisiert werden, wenn beide installiert sind. Camera funktioniert auch allein; die Bauwerkzeuge von Smart erfordern Camera nicht. Camera-Einstellungen und das Aussehen von HUD gehören zu jedem lokalen Spieler, nicht zu allen auf dem Server.
 
 ## Speichersicherheit
 
@@ -29,10 +29,9 @@ Einige modifizierte oder ungewöhnliche Bauobjekte skalieren möglicherweise nic
 Smart! funktioniert im Mehrspielermodus auf dedizierten Servern. Jede Smart!-Funktion – Skalierung des Rasters, Auto-Verbinden (Förderbänder, Rohre und Strom), Smart-Baupläne, Erweitern, Smart-Upgrade, Smart-Wiederherstellen und Smart-Demontieren – funktioniert, wenn du als Client spielst, mit normalen Baukosten. Alles, was Smart! platziert, ist ein standardmäßiges, vollständig repliziertes Spielgebäude: Andere Spieler sehen es, können es nutzen und es demontieren, so als hättest du es von Hand gebaut.
 
 - **Dedizierte Server:** Sowohl Windows als auch Linux werden unterstützt.
-- **Obergrenze für die Größe von Smart-Bauplänen:** Eine einzelne Platzierung eines Bauplan-Rasters auf einem Server ist begrenzt (etwa ein paar tausend Gebäude oder ein paar hundert verbindende Förderbänder/Rohre, je nachdem, was zuerst erreicht wird). Wenn du darüber hinaus skalierst, verweigert Smart! die Platzierung – das HUD weist dich an, in kleineren Abschnitten zu bauen, und das Raster bleibt aktiv, damit du das kannst. Das sichere Limit für die Konstruktions-Nutzlast gilt auch in Einzelspieler- und Listen-Server-Sitzungen. Deaktiviere [Smart Unterstützung](de-Smart-Assistance) und wähle das Rezept erneut aus, um einen großen Vanilla-Bauplan normal zu platzieren.
-- **Große Raster werden schrittweise gebaut:** Das Bestätigen eines sehr großen skalierten Baus konstruiert ihn im Hintergrund über einige Momente, sodass der Server reaktionsfähig bleibt und niemand während des Baus getrennt wird.
-- **Für Server-Administratoren:** Installiere dieselbe Smart!-Version auf dem Server und auf jedem Client. Der Mod-Manager hält diese bei Updates synchron.
-- **Smart Camera** (die Begleit-Mod) funktioniert ebenfalls im Mehrspielermodus.
+- Die **Sicherheitslimit für Blaupausenplatzierung** unter Gebäudeverhalten ist standardmäßig aktiviert. Für einen entfernten Mehrspieler-Client blockiert sie ein Bauplan-Raster mit einer geschätzten Anzahl von über 2.000 Gebäuden, wobei das Original und alle Kopien gezählt werden. Sie können diese Einstellung live deaktivieren, um eine größere Platzierung zu versuchen, mit erhöhtem Risiko für Einfrieren, Trennung und Fehler. Normale Material-, Platzierungs- und Konstruktionsnutzlastprüfungen gelten weiterhin. Bauen Sie in kleineren Abschnitten, wenn eine Platzierung abgelehnt wird.
+- **Für Serveradministratoren:** Installieren Sie dieselbe Smart!-Version auf dem Server und auf jedem Client. Der Mod-Manager hält diese bei Aktualisierungen synchron.
+- **Smart Camera** (der Begleit-Mod) funktioniert ebenfalls im Mehrspielermodus.
 
 Der Mehrspielermodus ist neuer als der Einzelspielermodus. Wenn sich also etwas in einer Mehrspielersitzung anders verhält als im Einzelspielermodus, ist das ein Fehler – bitte melde ihn auf GitHub oder Discord und erwähne, was du gebaut hast und ob du Host oder Client warst.
 
@@ -51,7 +50,7 @@ Unterstützte Vanilla-Platzierungen behalten die Designer-Eigentümerschaft bei,
 
 ---
 
-_Zuletzt aktualisiert: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (Entwurfsfassung)_
+_Zuletzt aktualisiert: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

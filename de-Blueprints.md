@@ -46,7 +46,7 @@ Unter **Gebäudeverhalten** stelle separate **Bauplan-Standard X/Y/Z-Abstand (m)
 
 Jede Kopie bleibt unabhängig abbaubar. Innerhalb eines nativen Designers gehört die erlaubte Smart-Konstruktion zu diesem Designer; Smart erteilt keine Erlaubnis, ein Gebäude zu platzieren, das der Designer ablehnt.
 
-Das sichere Konstruktions-Nutzlastlimit gilt auch für Bauplan-Raster. Eine abgelehnte übergroße Platzierung behält ihre Bauvorschau: Reduziere das Raster und baue in Abschnitten. Deaktiviere für eine große Vanilla-Bauplan-Platzierung [Smart Assistance](de-Smart-Assistance) und wähle sie erneut aus.
+Die **Sicherheitslimit für Blaupausenplatzierung** unter Gebäudeverhalten ist standardmäßig aktiviert. Für einen entfernten Mehrspieler-Client blockiert sie ein Bauplan-Raster mit einer geschätzten Anzahl von über 2.000 Gebäuden, wobei das Original und alle Kopien gezählt werden. Sie können diese Einstellung live deaktivieren, um eine größere Platzierung zu versuchen, mit erhöhtem Risiko für Einfrieren, Trennung und Fehler. Normale Material-, Platzierungs- und Konstruktionsnutzlastprüfungen gelten weiterhin. Bauen Sie in kleineren Abschnitten, wenn eine Platzierung abgelehnt wird.
 
 Im Mehrspielermodus prüft die zuständige Spielinstanz die Konstruktion; es gelten normale Kosten. Ein geänderter Endpunkt oder unzureichende Ressourcen können eine zuvor gültige Bauvorschau ungültig machen. Siehe [Auto-Verbindung](de-Auto-Connect) und [Kompatibilität und Mehrspieler](de-Compatibility-and-Multiplayer).
 
@@ -75,7 +75,7 @@ Wähle eine Fahrzeugroute zum Bauen aus, um ihre Richtungspfeile zu sehen. Verbi
 
 ---
 
-_Zuletzt aktualisiert: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (Entwurfsfassung)_
+_Zuletzt aktualisiert: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

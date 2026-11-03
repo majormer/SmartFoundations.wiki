@@ -27,6 +27,10 @@ Smart!, uyumlu dağıtıcılar arasında ve dağıtıcılardan yakındaki makine
 
 Adım adım [Taşıma Asansörlü Otomatik Bağlantı](tr-Lift-Assisted-Auto-Connect) rehberine bakın.
 
+### Ayırıcı dalları
+
+Bir ayırıcı veya birleştirici dalı, hizmet ettiği makine bağlantısına bakmalıdır. Smart!, fabrika başına bir dala izin verir ve bir makine sırasının aynı tarafına iki dal göndermez. Karşılıklı makine sıraları, karşılıklı dallar kullanabilir. Bu kurallar Smart, Programlanabilir ve Öncelikli varyantlar için de geçerlidir. İstenen port dışarı bakıyorsa ayırıcıyı döndürün veya yeniden konumlandırın; dışarı bakan kullanılmayan bir port normaldir ve tek başına bir uyarı üretmez.
+
 ### Taşıma Asansörlü makine bağlantıları
 
 Panelde veya genel Bant Otomatik Bağlantısı ayarlarında **Sadece Bantlar** (varsayılan), **Ayırıcıda Taşıma Asansörü** veya **Binada Taşıma Asansörü** seçeneklerini seçin. Taşıma asansörü seçenekleri, makine bağlantısındaki düz bant seviyesini korurken yükseklik farkını halleder. Bir İmalatçı hattı boyunca ayırıcıları veya birleştiricileri farklı yüksekliklere ve mesafelere yerleştirmek için kaydırma ve Z ölçeklemesini kullanın.
@@ -57,6 +61,10 @@ Bağlantı ayarları canlıdır: boru seviyesini, stilini veya yönlendirmesini 
 ![Bağlantı borusunun önizlemesiyle birlikte döndürülmüş bir Boru Hattı Duvar Aparatı ızgarası.](https://raw.githubusercontent.com/wiki/majormer/SmartFoundations/images/v35/pipe-wall-rotation.png)
 
 Bağlantı borusunun önizlemesiyle birlikte döndürülmüş bir Boru Hattı Duvar Aparatı ızgarası.
+
+### Boru hattı bağlantı noktası dalları
+
+Boru hattı bağlantı noktası dalları, aynı yön ve makine tarafı kurallarını izler. T-bağlantı noktası ve çapraz-bağlantı noktası portları, döndürüldüklerinde gerçek yönlerini korurlar. Smart!, geçerli bağlantıları korurken uygun olmayan bir dalı atlar. Rota uzunluğu ve taşıma bandı eğim kontrolleri, evrensel 25 m boru veya 30 derece bant sınırı yerine, geçerli olan yerleşik (native) inşaat sınırlarını kullanır.
 
 ## Hipertüp Otomatik Bağlantısı
 
@@ -103,7 +111,7 @@ Bazı yerleşimler sonrasında yine de elle bağlantı gerektirir. Bu normaldir.
 
 ---
 
-_Son güncelleme: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (sürüm taslağı)_
+_Son güncelleme: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

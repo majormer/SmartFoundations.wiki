@@ -70,7 +70,7 @@ Mineradoras e famílias de energia/capacidade são apenas para atualização. Re
 
 ## Aviso sobre Esteiras
 
-Grandes atualizações de esteiras são complicadas porque o Satisfactory agrupa esteiras e esteiras verticais em atores de cadeia de esteira internamente. O Smart! inclui estabilização e diagnósticos, mas atualizações muito grandes ainda podem exigir salvar/reiniciar se o jogo relatar um estado de cadeia não resolvido posteriormente.
+Smart! coordena a substituição de esteiras e elevadores com a propriedade nativa das esteiras e a transferência de itens. A carga existente pertence à operação de substituição; ela não deve ser duplicada nem descartada. Uma pré-verificação falha deixa o original intacto. Uma vez que a construção tenha começado, uma operação incompleta ou cancelada não é uma promessa de reversão completa. Se o Smart! relatar operação incompleta, inspecione o resultado e retenha o log do jogo antes de tentar novamente. Salvar e recarregar não é uma reparação garantida.
 
 ## Exemplos no jogo
 
@@ -84,7 +84,7 @@ A Atualização de Rede tem uma esteira existente selecionada e resultados de va
 
 ---
 
-_Última atualização: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (rascunho de lançamento)_
+_Última atualização: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

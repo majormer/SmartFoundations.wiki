@@ -70,7 +70,7 @@ Los Taladros y las familias de potencia/capacidad solo se pueden mejorar. Las de
 
 ## Advertencia sobre cintas transportadoras
 
-Las mejoras grandes de cintas transportadoras son complicadas porque Satisfactory agrupa internamente las cintas y las cintas elevadoras en actores de cadena de transporte. Smart! incluye estabilización y diagnósticos, pero las mejoras muy grandes aún pueden requerir guardar/recargar si el juego informa un estado de cadena no resuelto después.
+Smart! coordina el reemplazo de cintas y elevadores con la propiedad nativa de las cintas y la transferencia de objetos. La carga existente pertenece a la operación de reemplazo; no debe duplicarse ni descartarse. Una comprobación previa fallida deja el original intacto. Una vez que ha comenzado la construcción, una operación incompleta o cancelada no es una promesa de reversión completa. Si Smart! informa de una operación sin completar, inspeccione el resultado y conserve el registro del juego antes de reintentar. Un guardado/recarga no es una reparación garantizada.
 
 ## Ejemplos en el juego
 
@@ -84,7 +84,7 @@ La Mejora de Red tiene una cinta existente seleccionada y resultados de escaneo 
 
 ---
 
-_Última actualización: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (borrador de lanzamiento)_
+_Última actualización: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

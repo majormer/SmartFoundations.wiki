@@ -76,7 +76,7 @@ Una vista lateral elevada separa el segmento recto de la Ruta de vehículo de su
 
 ---
 
-_Última actualización: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (borrador de lanzamiento)_
+_Última actualización: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

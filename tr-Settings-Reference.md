@@ -55,6 +55,10 @@ Elektrik kablosu ön izlemesini bu ayarlarla yönetin.
 
 Elektrik birleşimleri ayrıca **Elektrik Otomatik Bağlantı** ister. Her kablo uygun, boş kapasiteli yuvayı kullanır; iç teller ve priz yüzleri ayrı sayılır.
 
+## Plan Yerleştirme Güvenlik Sınırı
+
+Yapı Davranışı altındaki **Plan Yerleştirme Güvenlik Sınırı** varsayılan olarak etkindir. Uzaktaki bir çok oyunculu istemci için, orijinali ve tüm kopyaları sayarak tahmini 2.000 binanın üzerindeki bir Şablon ızgarasını engeller. Daha büyük bir yerleştirmeyi denemek için donma, bağlantı kesilmesi ve başarısızlık riskinin artması pahasına bu ayarı canlı olarak devre dışı bırakabilirsiniz. Normal malzeme, yerleştirme ve inşaat yükü kontrolleri uygulanmaya devam eder. Bir yerleştirme reddedilirse daha küçük bölümler halinde inşa edin. Dünya yeniden yükleme gerekmez.
+
 ## Varsayılan Plan Aralıkları
 
 **Bina Davranışı → Plan Varsayılan X/Y/Z Aralığı (m)** yeni plan oturumunun başlangıç boşluğudur. Her biri **1 m**, aralık **0-100 m**. Sıfır bitişik dizilim sağlar; çok kısa aralık bağlantılara yer bırakmayabilir.
@@ -123,7 +127,7 @@ Tüm kayıtlarda **Mod önerilerini kullan** kamerayı her yerde sıfırlar. Bu 
 
 ---
 
-_Son güncelleme: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (sürüm taslağı)_
+_Son güncelleme: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

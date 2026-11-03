@@ -55,6 +55,10 @@ Külön kapcsoló a **saját** tervrajzaid ismételt példányai közötti kapcs
 
 Az elektromos példányközi kapcsolatokhoz **Elektromos automatikus csatlakozás** is kell. Minden kábel megfelelő, szabad kapacitású oszlopcsatlakozót használ; a belső vezetékek és a fali csatlakozó két oldala külön számítanak.
 
+## Tervrajzelhelyezési biztonsági korlát
+
+A **Tervrajzelhelyezési biztonsági korlát** az Építési viselkedés alatt alapértelmezés szerint engedélyezve van. Egy távoli többjátékos kliens esetén blokkolja a 2 000 épületnél többet becsült tervrajzrácsot, az eredetit és az összes másolatot számítva. Élőben letilthatja ezt a beállítást egy nagyobb elhelyezés kísérletéhez, megnövekedett fagyás, lecsatlakozás és hiba kockázatával. A normál anyag-, elhelyezési és építési terhelés ellenőrzések továbbra is érvényesek. Építsen kisebb szakaszokban, ha egy elhelyezést elutasítanak. Nem szükséges a világ újratöltése.
+
 ## Tervrajzok alapértelmezett térközei
 
 Az **Építési viselkedés** alatt a **Tervrajz alapértelmezett X/Y/Z térköz (m)** választja ki egy új tervrajz-építési munkamenet kezdeti tengelyenkénti hézagát. Az alapérték **1 m**, az elfogadott tartomány **0-100 m**. A nulla hézagmentes illesztést enged; nagyon kis távolság nem biztosít helyet összekötő szalagoknak vagy csöveknek.
@@ -123,7 +127,7 @@ Az **A mod javaslatainak használata** az Összes mentés alatt minden mentésbe
 
 ---
 
-_Utolsó frissítés: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (kiadási tervezet)_
+_Utolsó frissítés: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

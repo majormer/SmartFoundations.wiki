@@ -55,6 +55,10 @@ Um interruptor separado para as junções entre cópias escalonadas dos seus **p
 
 As conexões de junções de energia também exigem **Conexão Automática de Energia**. Cada cabo usa um soquete de poste de energia correspondente com capacidade disponível; fios internos e as duas faces de um conector de parede contam separadamente.
 
+## Limite de segurança de posicionamento de projetos
+
+O **Limite de segurança de posicionamento de projetos** em Comportamento de Construção está habilitado por padrão. Para um cliente multijogador remoto, ele bloqueia uma grade de Projetos estimada em mais de 2.000 edifícios, contando o original e todas as cópias. Você pode desabilitar essa configuração ao vivo para tentar uma colocação maior, com risco aumentado de travamento, desconexão e falha. As verificações normais de materiais, colocação e carga útil de construção ainda se aplicam. Construa em seções menores se uma colocação for recusada. Não é necessário recarregar o mundo.
+
 ## Padrões de Espaçamento de Projetos
 
 Em **Comportamento de Construção**, use **Espaçamento Padrão X/Y/Z de Projetos (m)** para escolher a lacuna inicial para cada eixo de uma nova sessão de construção de projeto. Cada um tem como padrão **1 m** e aceita **0-100 m**. Zero permite encaixe rente; lacunas muito curtas podem não deixar espaço para junções de esteiras ou tubos.
@@ -123,7 +127,7 @@ Em **Mods → Smart! Camera**, as visualizações aparecem automaticamente sob o
 
 ---
 
-_Última atualização: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (rascunho de lançamento)_
+_Última atualização: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

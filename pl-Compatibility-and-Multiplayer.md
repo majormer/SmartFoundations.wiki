@@ -6,9 +6,9 @@ Smart! jest zaprojektowany tak, aby być przyjaznym dla zapisów gry. Umieszcza 
 
 ## Obsługiwana wersja gry
 
-Smart! 35.0.0 jest przeznaczony dla **Satisfactory 1.2.4 / CL 502094 lub nowszego** oraz **SML 3.12.x**. Zaktualizuj grę i mod loader przed instalacją. Starsze wersje gry nie są obsługiwane.
+Smart! 35.1.0 jest przeznaczony dla **Satisfactory 1.2.4 / CL 502094 lub nowszego** oraz **SML 3.12.x**. Zaktualizuj grę i menedżer modów przed instalacją. Starsze wersje gry nie są wspierane.
 
-Smart Camera 2.0 i Smart! 35.0 muszą być aktualizowane jako kompatybilna para, gdy oba są zainstalowane. Kamera działa również samodzielnie; narzędzia budowlane Smart nie wymagają Kamery. Preferencje Kamery i wygląd HUD należą do każdego lokalnego gracza, a nie do wszystkich na serwerze.
+Smart Camera 2.0 i Smart! 35.1 muszą być aktualizowane jako kompatybilna para, gdy oba są zainstalowane. Kamera działa również samodzielnie; narzędzia budowlane Smart nie wymagają Kamery. Preferencje Kamery i wygląd HUD należą do każdego lokalnego gracza, a nie do wszystkich na serwerze.
 
 ## Bezpieczeństwo zapisu
 
@@ -29,9 +29,8 @@ Niektóre modyfikowane lub nietypowe budowle mogą nie skalować się poprawnie,
 Smart! działa w trybie wieloosobowym na dedykowanych serwerach. Każda funkcja Smart! — Skalowanie siatki, Auto-Łączenie (taśmociągi, rurociągi i energia), Schematy Smart, Rozszerzenie, Ulepszanie Smart, Przywracanie Smart i Demontaż Smart — działa, gdy grasz jako klient, z normalnymi kosztami budowy. Wszystko, co umieszcza Smart!, jest standardowym, w pełni replikowanym budynkiem w grze: inni gracze go widzą, mogą z niego korzystać i mogą go zdemontować, tak jakbyś zbudował go ręcznie.
 
 - **Serwery dedykowane:** obsługiwane są zarówno Windows, jak i Linux.
-- **Limit rozmiaru Schematów Smart:** pojedyncze rozmieszczenie siatki schematu na serwerze jest ograniczone (około dwóch tysięcy budynków lub kilkuset łączących taśmociągów/rurociągów, w zależności od tego, co nastąpi szybciej). Przekroczenie tego limitu sprawia, że Smart! odrzuca rozmieszczenie — HUD informuje o konieczności budowy w mniejszych sekcjach, a siatka pozostaje aktywna, więc możesz to zrobić. Bezpieczny limit ładunku konstrukcyjnego dotyczy również trybu jednoosobowego i sesji z hostem. Wyłącz [Asystę Smart](pl-Smart-Assistance) i wybierz przepis ponownie, aby normalnie rozmieścić duży schemat z podstawowej wersji gry.
-- **Duże siatki są budowane progresywnie:** zatwierdzenie bardzo dużego skalowanego obiektu buduje go w tle przez chwilę, dzięki czemu serwer pozostaje responsywny, a nikt nie zostaje rozłączony podczas budowy.
-- **Dla administratorów serwera:** zainstaluj tę samą wersję Smart! na serwerze i na każdym kliencie. Menedżer Modów utrzymuje zgodność wersji podczas aktualizacji.
+- **Limit bezpieczeństwa umieszczania schematów** w sekcji Zachowanie budowy jest domyślnie włączony. Dla zdalnego klienta wieloosobowego blokuje on siatkę schematu szacowaną na ponad 2000 budynków, licząc oryginał i wszystkie kopie. Możesz wyłączyć to ustawienie w trakcie gry, aby spróbować rozmieścić większą strukturę, z ryzykiem zawieszenia, rozłączenia i błędu. Zwykłe sprawdzenia materiałów, rozmieszczenia i ładunku konstrukcyjnego nadal obowiązują. Buduj w mniejszych sekcjach, jeśli rozmieszczenie zostanie odrzucone.
+- **Dla administratorów serwera:** zainstaluj tę samą wersję Smart! na serwerze i na każdym kliencie. Menedżer modów utrzymuje zgodność wersji podczas aktualizacji.
 - **Smart Camera** (mod towarzyszący) również działa w trybie wieloosobowym.
 
 Tryb wieloosobowy jest nowszy niż jednoosobowy, więc jeśli coś zachowuje się inaczej w sesji wieloosobowej niż w jednoosobowej, jest to błąd — zgłoś go na GitHubie lub Discordzie, podając, co budowałeś i czy byłeś hostem, czy klientem.
@@ -51,7 +50,7 @@ Obsługiwane natywne rozmieszczenia zachowują własność Kreatora, dzięki cze
 
 ---
 
-_Ostatnia aktualizacja: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (wersja robocza)_
+_Ostatnia aktualizacja: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

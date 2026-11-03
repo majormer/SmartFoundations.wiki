@@ -205,7 +205,7 @@ Smart Camera 預設控制：
 
 ---
 
-_最後更新：2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0（發布草稿）_
+_最後更新：2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

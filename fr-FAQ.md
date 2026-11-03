@@ -205,7 +205,7 @@ Pour les problèmes d'Extension ou de Connexion automatique, incluez une capture
 
 ---
 
-_Dernière mise à jour : 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (brouillon de version)_
+_Dernière mise à jour : 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

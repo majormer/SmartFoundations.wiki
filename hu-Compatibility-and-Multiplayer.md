@@ -6,9 +6,9 @@ A Smart! mentésbarátnak készült. Szokásos Satisfactory-épületeket helyez 
 
 ## Támogatott játékverzió
 
-A Smart! 35.0.0 **Satisfactory 1.2.4 / CL 502094 vagy újabb** és **SML 3.12.x** verzióhoz készült. Telepítés előtt frissítsd a játékot és a modbetöltőt. Régebbi játékverziók nem támogatottak.
+A Smart! 35.1.0 a **Satisfactory 1.2.4 / CL 502094 vagy újabb** és az **SML 3.12.x** verziókat célozza meg. Frissítse a játékot és a mod betöltőt a telepítés előtt. A régebbi játékverziók nem támogatottak.
 
-Ha mindkettő telepítve van, a Smart Camera 2.0 és Smart! 35.0 kompatibilis párként frissítendő. A Camera önállóan is működik; a Smart építőeszközeihez nem szükséges Camera. A Camera beállításai és a HUD megjelenése minden helyi játékoshoz tartoznak, nem a szerver egészéhez.
+A Smart Camera 2.0 és a Smart! 35.1 kompatibilis párként frissítendő, ha mindkettő telepítve van. A Camera önállóan is működik; a Smart építőeszközei nem igénylik a Camera-t. A Camera beállításai és a HUD megjelenése minden egyes helyi játékosra vonatkoznak, nem a szerver minden résztvevőjére.
 
 ## Mentésbiztonság
 
@@ -28,11 +28,10 @@ Egyes modolt vagy szokatlan építmények nem feltétlenül ismételhetők megfe
 
 A Smart! dedikált szervereken is működik többjátékos módban. Minden Smart!-funkció — Rácsos ismétlés, Automatikus csatlakozás (szalagok, csövek és áram), Smart tervrajzok, Kiterjesztés, Smart fejlesztés, Smart Visszaállítás és Smart bontás — kliensként is működik, normál építési költségekkel. Minden, amit a Smart! elhelyez, szokásos, teljesen szinkronizált játéképület: mások látják, használhatják és bonthatják, mintha kézzel építetted volna.
 
-- **Dedikált szerverek:** Windows és Linux is támogatott.
-- **Smart tervrajzok méretkorlátja:** egyetlen szerveres tervrajzrács-elhelyezés korlátozott (nagyjából pár ezer épület vagy pár száz összekötő szalag/cső, amelyik előbb eléri a határt). Ezen túl a Smart! elutasítja az elhelyezést — a HUD kisebb szakaszok építését kéri, és a rács élő marad, hogy megtehesd. A biztonságos építési adatkorlát egyjátékos és játékos által hosztolt szerveren is érvényes. Kapcsold ki a [Smart segítséget](hu-Smart-Assistance), és válaszd újra a receptet nagy alapjátékbeli tervrajz szokásos elhelyezéséhez.
-- **A nagy rácsok fokozatosan épülnek:** nagyon nagy ismételt építés megerősítése után néhány pillanatig a háttérben épülnek, így a szerver válaszkész marad, és senki nem szakad le.
-- **Szerveradminisztrátoroknak:** ugyanazt a Smart!-verziót telepítsd a szerverre és minden kliensre. A modkezelő frissítéskor egyezteti őket.
-- A **Smart Camera** kiegészítő mod többjátékos módban is működik.
+- **Dedikált szerverek:** mind a Windows, mind a Linux támogatott.
+- A **Tervrajzelhelyezési biztonsági korlát** az Építési viselkedés alatt alapértelmezés szerint engedélyezve van. Egy távoli többjátékos kliens esetén blokkolja a 2 000 épületnél többet becsült tervrajzrácsot, az eredetit és az összes másolatot számítva. Élőben letilthatja ezt a beállítást egy nagyobb elhelyezés kísérletéhez, megnövekedett fagyás, lecsatlakozás és hiba kockázatával. A normál anyag-, elhelyezési és építési terhelés ellenőrzések továbbra is érvényesek. Építsen kisebb szakaszokban, ha egy elhelyezést elutasítanak.
+- **Szerveradminisztrátoroknak:** telepítse ugyanazt a Smart! verziót a szerverre és minden kliensre. A Mod Manager ezeket egyeztetve tartja a frissítéskor.
+- A **Smart Camera** (a kísérő mod) többjátékos módban is működik.
 
 A többjátékos támogatás újabb az egyjátékosnál, ezért ha valami eltérően működik többjátékos munkamenetben, az hiba — jelentsd GitHubon vagy Discordon, és írd le, mit építettél, illetve házigazda vagy kliens voltál-e.
 
@@ -51,7 +50,7 @@ A támogatott alapjátékbeli elhelyezések megőrzik a Tervezőhöz tartozást,
 
 ---
 
-_Utolsó frissítés: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (kiadási tervezet)_
+_Utolsó frissítés: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

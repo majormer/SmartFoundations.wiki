@@ -39,7 +39,7 @@ Dobbelttrykk på Num 0 er en egen snarvei for Auto-tilkobling/Utvidelse; den ers
 
 ---
 
-_Sist oppdatert: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (utkast til utgivelse)_
+_Sist oppdatert: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 

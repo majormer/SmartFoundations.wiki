@@ -87,6 +87,12 @@ Kopierte Rezepte, Energiefragmente und Somersloops werden aus dem Inventar des p
 
 Auf einem Listen-Server bleiben die Einstellungen und der Konstruktionsstatus der Extend- oder Restore-Funktion eines Clients getrennt von der gehaltenen Vorschau des Hosts. Beide Spieler sollten dieselbe Smart!-Version verwenden.
 
+## Kurven und unvollständige Vorgänge
+
+Eine gekrümmte Erweiterung kann kein Modul zurück auf die Quelle oder eine frühere Kopie setzen. Wenn HUD eine Überlappung mit einer früheren Kopie meldet, reduzieren Sie die Anzahl oder ändern Sie Drehung, Abstand oder Stufen. Diese Prüfung verhindert wiederholte Modulplatzierungen; sie ist kein allgemeiner Kollisionserkennungsdetektor.
+
+Kopien duplizieren keine Fracht von vorhandenen Förderbändern. Überprüfen Sie die angezeigten Materialien und die resultierenden Verbindungen. Wenn ein Vorgang eine unvollständige Abwicklung meldet, prüfen Sie die Welt, bevor Sie ihn wiederholen; ein bereits abgeschlossener Teil kann verbleiben.
+
 ## Überprüfe das erfasste Layout
 
 Extend bewahrt die erfassten Routenformen. Überprüfe das gesamte verbundene Modul sowie den Maschinenkörper, bevor du es wiederholst: Lange Quellrohre oder Förderbänder können bei zu geringem Wiederholungsintervall in benachbarte Kopien hineinragen.
@@ -95,7 +101,7 @@ Siehe die [Funktionsgalerie](de-Feature-Gallery) für Beispiele verbundener Fabr
 
 ---
 
-_Zuletzt aktualisiert: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (Entwurfsfassung)_
+_Zuletzt aktualisiert: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

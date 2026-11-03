@@ -87,6 +87,12 @@ Receitas copiadas, Estilhaços de energia e Laços de Somer usam o inventário d
 
 Em um servidor de escuta, a Extensão ou Restauração de um cliente mantém suas configurações e estado de construção separados da prévia selecionada pelo host. Ambos os jogadores devem usar a mesma versão do Smart!.
 
+## Curvas e operações incompletas
+
+Uma Extensão curva não pode colocar um módulo de volta na fonte ou em uma cópia anterior. Se o HUD relatar uma sobreposição com uma cópia anterior, reduza a contagem ou altere a rotação, o espaçamento ou os Degraus. Essa verificação impede a colocação repetida de módulos; não é um detector geral de colisões.
+
+As cópias não duplicam a carga das esteiras existentes. Inspecione os materiais cotados e as conexões resultantes. Se uma operação relatar operação incompleta, verifique o mundo antes de repeti-la; uma parte já concluída pode permanecer.
+
 ## Verifique o layout capturado
 
 A Extensão preserva as formas das rotas capturadas. Inspecione o módulo conectado completo, bem como o corpo da máquina, antes de repeti-lo: tubos ou esteiras de origem longos podem cruzar cópias vizinhas quando o intervalo de repetição é muito pequeno para esse layout.
@@ -95,7 +101,7 @@ Veja a [Galeria de Recursos](pt-BR-Feature-Gallery) para exemplos de layouts de 
 
 ---
 
-_Última atualização: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (rascunho de lançamento)_
+_Última atualização: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

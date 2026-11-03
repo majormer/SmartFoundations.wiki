@@ -70,7 +70,7 @@ A bányászok és elektromos/kapacitástípusok csak fejleszthetők. A logisztik
 
 ## Futószalag-figyelmeztetés
 
-A nagy futószalag-fejlesztések összetettek, mert a Satisfactory belsőleg láncaktorokba csoportosítja a szalagokat és lifteket. A Smart! tartalmaz stabilizálást és diagnosztikát, de nagyon nagy fejlesztések után továbbra is szükség lehet mentésre/újratöltésre, ha a játék rendezetlen láncállapotot jelez.
+A Smart! koordinálja a futószalagok és liftek cseréjét az alapjátékbeli futószalag-tulajdonlással és a tárgyátvitellel. A meglévő rakomány a csere műveletéhez tartozik; nem duplikálódhat és nem dobható ki. Egy sikertelen előellenőrzés érintetlenül hagyja az eredetit. Miután az építés megkezdődött, egy befejezetlen vagy megszakított művelet nem ígéret a teljes visszaállításra. Ha a Smart! befejezetlen műveletet jelent, vizsgálja meg az eredményt, és őrizze meg a játéknaplót az újrapróbálkozás előtt. A mentés/betöltés nem garantált javítás.
 
 ## Játékbeli példák
 
@@ -84,7 +84,7 @@ A Hálózatfejlesztésben meglévő futószalag van kijelölve, és a keresési 
 
 ---
 
-_Utolsó frissítés: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (kiadási tervezet)_
+_Utolsó frissítés: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

@@ -48,15 +48,19 @@ Xem [Thư viện tính năng](vi-Feature-Gallery) và [Thư viện công trình]
 - [Ủng hộ phát triển](vi-Support-Development)
 - [Danh sách chụp ảnh](vi-Screenshot-Checklist)
 
+## Smart! 35.1.0
+
+Bản phát hành này cải thiện việc xử lý băng chuyền và thang máy trong Mở rộng (Extend), Khôi phục (Restore) và Nâng cấp (Upgrade), sửa các giới hạn tuyến đường gốc và làm cho Auto-Connect chọn các nhánh bộ Chia/Kết Hợp phù hợp. Các lưới Bản Thiết Kế lớn có thêm một giới hạn an toàn máy khách tùy chọn. Xem [Auto-Connect](vi-Auto-Connect), [Bản Thiết Kế](vi-Blueprints) và [Nâng cấp Smart](vi-Smart-Upgrade) để biết hành vi và giới hạn.
+
 ## Phiên bản áp dụng
 
-Đây là nháp tài liệu cục bộ cho **Smart! 35.0.0 và Smart Camera 2.0.0**. Cập nhật cả hai khi bản phát hành tương thích phối hợp có sẵn; đừng ghép Camera 2.0 với gói Smart cũ. Các trang nháp không phải thông báo phát hành.
+**Smart! 35.1.0** hỗ trợ **Smart Camera 2.0.0**. Hãy cập nhật cả hai mod nếu sử dụng cùng nhau.
 
 Bắt đầu với [Bảng và HUD](vi-Smart-Panel-and-HUD) chung, [Tiếp tục Đi tuyến](vi-Smart-Walking), [Tự nối bằng thang máy](vi-Auto-Connect) và [Kết nối mối ghép Bản Thiết Kế](vi-Blueprints).
 
 ---
 
-_Cập nhật: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (bản nháp phát hành)_
+_Cập nhật lần cuối: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

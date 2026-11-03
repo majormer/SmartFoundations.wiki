@@ -87,6 +87,12 @@ Le ricette, i Frammenti di energia e i Somersloop copiati utilizzano l'inventari
 
 Su un server di ascolto, le operazioni di Estensione o Ripristino di un client mantengono le impostazioni e lo stato di costruzione separati dall'anteprima di costruzione selezionata dall'host. Entrambi i giocatori dovrebbero usare la stessa versione di Smart!.
 
+## Curve e operazioni incomplete
+
+Un'Estensione curva non può posizionare un modulo sulla sorgente o su una copia precedente. Se HUD segnala una sovrapposizione con una copia precedente, riduci il conteggio o modifica la rotazione, la spaziatura o i gradini. Questo controllo impedisce il posizionamento ripetuto dei moduli; non è un rilevatore di collisioni generale.
+
+Le copie non duplicano il carico dai nastri trasportatori esistenti. Ispeziona i materiali preventivati e le connessioni risultanti. Se un'operazione segnala un'operazione incompleta, controlla il mondo prima di ripeterla; una parte già completata potrebbe rimanere.
+
 ## Controlla il layout catturato
 
 L'Estensione preserva le forme dei percorsi catturati. Ispeziona l'intero modulo connesso così come il corpo della macchina prima di ripeterlo: tubi o nastri di origine lunghi possono attraversare le copie adiacenti se l'intervallo di ripetizione è troppo piccolo per quel layout.
@@ -95,7 +101,7 @@ Vedi la [Galleria delle funzionalità](it-Feature-Gallery) per esempi di layout 
 
 ---
 
-_Ultimo aggiornamento: 2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0 (bozza di rilascio)_
+_Ultimo aggiornamento: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

@@ -31,9 +31,9 @@ Cada preajuste muestra un resumen en lenguaje sencillo de lo que contiene (edifi
 
 Un Módulo captura un **manifold de Extensión** completo — una unidad cableada de edificios con sus cintas, tuberías, cintas elevadoras, distribuidores y electricidad — que puedes estampar repetidamente.
 
-- Después de previsualizar o construir una [Extensión](es-Extend) de Smart, aterriza en el **portapapeles de Extensión** en la parte superior de la pestaña. **Guardar como Módulo** convierte ese diseño capturado en un Módulo con nombre y reutilizable.
-- **Cargar Módulo** para un Módulo guardado para reconstruir ese diseño: equipa su edificio fuente y se convierte en una vista previa en vivo que puedes **estampar** (disparar para colocar, repetidamente) y **escalar con la rueda** sobre la marcha.
-- Debido a que un Módulo restaurado no está bloqueado a un lado de la misma manera que una Extensión Escalada nueva, puedes **ampliar la línea en cualquiera de las dos direcciones** a lo largo de su eje antes de colocar — gira la rueda en una dirección para crecer en una, y en la otra para crecer en la otra.
+- Después de previsualizar o construir una [Extensión](es-Extend) de Smart, esta aterriza en el **Portapapeles de Extensión** en la parte superior de la pestaña. **Guardar como Módulo** convierte ese diseño capturado en un Módulo con nombre y reutilizable.
+- **Cargar módulo** para un Módulo guardado para reconstruir ese diseño: la pistola de construcción puede abrir automáticamente su edificio de origen y mostrar una vista previa en vivo que puede **sellar** (disparar para colocar, repetidamente) y **escalar con la rueda** sobre la marcha.
+- Dado que un Módulo restaurado no está bloqueado a un lado como una Extensión Escalada nueva, puede **reescalar la ejecución en cualquier dirección** a lo largo de su eje antes de colocar — gire la rueda en un sentido para crecer en una dirección, y en el otro para crecer en la otra.
 - **Exportar código / Importar código** comparten Módulos de la misma manera que los preajustes.
 
 Cada Módulo muestra un resumen de sus partes (cuántas cintas, tuberías, distribuidores, etc.) para que sepas qué reconstruye.
@@ -66,6 +66,10 @@ Los preajustes y módulos compartidos se verifican contra tus desbloqueos actual
 
 Esto mantiene la honestidad de las configuraciones compartidas: importar una nunca omite la progresión.
 
+## Contenido de cintas y finalización
+
+Los Módulos guardados describen la construcción y la configuración; no duplican la carga activa de las cintas. Revise la cotización completa de materiales antes de la colocación. Si una operación informa de una operación sin completar, inspeccione lo que se colocó antes de intentarlo de nuevo; la cancelación no promete deshacer la construcción ya realizada.
+
 ## Ver también
 
 - [Extensión](es-Extend) — la función cuyos colectores captura la pestaña Módulos.
@@ -74,7 +78,7 @@ Esto mantiene la honestidad de las configuraciones compartidas: importar una nun
 
 ---
 
-_Última actualización: 2026-10-22 · Smart! v35.0.0 / Smart Camera v2.0.0 (borrador de lanzamiento)_
+_Última actualización: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
 
 ---
 

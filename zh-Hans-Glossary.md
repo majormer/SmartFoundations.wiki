@@ -21,7 +21,7 @@ Smart! 维基中使用的一些 Satisfactory 与工厂建造术语。
 
 ---
 
-_最后更新：2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0（发布草稿）_
+_最后更新：2026-10-20 · Smart! v35.0.0 / Smart Camera v2.0.0_
 
 ---
 
