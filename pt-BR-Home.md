@@ -4,6 +4,8 @@
 
 # Wiki do Smart!
 
+![Logotipo do Smart! criado por XSEIDET](https://raw.githubusercontent.com/majormer/SmartFoundations/fc4adb506c919eff8a07c008c7e6d3012069f3e2/Resources/Icon128.png)
+
 Smart! ajuda você a construir fábricas maiores e mais limpas em Satisfactory com menos cliques repetidos.
 
 Use-o quando quiser colocar uma grade de Fundações, alinhar máquinas, copiar um bloco de produção funcional, conectar automaticamente a logística ou atualizar muitas Esteiras e Tubulações após desbloquear um nível melhor.
@@ -60,7 +62,7 @@ Comece com o [Painel e HUD](pt-BR-Smart-Panel-and-HUD) compartilhado, [Retomar C
 
 ---
 
-_Última atualização: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
+_Última atualização: 2026-11-29 · Smart! v35.1.6 / Smart Camera v2.0.0_
 
 ---
 

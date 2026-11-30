@@ -4,6 +4,8 @@
 
 # Smart! Viki
 
+![XSEIDET tarafından tasarlanan Smart! logosu](https://raw.githubusercontent.com/majormer/SmartFoundations/fc4adb506c919eff8a07c008c7e6d3012069f3e2/Resources/Icon128.png)
+
 Smart!, Satisfactory'de daha az tekrar tıklamasıyla daha büyük ve düzenli fabrikalar kurmanızı sağlar.
 
 Temel ızgarası, makine sırası, çalışan üretim bloğu kopyası, otomatik lojistik veya yeni seviyeden sonra çok sayıda bant/boru yükseltme için kullanın.
@@ -60,7 +62,7 @@ Ortak [Panel ve HUD](tr-Smart-Panel-and-HUD), [Yürümeyi sürdürme](tr-Smart-W
 
 ---
 
-_Son güncelleme: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
+_Son güncelleme: 2026-11-29 · Smart! v35.1.6 / Smart Camera v2.0.0_
 
 ---
 

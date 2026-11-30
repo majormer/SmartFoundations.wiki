@@ -4,6 +4,8 @@
 
 # Smart!-wiki
 
+![Smart!-logo laget av XSEIDET](https://raw.githubusercontent.com/majormer/SmartFoundations/fc4adb506c919eff8a07c008c7e6d3012069f3e2/Resources/Icon128.png)
+
 Smart! hjelper deg å bygge større og ryddigere fabrikker i Satisfactory med færre gjentatte klikk.
 
 Bruk den når du vil plassere et rutenett av fundamenter, stille maskiner på rekke, kopiere en fungerende produksjonsblokk, koble sammen logistikk automatisk eller oppgradere mange bånd og rør etter å ha låst opp et bedre nivå.
@@ -60,7 +62,7 @@ Start med det felles [Panelet og HUD](no-Smart-Panel-and-HUD), [gjenoppta Gang](
 
 ---
 
-_Sist oppdatert: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
+_Sist oppdatert: 2026-11-29 · Smart! v35.1.6 / Smart Camera v2.0.0_
 
 ---
 

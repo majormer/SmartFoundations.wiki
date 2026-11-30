@@ -4,6 +4,8 @@
 
 # Smart! Wiki
 
+![XSEIDETによるSmart!のロゴ](https://raw.githubusercontent.com/majormer/SmartFoundations/fc4adb506c919eff8a07c008c7e6d3012069f3e2/Resources/Icon128.png)
+
 Smart! は、Satisfactory でより大きく、よりクリーンな工場を、少ないクリック数で建設するのを手伝います。
 
 土台のグリッドを配置したり、機械を並べたり、機能している生産ブロックをコピーしたり、ロジスティクスを自動接続したり、より良いティアをアンロックした後に多くのベルトやパイプをアップグレードしたりしたいときに使用してください。
@@ -60,7 +62,7 @@ Smart! は依然として通常の Satisfactory の建物と通常の材料コ�
 
 ---
 
-_最終更新: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
+_最終更新: 2026-11-29 · Smart! v35.1.6 / Smart Camera v2.0.0_
 
 ---
 

@@ -4,6 +4,8 @@
 
 # ويكي Smart!
 
+![شعار Smart! من تصميم XSEIDET](https://raw.githubusercontent.com/majormer/SmartFoundations/fc4adb506c919eff8a07c008c7e6d3012069f3e2/Resources/Icon128.png)
+
 يساعدك Smart! على بناء مصانع أكبر وأكثر ترتيبًا في Satisfactory بنقرات متكررة أقل.
 
 استخدمه لوضع شبكة أساسات أو صف آلات أو نسخ كتلة إنتاج عاملة أو توصيل اللوجستيات تلقائيًا أو ترقية سيور وأنابيب كثيرة بعد فتح مستوى أفضل.
@@ -60,7 +62,7 @@
 
 ---
 
-_آخر تحديث: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
+_آخر تحديث: 2026-11-29 · Smart! v35.1.6 / Smart Camera v2.0.0_
 
 ---
 

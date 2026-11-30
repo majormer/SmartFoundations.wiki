@@ -4,6 +4,8 @@
 
 # Smart! wiki
 
+![A Smart! logója, XSEIDET munkája](https://raw.githubusercontent.com/majormer/SmartFoundations/fc4adb506c919eff8a07c008c7e6d3012069f3e2/Resources/Icon128.png)
+
 A Smart! segít nagyobb, rendezettebb gyárakat építeni a Satisfactoryban, kevesebb ismétlődő kattintással.
 
 Használd, ha alapokból álló rácsot szeretnél elhelyezni, gépeket sorba rendezni, működő termelési blokkot másolni, automatikusan összekötni a logisztikát, vagy sok futószalagot és csővezetéket fejleszteni egy jobb szint feloldása után.
@@ -60,7 +62,7 @@ Kezdd a közös [Panel és HUD](hu-Smart-Panel-and-HUD), a [Séta folytatása](h
 
 ---
 
-_Utolsó frissítés: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
+_Utolsó frissítés: 2026-11-29 · Smart! v35.1.6 / Smart Camera v2.0.0_
 
 ---
 

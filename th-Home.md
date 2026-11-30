@@ -4,6 +4,8 @@
 
 # วิกิ Smart!
 
+![โลโก้ Smart! โดย XSEIDET](https://raw.githubusercontent.com/majormer/SmartFoundations/fc4adb506c919eff8a07c008c7e6d3012069f3e2/Resources/Icon128.png)
+
 Smart! ช่วยสร้างโรงงานใหญ่และเรียบร้อยขึ้นใน Satisfactory ด้วยคลิกซ้ำน้อยลง
 
 ใช้เมื่อต้องการกริดพื้น เรียงเครื่อง คัดลอกกลุ่มผลิตที่ทำงาน เชื่อมโลจิสติกส์ หรืออัปเกรดสายพานและท่อมากหลังปลดระดับใหม่
@@ -60,7 +62,7 @@ Smart! ใช้อาคารและวัสดุปกติ เป็น
 
 ---
 
-_อัปเดตล่าสุด: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
+_อัปเดตล่าสุด: 2026-11-29 · Smart! v35.1.6 / Smart Camera v2.0.0_
 
 ---
 

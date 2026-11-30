@@ -4,6 +4,8 @@
 
 # Wiki Smart!
 
+![Logo Smart! do XSEIDET thiết kế](https://raw.githubusercontent.com/majormer/SmartFoundations/fc4adb506c919eff8a07c008c7e6d3012069f3e2/Resources/Icon128.png)
+
 Smart! giúp xây nhà máy lớn, gọn hơn trong Satisfactory bằng ít lần nhấp lặp lại.
 
 Dùng khi muốn đặt lưới nền, xếp máy, sao chép khối sản xuất hoạt động, tự nối vận tải hoặc nâng nhiều băng chuyền/ống sau khi mở cấp cao hơn.
@@ -60,7 +62,7 @@ Bắt đầu với [Bảng và HUD](vi-Smart-Panel-and-HUD) chung, [Tiếp tục
 
 ---
 
-_Cập nhật lần cuối: 2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
+_Cập nhật lần cuối: 2026-11-29 · Smart! v35.1.6 / Smart Camera v2.0.0_
 
 ---
 

@@ -4,6 +4,8 @@
 
 # Smart! 维基
 
+![由 XSEIDET 设计的 Smart! 标志](https://raw.githubusercontent.com/majormer/SmartFoundations/fc4adb506c919eff8a07c008c7e6d3012069f3e2/Resources/Icon128.png)
+
 Smart! 帮助你在 Satisfactory 中用更少的重复点击建造更大、更整洁的工厂。
 
 想放置地基网格、排列机器、复制可运行的生产模块、自动连接物流，或在解锁更高等级后升级大量传送带和管道时，就可使用它。
@@ -60,7 +62,7 @@ Smart! 仍使用正常 Satisfactory 建筑和正常材料成本。它是建造�
 
 ---
 
-_最后更新：2026-11-02 · Smart! v35.1.0 / Smart Camera v2.0.0_
+_最后更新：2026-11-29 · Smart! v35.1.6 / Smart Camera v2.0.0_
 
 ---
 
